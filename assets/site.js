@@ -6,16 +6,21 @@ const translations = {
     audience: 'Для водителей грузовиков',
     headline: 'Сколько ещё', headlineAccent: 'можно ехать?',
     lead: 'Остаток времени за рулём, ближайшая пауза и журнал смены в одном приложении.',
-    explore: 'Что умеет TachoX', demo: 'Демо экрана',
+    viewDemo: 'Смотреть демо', demo: 'Демо экрана', demoRegion: 'Демонстрация TachoX',
+    drivingCaption: 'Таймер показывает, сколько осталось до ближайшего перерыва.',
+    workCaption: 'Счётчик показывает, сколько длится текущий период работы.',
+    availabilityCaption: 'Отдельный счётчик показывает, сколько длится ожидание.',
+    restCaption: 'Обратный отсчёт показывает, сколько осталось до завершения паузы.',
     driving: 'Вождение', work: 'Работа', availability: 'Ожидание', rest: 'Отдых',
     drivingLabel: 'До перерыва', workLabel: 'В режиме работы', availabilityLabel: 'В режиме ожидания', restLabel: 'До конца паузы',
     featuresTitle: 'Вся смена под рукой.',
     featuresLead: 'Смотри время, подключай тахограф и возвращайся к истории смены, когда нужно.',
-    timerTitle: 'Вождение и отдых', timerCopy: 'Видно, сколько осталось ехать, когда нужна пауза и сколько ещё отдыхать.',
+    todayDriving: 'Сегодня за рулём', timerTitle: 'Вождение и отдых', timerCopy: 'Видно, сколько осталось ехать, когда нужна пауза и сколько ещё отдыхать.',
     connected: 'Тахограф подключён',
     linkTitle: 'Связь с тахографом', linkCopy: 'Подключи совместимый тахограф по Bluetooth, чтобы получать режимы прямо в приложении.',
     logTitle: 'Журнал смен', logCopy: 'Отмечай активности вручную и просматривай в журнале, как прошла смена.',
-    helpTitle: 'Нужна помощь с TachoX?', helpCopy: 'Подключение тахографа, настройки и ответы на частые вопросы.',
+    launchTitle: 'Хочешь попробовать TachoX?', launchCopy: 'Напиши нам о раннем доступе и укажи, каким устройством пользуешься.',
+    launchAction: 'Написать о раннем доступе', launchSubject: 'TachoX — ранний доступ',
   },
   uk: {
     title: 'TachoX — час керування та відпочинку',
@@ -24,16 +29,21 @@ const translations = {
     audience: 'Для водіїв вантажівок',
     headline: 'Скільки ще', headlineAccent: 'можна їхати?',
     lead: 'Залишок часу за кермом, найближча перерва й журнал зміни в одному застосунку.',
-    explore: 'Що вміє TachoX', demo: 'Демо екрана',
+    viewDemo: 'Дивитися демо', demo: 'Демо екрана', demoRegion: 'Демонстрація TachoX',
+    drivingCaption: 'Таймер показує, скільки залишилося до найближчої перерви.',
+    workCaption: 'Лічильник показує, скільки триває поточний період роботи.',
+    availabilityCaption: 'Окремий лічильник показує тривалість очікування.',
+    restCaption: 'Зворотний відлік показує, скільки залишилося до кінця перерви.',
     driving: 'Керування', work: 'Робота', availability: 'Очікування', rest: 'Відпочинок',
     drivingLabel: 'До перерви', workLabel: 'У режимі роботи', availabilityLabel: 'У режимі очікування', restLabel: 'До кінця перерви',
     featuresTitle: 'Уся зміна під рукою.',
     featuresLead: 'Стеж за часом, підключай тахограф і переглядай історію зміни, коли потрібно.',
-    timerTitle: 'Керування та відпочинок', timerCopy: 'Знай, скільки ще можна їхати, коли потрібна перерва та скільки ще відпочивати.',
+    todayDriving: 'Сьогодні за кермом', timerTitle: 'Керування та відпочинок', timerCopy: 'Знай, скільки ще можна їхати, коли потрібна перерва та скільки ще відпочивати.',
     connected: 'Тахограф підключено',
     linkTitle: 'Зв’язок із тахографом', linkCopy: 'Підключи сумісний тахограф через Bluetooth, щоб бачити режими в застосунку.',
     logTitle: 'Журнал змін', logCopy: 'Позначай активності вручну та переглядай у журналі, як минула зміна.',
-    helpTitle: 'Потрібна допомога з TachoX?', helpCopy: 'Підключення тахографа, налаштування й відповіді на поширені запитання.',
+    launchTitle: 'Хочеш спробувати TachoX?', launchCopy: 'Напиши нам про ранній доступ і вкажи, яким пристроєм користуєшся.',
+    launchAction: 'Написати про ранній доступ', launchSubject: 'TachoX — ранній доступ',
   },
   pl: {
     title: 'TachoX — czas jazdy i odpoczynku',
@@ -42,16 +52,21 @@ const translations = {
     audience: 'Dla kierowców ciężarówek',
     headline: 'Ile jeszcze', headlineAccent: 'możesz jechać?',
     lead: 'Pozostały czas jazdy, najbliższa przerwa i dziennik zmiany w jednej aplikacji.',
-    explore: 'Poznaj funkcje TachoX', demo: 'Podgląd aplikacji',
+    viewDemo: 'Zobacz demo', demo: 'Podgląd aplikacji', demoRegion: 'Demo TachoX',
+    drivingCaption: 'Licznik pokazuje, ile czasu zostało do najbliższej przerwy.',
+    workCaption: 'Licznik pokazuje, jak długo trwa bieżący okres pracy.',
+    availabilityCaption: 'Oddzielny licznik pokazuje, jak długo trwa okres gotowości.',
+    restCaption: 'Odliczanie pokazuje, ile czasu zostało do końca przerwy.',
     driving: 'Jazda', work: 'Praca', availability: 'Gotowość', rest: 'Odpoczynek',
     drivingLabel: 'Do przerwy', workLabel: 'Czas pracy', availabilityLabel: 'Czas gotowości', restLabel: 'Do końca przerwy',
     featuresTitle: 'Cała zmiana pod ręką.',
     featuresLead: 'Sprawdzaj czas, połącz tachograf i wracaj do historii zmiany, kiedy jej potrzebujesz.',
-    timerTitle: 'Jazda i odpoczynek', timerCopy: 'Sprawdź, ile jeszcze możesz jechać, kiedy zrobić przerwę i ile odpoczynku zostało.',
+    todayDriving: 'Dzisiejszy czas jazdy', timerTitle: 'Jazda i odpoczynek', timerCopy: 'Sprawdź, ile jeszcze możesz jechać, kiedy zrobić przerwę i ile odpoczynku zostało.',
     connected: 'Tachograf połączony',
     linkTitle: 'Połączenie z tachografem', linkCopy: 'Połącz zgodny tachograf przez Bluetooth, aby widzieć jego tryby w aplikacji.',
     logTitle: 'Dziennik zmian', logCopy: 'Zapisuj aktywności ręcznie i sprawdzaj w dzienniku, jak przebiegła zmiana.',
-    helpTitle: 'Potrzebujesz pomocy z TachoX?', helpCopy: 'Podłączanie tachografu, ustawienia i odpowiedzi na częste pytania.',
+    launchTitle: 'Chcesz przetestować TachoX?', launchCopy: 'Napisz do nas w sprawie wcześniejszego dostępu i podaj model swojego urządzenia.',
+    launchAction: 'Zapytaj o wcześniejszy dostęp', launchSubject: 'TachoX — wcześniejszy dostęp',
   },
   en: {
     title: 'TachoX — driving and rest times',
@@ -60,16 +75,21 @@ const translations = {
     audience: 'For truck drivers',
     headline: 'How much longer', headlineAccent: 'can you drive?',
     lead: 'See your remaining driving time, your next break and your shift log in one app.',
-    explore: 'Explore TachoX', demo: 'App preview',
+    viewDemo: 'Try the demo', demo: 'App preview', demoRegion: 'TachoX demo',
+    drivingCaption: 'See how long you have until your next break.',
+    workCaption: 'See how long you have been in work mode.',
+    availabilityCaption: 'A separate timer tracks how long you have been on standby.',
+    restCaption: 'See how much time is left before your break ends.',
     driving: 'Driving', work: 'Work', availability: 'Availability', rest: 'Rest',
     drivingLabel: 'Until your break', workLabel: 'Time working', availabilityLabel: 'Time on standby', restLabel: 'Break remaining',
     featuresTitle: 'Your whole shift at a glance.',
     featuresLead: 'Check the time, pair your tachograph and look back at your shift whenever you need to.',
-    timerTitle: 'Driving and rest', timerCopy: 'See how long you can keep driving, when to take a break and how much rest is left.',
+    todayDriving: 'Driving today', timerTitle: 'Driving and rest', timerCopy: 'See how long you can keep driving, when to take a break and how much rest is left.',
     connected: 'Tachograph connected',
     linkTitle: 'Tachograph connection', linkCopy: 'Pair a compatible tachograph over Bluetooth to see its activity modes in the app.',
     logTitle: 'Shift log', logCopy: 'Record activities manually and look back at how your shift went.',
-    helpTitle: 'Need help with TachoX?', helpCopy: 'Find help with tachograph pairing, settings and common questions.',
+    launchTitle: 'Want to try TachoX?', launchCopy: 'Ask us about early access and tell us which device you use.',
+    launchAction: 'Ask about early access', launchSubject: 'TachoX — early access',
   },
 };
 
@@ -87,13 +107,26 @@ const modeTitle = document.querySelector('#mode-title');
 const clockLabel = document.querySelector('#clock-label');
 const clockTime = document.querySelector('#clock-time');
 const modeIcon = document.querySelector('#mode-icon-path');
+const demoCaption = document.querySelector('#demo-caption');
+const earlyAccess = document.querySelector('#early-access');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let clockAnimation;
 let language = 'ru';
 
 function renderMode(mode) {
+  const changed = demo.dataset.mode !== mode;
   demo.dataset.mode = mode;
   modeTitle.textContent = translations[language][mode];
   clockLabel.textContent = translations[language][mode + 'Label'];
   clockTime.textContent = modes[mode].time;
+  demoCaption.textContent = translations[language][mode + 'Caption'];
+  if (changed && !reduceMotion.matches) {
+    clockAnimation?.cancel();
+    clockAnimation = clockTime.animate(
+      [{ opacity: 0.65, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }],
+      { duration: 230, easing: 'ease-out' },
+    );
+  }
   modeIcon.setAttribute('d', modes[mode].icon);
   for (const button of modeButtons) {
     button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
@@ -109,6 +142,9 @@ function renderLanguage() {
   document.documentElement.lang = language;
   document.title = strings.title;
   languageControl.value = language;
+  const email = new URL(earlyAccess.href);
+  email.search = '?subject=' + encodeURIComponent(strings.launchSubject);
+  earlyAccess.href = email.href;
 
   for (const node of document.querySelectorAll('[data-text]')) {
     node.textContent = strings[node.dataset.text];
@@ -136,3 +172,18 @@ for (const button of modeButtons) {
   button.addEventListener('click', () => renderMode(button.dataset.mode));
 }
 renderLanguage();
+
+if ('IntersectionObserver' in window) {
+  const reveals = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      reveals.unobserve(entry.target);
+      if (reduceMotion.matches) continue;
+      entry.target.animate(
+        [{ opacity: 0.72, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }],
+        { duration: 460, easing: 'ease-out' },
+      );
+    }
+  }, { threshold: 0.2 });
+  document.querySelectorAll('[data-reveal]').forEach((section) => reveals.observe(section));
+}
