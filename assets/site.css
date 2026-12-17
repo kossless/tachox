@@ -49,7 +49,6 @@ ul, ol { margin: 0; padding: 0; }
 .nav a:hover { color: var(--ink); background: var(--bg2); }
 .nav a[aria-current="page"] { color: var(--ink); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
 .header-tools { display: flex; align-items: center; gap: 8px; margin-left: auto; }
-.nav + .header-tools { margin-left: 8px; }
 .drop { position: relative; }
 .drop > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-weight: 700; font-size: 14px; color: var(--ink); user-select: none; }
 .drop > summary::-webkit-details-marker { display: none; }
@@ -61,7 +60,7 @@ ul, ol { margin: 0; padding: 0; }
 .drop-panel a[aria-current="true"]::after { content: "✓"; }
 .menu-panel { position: fixed; left: 12px; right: 12px; top: calc(70px + env(safe-area-inset-top)); min-width: 0; }
 .menu-panel a { min-height: 52px; font-size: 17px; }
-@media (min-width: 920px) { .nav { display: flex; } .menu { display: none; } }
+@media (min-width: 920px) { .nav { display: flex; } .nav + .header-tools { margin-left: 8px; } .menu { display: none; } }
 
 /* Buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 0 22px; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none; border: 1px solid transparent; transition: transform .15s ease, background .15s ease; }

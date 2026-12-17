@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>How to use TachoX — step-by-step guide</title>
-<meta name="description" content="Step by step: install, driver and country settings, connecting VDO DTCO 4.1a+ and Stoneridge SE5000, card download, ferry, crew, monthly report.">
+<meta name="description" content="Step by step: install, driver and country settings, connecting VDO DTCO 4.1 and newer, Stoneridge SE5000, card download, ferry, crew, monthly report.">
 <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b111b" media="(prefers-color-scheme: dark)">
 <meta name="format-detection" content="telephone=no">
@@ -17,15 +17,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TachoX">
 <meta property="og:title" content="How to use TachoX — step-by-step guide">
-<meta property="og:description" content="Step by step: install, driver and country settings, connecting VDO DTCO 4.1a+ and Stoneridge SE5000, card download, ferry, crew, monthly report.">
+<meta property="og:description" content="Step by step: install, driver and country settings, connecting VDO DTCO 4.1 and newer, Stoneridge SE5000, card download, ferry, crew, monthly report.">
 <meta property="og:url" content="https://tachox.eu/en/guide/">
 <meta property="og:image" content="https://tachox.eu/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../../img/favicon-64.png">
 <link rel="apple-touch-icon" href="../../img/icon-192.png">
 <link rel="preload" href="../../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/site.css?v=8">
-<script src="../../assets/site.js?v=8" defer></script>
+<link rel="stylesheet" href="../../assets/site.css?v=9">
+<script src="../../assets/site.js?v=9" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -57,7 +57,7 @@
 <li>Allow <b>notifications</b>: without them there are no break warnings and no countdown on the lock screen.</li>
 <li>The app offers to connect the tachograph and download your card. Do it now (steps 3 and 4) or tap <b>Connect later</b>.</li>
 </ol>
-<p class="note">Tracking with buttons, every legal calculation, history and notes are free forever. The tachograph link, GPS automation and card download come with TachoX Pro; the first 14 days are free.</p></div>
+<p class="note">Tracking with buttons, every legal calculation, history and notes are free with no time limit. The tachograph link, GPS automation and card download come with TachoX Pro; the first 14 days are free.</p></div>
 </section><section class="chapter" id="settings">
   <span class="chapter-no">Step 2</span>
   <h2>Driver and country settings</h2>
@@ -66,21 +66,21 @@
 <li><b>Crew</b>: your name, the second driver, the vehicle plate and company. They appear in the monthly report.</li>
 <li><b>Country of residence</b> and <b>Company country</b>. They matter for the rule on two reduced weekly rests in a row: that is only allowed outside these countries and only in international transport.</li>
 <li><b>Transport</b> → turn on <b>International transport</b> if you drive abroad.</li>
-<li><b>Countries</b> → <b>Auto country detection</b> and <b>Border control</b>: the country at shift start and end is recorded by itself, and you get a notification when you enter a new country.</li>
+<li><b>Countries</b> → <b>Auto country detection</b> and <b>Border control</b>: the country at shift start and end is recorded automatically, and you get a notification when you enter a new country.</li>
 <li><b>Shift opening</b>: <b>Automatic</b> or <b>Manual</b>. In Manual, nothing is recorded until you hold Shift start or a mode button.</li>
 <li><b>Alerts</b>: voice, lock screen, how many minutes ahead to warn, warning above 90 km/h.</li>
 </ol></div>
 </section><section class="chapter" id="tacho">
   <span class="chapter-no">Step 3</span>
   <h2>Connect the tachograph over Bluetooth</h2>
-  <p>You need a second-generation smart tachograph with Bluetooth: VDO DTCO 4.1a and newer, or Stoneridge SE5000. Switch on the ignition, insert your driver card and keep the phone close to the tachograph.</p>
-  <div class="prose"><div class="tabs"><div class="tabs-bar" role="tablist"><button type="button" role="tab" id="tacho-t0" aria-controls="tacho-p0" aria-selected="true">VDO DTCO 4.1a+</button><button type="button" role="tab" id="tacho-t1" aria-controls="tacho-p1" aria-selected="false">Stoneridge SE5000</button></div><div class="tab-panel" role="tabpanel" id="tacho-p0" aria-labelledby="tacho-t0"><h3 class="tab-title">VDO DTCO 4.1a+</h3><ol class="olist">
+  <p>You need a second-generation smart tachograph with Bluetooth: VDO DTCO 4.1 and newer, or Stoneridge SE5000. Switch on the ignition, insert your driver card and keep the phone close to the tachograph.</p>
+  <div class="prose"><div class="tabs"><div class="tabs-bar" role="tablist"><button type="button" role="tab" id="tacho-t0" aria-controls="tacho-p0" aria-selected="true">VDO DTCO 4.1+</button><button type="button" role="tab" id="tacho-t1" aria-controls="tacho-p1" aria-selected="false">Stoneridge SE5000</button></div><div class="tab-panel" role="tabpanel" id="tacho-p0" aria-labelledby="tacho-t0"><h3 class="tab-title">VDO DTCO 4.1+</h3><ol class="olist">
 <li>Insert your driver card. If the tachograph asks whether to release <b>ITS</b> data, answer <b>Yes</b>: without it, Bluetooth stays off.</li>
 <li>On the tachograph: <span class="path">menu → Entry driver 1 → Bluetooth → Pairing</span>.</li>
 <li>In TachoX: <span class="path">Settings → Tachograph</span> → <b>Search</b>, then pick the tachograph.</li>
 <li>A 6-digit code appears on the tachograph and on the phone. It must match: confirm on both.</li>
 </ol>
-<p class="note">When the card is removed, Bluetooth on the tachograph switches off; when it is inserted, it comes back on. TachoX reconnects by itself.</p></div><div class="tab-panel" role="tabpanel" id="tacho-p1" aria-labelledby="tacho-t1"><h3 class="tab-title">Stoneridge SE5000</h3><ol class="olist">
+<p class="note">When the card is removed, Bluetooth on the tachograph switches off; when it is inserted, it comes back on. TachoX reconnects automatically.</p></div><div class="tab-panel" role="tabpanel" id="tacho-p1" aria-labelledby="tacho-t1"><h3 class="tab-title">Stoneridge SE5000</h3><ol class="olist">
 <li>On the tachograph: <span class="path">OK → SETTINGS → Bluetooth → Enable Bluetooth → YES</span>, confirm with OK.</li>
 <li>With your card inserted: <span class="path">SETTINGS → Bluetooth → Pair new device?</span> → OK.</li>
 <li>In TachoX: <span class="path">Settings → Tachograph</span> → <b>Search</b>, then pick the SE5000. When the code appears on the tachograph, choose <b>YES</b>.</li>
@@ -88,7 +88,7 @@
 </ol>
 <p class="note">The SE5000 remembers the phone separately for each card. A new card needs no code: <span class="path">SETTINGS → Bluetooth → Paired devices</span> → your phone → <b>Connect to</b>.</p></div></div><h3>If pairing is lost</h3>
 <p>This happens when the card was removed or swapped. Remove the tachograph in your phone's Bluetooth settings, remove the pairing on the tachograph, then tap Search in TachoX and connect again. The app will tell you what to do.</p>
-<p>Once connected, the mode comes straight from the tachograph: the tachograph changes mode, so does TachoX. If the numbers differ, the tachograph is right.</p></div>
+<p>Once connected, the mode switches automatically with the tachograph. If the numbers differ, the tachograph is right.</p></div>
 </section><section class="chapter" id="card">
   <span class="chapter-no">Step 4</span>
   <h2>Download your driver card</h2>
@@ -98,13 +98,13 @@
 <li>Tap <b>Download the card</b>, from slot 1 or slot 2, and confirm.</li>
 <li>Wait for <b>Card downloaded</b>. The .ddd file is saved under <b>Card files</b>, where you can send it to your company or delete it.</li>
 </ol>
-<p class="note">The card records the date of the download: that is expected. Over Bluetooth, the Stoneridge SE5000 only gives the card in slot 1. To download the second driver's card, swap the cards, download, then put them back.</p>
-<p>Have a .ddd file from your company, email or a messenger? Open <span class="path">Tachograph → Load the card file</span>: those days in the log will match the card. On Android you can also read the card with a USB card reader.</p></div>
+<p class="note">The card records the date of the download: that is expected. Over Bluetooth, the Stoneridge SE5000 only gives the card in slot 1. To download the second driver's card, swap the cards, download, then put them back. With VDO DTCO 4.1 (without the “a”) the link and calculations work, but card download does not: it needs 4.1a or newer.</p>
+<p>Have a .ddd file from your company, email or a messenger? Open <span class="path">Tachograph → Load the card file</span>: the records for those days are replaced with the data from the card. On Android you can also read the card with a USB card reader.</p></div>
 </section><section class="chapter" id="screen">
   <span class="chapter-no">Step 5</span>
   <h2>How to read the main screen</h2>
   <p>The <span class="path">Driver</span> tab: everything you need on the road, on one screen, no scrolling.</p>
-  <div class="split wide" style="margin-top:20px"><div class="anno"><div class="device sm"><img src="../../img/app/en-01.webp?v=8" width="600" height="1304" loading="lazy" decoding="async" alt="TachoX main screen with numbered areas"></div><span class="pin" style="top:24%">1</span><span class="pin" style="top:52%">2</span><span class="pin" style="top:74%">3</span><span class="pin" style="top:85.5%">4</span><span class="pin" style="top:92.5%">5</span></div><ol class="legend"><li><b>Shift start and end</b><span>Country and time. To open or close a shift by hand, hold the card.</span></li><li><b>Current mode</b><span>How long the mode has lasted, how much driving is left before the break, and until what time.</span></li><li><b>Counters</b><span>Today out of 9 or 10 hours, the week out of 56, two weeks out of 90. The “10” badges are extensions left, “3/3” the reduced rests.</span></li><li><b>Mode buttons</b><span>Driving, Work, Availability, Rest. Hold to switch. With a tachograph, the mode changes by itself.</span></li><li><b>Tabs</b><span>Driver, Trips, Notes, Settings.</span></li></ol></div><p class="note">The calendar icon at the top right opens <b>History</b>: day and month, modes, countries and kilometres. Records can be edited.</p>
+  <div class="split wide" style="margin-top:20px"><div class="anno"><div class="device sm"><img src="../../img/app/en-01.webp?v=8" width="600" height="1304" loading="lazy" decoding="async" alt="TachoX main screen with numbered areas"></div><span class="pin" style="top:24%">1</span><span class="pin" style="top:52%">2</span><span class="pin" style="top:74%">3</span><span class="pin" style="top:85.5%">4</span><span class="pin" style="top:92.5%">5</span></div><ol class="legend"><li><b>Shift start and end</b><span>Country and time. To open or close a shift by hand, hold the card.</span></li><li><b>Current mode</b><span>How long the mode has lasted, how much driving is left before the break, and until what time.</span></li><li><b>Counters</b><span>Today out of 9 or 10 hours, the week out of 56, two weeks out of 90. The “10” badges are extensions left, “3/3” the reduced rests.</span></li><li><b>Mode buttons</b><span>Driving, Work, Availability, Rest. Hold to switch. With a tachograph, the mode changes automatically.</span></li><li><b>Tabs</b><span>Driver, Trips, Notes, Settings.</span></li></ol></div><p class="note">The calendar icon at the top right opens <b>History</b>: day and month, modes, countries and kilometres. Records can be edited.</p>
 </section><section class="chapter" id="ferry">
   <span class="chapter-no">Step 6</span>
   <h2>Ferry and train mode</h2>
