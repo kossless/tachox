@@ -20,3 +20,10 @@ Per country (ISO code), all optional:
 
 Publish by copying `bans.json` to the public repo `kossless/tacho-pilot-feeds` (branch `main`) and pushing.
 Check the result with `cd Packages/KabinaCore && swift test` and a decode of the file before publishing.
+
+# Website
+
+The site at https://tachox.eu is generated: edit the texts in `tools/content_<lang>.py` (privacy policy text in
+`tools/privacy-sections.html`), then run `python3 tools/build.py` from the repo root and commit the generated
+pages. `privacy/?l=xx` and `support/?l=xx` stay single pages for all four languages because the apps link them.
+Store links go into `STORES` in `tools/content.py`; while empty, the badges read "coming soon".

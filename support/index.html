@@ -3,178 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+<title>TachoX — Поддержка</title>
+<meta name="description" content="Помощь по TachoX: связь с разработчиком и ответы на частые вопросы.">
+<meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b111b" media="(prefers-color-scheme: dark)">
 <meta name="format-detection" content="telephone=no">
-<meta name="apple-mobile-web-app-title" content="TachoX">
-<title>TachoX — Support</title>
+<link rel="canonical" href="https://tachox.eu/support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TachoX">
+<meta property="og:title" content="TachoX — Поддержка">
+<meta property="og:description" content="Помощь по TachoX: связь с разработчиком и ответы на частые вопросы.">
+<meta property="og:url" content="https://tachox.eu/support/">
+<meta property="og:image" content="https://tachox.eu/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../img/favicon-64.png">
 <link rel="apple-touch-icon" href="../img/icon-192.png">
-<meta name="description" content="Contact TachoX support and find help with automatic driving detection, tachograph connection, and backups.">
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #f5f6f8; --card: #ffffff; --text: #15171c; --muted: #5b6270;
-    --accent: #2f6fe4; --line: #e3e6eb;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0b0d12; --card: #161a22; --text: #eef0f4; --muted: #9aa3b2; --accent: #6b9bff; --line: #262c38; }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
-  @supports (font: -apple-system-body) { html { font: -apple-system-body; } }
-  body {
-    margin: 0; background: var(--bg); color: var(--text);
-    font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  }
-  main {
-    max-width: 720px; margin: 0 auto;
-    padding: max(32px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
-             calc(64px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
-  }
-  p { overflow-wrap: break-word; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-  header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
-  .logo { width: 44px; height: 44px; border-radius: 11px; display: block; }
-  h1 { font-size: 1.625rem; margin: 0; }
-  .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 24px; }
-  .langs a {
-    display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
-    padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--card);
-    color: var(--text); text-decoration: none; font-size: .875rem;
-  }
-  .langs a:active { opacity: .7; }
-  @media (max-width: 600px) { .langs { gap: 6px; } .langs a { flex: 1 1 auto; padding: 0 10px; } }
-  @media (max-width: 360px) { .langs { display: grid; grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 360px) { .email { font-size: .875rem; padding: 8px 12px; } }
-  .langs a.on { background: var(--accent); border-color: var(--accent); color: #fff; }
-  section.lang + section.lang { margin-top: 48px; }
-  .js section.lang { display: none; }
-  .js section.lang.on { display: block; }
-  h2 { font-size: 1.25rem; margin: 0 0 4px; }
-  .date { color: var(--muted); font-size: .875rem; margin: 0 0 20px; }
-  .item { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 12px 0; }
-  .item h3 { font-size: 1rem; margin: 0 0 6px; }
-  .item p { margin: 0; color: var(--muted); }
-  footer { margin-top: 40px; color: var(--muted); font-size: .875rem; }
-  .item .intro { color: var(--text); }
-  .item .tip { margin-top: 12px; }
-  .email {
-    display: inline-flex; align-items: center; min-height: 44px; max-width: 100%; margin-top: 12px; padding: 8px 16px; border-radius: 999px;
-    background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; overflow-wrap: anywhere;
-  }
-  h2.faq { margin: 32px 0 4px; }
-  details.item summary:active { opacity: .7; }
-  details.item summary { cursor: pointer; list-style: none; font-weight: 700; display: flex; gap: 10px; justify-content: space-between; }
-  details.item summary::-webkit-details-marker { display: none; }
-  details.item summary::after { content: "+"; color: var(--muted); font-weight: 400; }
-  details.item[open] summary::after { content: "\2212"; }
-  details.item p { margin-top: 6px; }
-  .more { margin: 12px 0 0; font-size: .875rem; }
-  .more a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); }
-</style>
+<link rel="preload" href="../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=5">
+<script src="../assets/site.js?v=5" defer></script>
 </head>
 <body>
-<main>
-  <header>
-    <img class="logo" src="../img/icon-192.png" alt="TachoX" width="44" height="44">
-    <h1>TachoX</h1>
-  </header>
-
-  <nav class="langs">
-    <a href="?l=ru" data-l="ru">Русский</a>
-    <a href="?l=uk" data-l="uk">Українська</a>
-    <a href="?l=pl" data-l="pl">Polski</a>
-    <a href="?l=en" data-l="en">English</a>
-  </nav>
-
-  <section class="lang" data-l="ru" lang="ru">
-    <h2>Поддержка</h2>
-    <div class="item">
-      <p class="intro">Напишите нам, если нужна помощь с TachoX или вы заметили ошибку.</p>
-      <a class="email" href="mailto:tachox.app@gmail.com?subject=TachoX">tachox.app@gmail.com</a>
-      <p class="tip">Расскажите, что вы делали и что произошло. Укажите модель iPhone и версию TachoX. Номер версии есть в настройках приложения, в разделе «О приложении». Если прикладываете скриншот, скройте личные данные.</p></div>
-    <h2 class="faq">Быстрая помощь</h2>
-    <details class="item"><summary>Приложение не определяет езду при блокировке iPhone</summary>
-      <p>В настройках TachoX проверьте, включено ли «Автоматическое определение вождения». В разделе «Геолокация» убедитесь, что у приложения есть доступ «Всегда». Вождение и отдых можно отмечать вручную.</p></details>
-    <details class="item"><summary>Тахограф не подключается</summary>
-      <p>Проверьте, включён ли Bluetooth на iPhone и разрешён ли доступ для TachoX. В настройках приложения откройте «Тахограф» и нажмите «Искать». Если появится код сопряжения, сравните его на iPhone и тахографе. Если подключиться не удалось, пришлите модель тахографа и статус, который показывает приложение.</p></details>
-    <details class="item"><summary>Как сохранить резервную копию журнала?</summary>
-      <p>В настройках TachoX в разделе «Данные» выберите «Резервная копия». Сохраните файл там, где сможете открыть его позже, например в iCloud Drive. На новом iPhone выберите «Восстановить из копии» и укажите сохранённый файл. Восстановление заменит данные приложения на этом iPhone.</p></details>
-    <p class="more"><a href="../privacy/?l=ru">Политика конфиденциальности</a></p>
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-header">
+  <div class="shell header-row">
+    <a class="brand" href="../ru/" data-i18n-href="../{l}/" aria-label="TachoX"><img src="../img/icon-192.png" width="36" height="36" alt=""><span>Tacho<span class="x">X</span></span></a>
+    <nav class="nav" aria-label="Разделы сайта"><a href="../ru/features/" data-i18n-href="../{l}/features/" data-i18n data-ru="Возможности" data-uk="Можливості" data-pl="Funkcje" data-en="Features">Возможности</a><a href="../ru/guide/" data-i18n-href="../{l}/guide/" data-i18n data-ru="Как пользоваться" data-uk="Як користуватися" data-pl="Jak używać" data-en="How to use">Как пользоваться</a><a href="../ru/pricing/" data-i18n-href="../{l}/pricing/" data-i18n data-ru="Цены" data-uk="Ціни" data-pl="Ceny" data-en="Pricing">Цены</a><a href="../ru/faq/" data-i18n-href="../{l}/faq/" data-i18n data-ru="Вопросы" data-uk="Питання" data-pl="Pytania" data-en="FAQ">Вопросы</a><a href="../support/?l=ru" aria-current="page" data-i18n-href="../support/?l={l}" data-i18n data-ru="Поддержка" data-uk="Підтримка" data-pl="Pomoc" data-en="Support">Поддержка</a></nav>
+    <div class="header-tools">
+      <details class="drop"><summary aria-label="Язык"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span data-current-lang>RU</span></summary>
+        <div class="drop-panel"><a href="?l=ru" lang="ru" hreflang="ru" data-lang="ru" aria-current="true">Русский</a><a href="?l=uk" lang="uk" hreflang="uk" data-lang="uk" aria-current="false">Українська</a><a href="?l=pl" lang="pl" hreflang="pl" data-lang="pl" aria-current="false">Polski</a><a href="?l=en" lang="en" hreflang="en" data-lang="en" aria-current="false">English</a></div></details>
+      <details class="drop menu"><summary aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Меню</span></summary>
+        <div class="drop-panel menu-panel"><a href="../ru/features/" data-i18n-href="../{l}/features/" data-i18n data-ru="Возможности" data-uk="Можливості" data-pl="Funkcje" data-en="Features">Возможности</a><a href="../ru/guide/" data-i18n-href="../{l}/guide/" data-i18n data-ru="Как пользоваться" data-uk="Як користуватися" data-pl="Jak używać" data-en="How to use">Как пользоваться</a><a href="../ru/pricing/" data-i18n-href="../{l}/pricing/" data-i18n data-ru="Цены" data-uk="Ціни" data-pl="Ceny" data-en="Pricing">Цены</a><a href="../ru/faq/" data-i18n-href="../{l}/faq/" data-i18n data-ru="Вопросы" data-uk="Питання" data-pl="Pytania" data-en="FAQ">Вопросы</a><a href="../support/?l=ru" aria-current="page" data-i18n-href="../support/?l={l}" data-i18n data-ru="Поддержка" data-uk="Підтримка" data-pl="Pomoc" data-en="Support">Поддержка</a></div></details>
+    </div>
+  </div>
+</header>
+<main id="main"><div class="shell doc" style="padding-top:40px">
+<section class="lang" data-l="ru" lang="ru">
+    <span class="kicker">TachoX</span>
+    <h2 data-title="TachoX — Поддержка">Поддержка</h2>
+    <div class="contact" style="margin-top:20px">
+      <div class="card"><h3 style="margin-top:0">Написать нам</h3><p>Нужна помощь с TachoX или вы заметили ошибку? Напишите нам.</p>
+        <a class="mail" href="mailto:tachox.app@gmail.com?subject=TachoX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>tachox.app@gmail.com</a>
+        <p style="margin-top:14px;font-size:15px">Расскажите, что вы делали и что произошло. Укажите модель телефона, модель тахографа и версию TachoX (Настройки → О приложении). Если прикладываете скриншот, скройте личные данные.</p></div>
+      <div class="card"><h3 style="margin-top:0">Найти ответ самому</h3><p>Пошаговая инструкция и ответы на частые вопросы.</p>
+        <p style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-line" href="../ru/guide/">Как пользоваться</a><a class="btn btn-line" href="../ru/faq/">Вопросы</a></p></div>
+    </div>
+    <h2 style="font-size:24px;margin:40px 0 14px">Быстрая помощь</h2>
+    <details class="qa"><summary>Приложение не определяет езду, когда телефон заблокирован</summary><div class="a"><p>В настройках TachoX проверьте, включено ли «Автоопределение езды». В разделе «Геолокация» убедитесь, что у приложения есть доступ «Всегда». Вождение и отдых можно отмечать и вручную.</p></div></details><details class="qa"><summary>Тахограф не подключается</summary><div class="a"><p>Проверьте, включён ли Bluetooth на телефоне и разрешён ли доступ для TachoX. На тахографе должна быть вставлена карта и разрешена передача данных (ITS). В приложении откройте «Тахограф» и нажмите «Искать». Если появится код, сравните его на телефоне и тахографе. Пошагово — в <a href="../ru/guide/#tacho">инструкции</a>. Не помогло — пришлите модель тахографа и статус, который показывает приложение.</p></div></details><details class="qa"><summary>Как сохранить резервную копию журнала?</summary><div class="a"><p>В настройках TachoX в разделе «Данные» выберите «Резервная копия» или подключите Google Диск. На новом телефоне выберите «Восстановить из копии». Восстановление заменит данные приложения на этом телефоне.</p></div></details>
+    <p style="margin-top:20px"><a href="../privacy/?l=ru">Конфиденциальность</a></p>
   </section>
-
-  <section class="lang" data-l="uk" lang="uk">
-    <h2>Підтримка</h2>
-    <div class="item">
-      <p class="intro">Потрібна допомога з TachoX чи хочете повідомити про проблему? Напишіть нам.</p>
-      <a class="email" href="mailto:tachox.app@gmail.com?subject=TachoX">tachox.app@gmail.com</a>
-      <p class="tip">Розкажіть, що ви робили і що сталося. Укажіть модель iPhone та версію TachoX. Версія вказана в розділі «Про застосунок» у налаштуваннях TachoX. Якщо додаєте знімок екрана, приховайте особисті дані.</p></div>
-    <h2 class="faq">Швидка допомога</h2>
-    <details class="item"><summary>Застосунок не розпізнає керування, коли iPhone заблоковано</summary>
-      <p>У налаштуваннях TachoX перевірте, чи ввімкнено «Автоматичне визначення керування». У розділі «Геолокація» переконайтеся, що застосунок має доступ «Завжди». Керування та відпочинок можна позначати вручну.</p></details>
-    <details class="item"><summary>Тахограф не підключається</summary>
-      <p>Перевірте, чи ввімкнено Bluetooth на iPhone та чи має TachoX доступ до нього. У налаштуваннях застосунку відкрийте «Тахограф» і натисніть «Шукати». Якщо з’явиться код сполучення, звірте його на iPhone і тахографі. Якщо підключитися не вдалося, надішліть модель тахографа та стан, який показує застосунок.</p></details>
-    <details class="item"><summary>Як зберегти резервну копію журналу?</summary>
-      <p>У налаштуваннях TachoX у розділі «Дані» виберіть «Резервна копія». Збережіть файл там, де зможете відкрити його згодом, наприклад в iCloud Drive. На новому iPhone виберіть «Відновити з копії» та вкажіть збережений файл. Відновлення замінить дані застосунку на цьому iPhone.</p></details>
-    <p class="more"><a href="../privacy/?l=uk">Політика конфіденційності</a></p>
+<section class="lang" data-l="uk" lang="uk">
+    <span class="kicker">TachoX</span>
+    <h2 data-title="TachoX — Підтримка">Підтримка</h2>
+    <div class="contact" style="margin-top:20px">
+      <div class="card"><h3 style="margin-top:0">Написати нам</h3><p>Потрібна допомога з TachoX чи помітили помилку? Напишіть нам.</p>
+        <a class="mail" href="mailto:tachox.app@gmail.com?subject=TachoX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>tachox.app@gmail.com</a>
+        <p style="margin-top:14px;font-size:15px">Розкажіть, що ви робили і що сталося. Укажіть модель телефона, модель тахографа і версію TachoX (Налаштування → Про застосунок). Якщо додаєте знімок екрана, приховайте особисті дані.</p></div>
+      <div class="card"><h3 style="margin-top:0">Знайти відповідь самому</h3><p>Покрокова інструкція і відповіді на часті питання.</p>
+        <p style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-line" href="../uk/guide/">Як користуватися</a><a class="btn btn-line" href="../uk/faq/">Питання</a></p></div>
+    </div>
+    <h2 style="font-size:24px;margin:40px 0 14px">Швидка допомога</h2>
+    <details class="qa"><summary>Застосунок не визначає їзду, коли телефон заблоковано</summary><div class="a"><p>У налаштуваннях TachoX перевірте, чи ввімкнено «Автовизначення їзди». У розділі «Геолокація» переконайтеся, що застосунок має доступ «Завжди». Керування і відпочинок можна позначати і вручну.</p></div></details><details class="qa"><summary>Тахограф не підключається</summary><div class="a"><p>Перевірте, чи ввімкнено Bluetooth на телефоні і чи має TachoX доступ до нього. У тахографі має бути вставлена картка і дозволена передача даних (ITS). У застосунку відкрийте «Тахограф» і натисніть «Шукати». Якщо з'явиться код, звірте його на телефоні й тахографі. Покроково — в <a href="../uk/guide/#tacho">інструкції</a>. Не допомогло — надішліть модель тахографа і статус, який показує застосунок.</p></div></details><details class="qa"><summary>Як зберегти резервну копію журналу?</summary><div class="a"><p>У налаштуваннях TachoX у розділі «Дані» виберіть «Резервна копія» або підключіть Google Диск. На новому телефоні виберіть «Відновити з копії». Відновлення замінить дані застосунку на цьому телефоні.</p></div></details>
+    <p style="margin-top:20px"><a href="../privacy/?l=uk">Конфіденційність</a></p>
   </section>
-
-  <section class="lang" data-l="pl" lang="pl">
-    <h2>Pomoc</h2>
-    <div class="item">
-      <p class="intro">Potrzebujesz pomocy z TachoX lub chcesz zgłosić problem? Napisz do nas.</p>
-      <a class="email" href="mailto:tachox.app@gmail.com?subject=TachoX">tachox.app@gmail.com</a>
-      <p class="tip">Napisz, co robiłeś i co się stało. Podaj model iPhone’a oraz wersję TachoX. Numer wersji znajdziesz w ustawieniach TachoX, w sekcji „O aplikacji”. Jeśli załączasz zrzut ekranu, zasłoń dane osobowe.</p></div>
-    <h2 class="faq">Szybka pomoc</h2>
-    <details class="item"><summary>Aplikacja nie wykrywa jazdy przy zablokowanym iPhonie</summary>
-      <p>Sprawdź w ustawieniach TachoX, czy automatyczne wykrywanie jazdy jest włączone. W sekcji lokalizacji sprawdź, czy aplikacja ma dostęp „Zawsze”. Jazdę i odpoczynek możesz też rejestrować ręcznie.</p></details>
-    <details class="item"><summary>Tachograf się nie łączy</summary>
-      <p>Sprawdź, czy Bluetooth jest włączony na iPhonie i czy TachoX ma do niego dostęp. W ustawieniach aplikacji otwórz „Tachograf” i stuknij „Szukaj”. Jeśli pojawi się kod parowania, sprawdź, czy na iPhonie i tachografie jest taki sam. Jeśli połączenie nadal nie działa, podaj model tachografu i stan wyświetlany w aplikacji.</p></details>
-    <details class="item"><summary>Jak zrobić kopię zapasową dziennika?</summary>
-      <p>W ustawieniach TachoX w sekcji „Dane” wybierz „Kopia zapasowa”. Zapisz plik w miejscu, z którego możesz go później otworzyć, na przykład w iCloud Drive. Na nowym iPhonie wybierz „Przywróć z kopii” i wskaż zapisany plik. Przywrócenie zastąpi dane aplikacji na tym iPhonie.</p></details>
-    <p class="more"><a href="../privacy/?l=pl">Polityka prywatności</a></p>
+<section class="lang" data-l="pl" lang="pl">
+    <span class="kicker">TachoX</span>
+    <h2 data-title="TachoX — Pomoc">Pomoc</h2>
+    <div class="contact" style="margin-top:20px">
+      <div class="card"><h3 style="margin-top:0">Napisz do nas</h3><p>Potrzebujesz pomocy z TachoX lub zauważyłeś błąd? Napisz do nas.</p>
+        <a class="mail" href="mailto:tachox.app@gmail.com?subject=TachoX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>tachox.app@gmail.com</a>
+        <p style="margin-top:14px;font-size:15px">Napisz, co robiłeś i co się stało. Podaj model telefonu, model tachografu i wersję TachoX (Ustawienia → O aplikacji). Jeśli załączasz zrzut ekranu, zasłoń dane osobowe.</p></div>
+      <div class="card"><h3 style="margin-top:0">Znajdź odpowiedź sam</h3><p>Instrukcja krok po kroku i odpowiedzi na częste pytania.</p>
+        <p style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-line" href="../pl/guide/">Jak używać</a><a class="btn btn-line" href="../pl/faq/">Pytania</a></p></div>
+    </div>
+    <h2 style="font-size:24px;margin:40px 0 14px">Szybka pomoc</h2>
+    <details class="qa"><summary>Aplikacja nie wykrywa jazdy przy zablokowanym telefonie</summary><div class="a"><p>W ustawieniach TachoX sprawdź, czy „Wykrywanie jazdy” jest włączone. W sekcji „Lokalizacja” upewnij się, że aplikacja ma dostęp „Zawsze”. Jazdę i odpoczynek możesz też zapisywać ręcznie.</p></div></details><details class="qa"><summary>Tachograf się nie łączy</summary><div class="a"><p>Sprawdź, czy Bluetooth w telefonie jest włączony i czy TachoX ma do niego dostęp. W tachografie musi być włożona karta i dozwolone przekazywanie danych (ITS). W aplikacji otwórz „Tachograf” i stuknij „Szukaj”. Jeśli pojawi się kod, porównaj go na telefonie i tachografie. Krok po kroku — w <a href="../pl/guide/#tacho">instrukcji</a>. Nie pomogło — przyślij model tachografu i stan pokazywany w aplikacji.</p></div></details><details class="qa"><summary>Jak zrobić kopię zapasową dziennika?</summary><div class="a"><p>W ustawieniach TachoX w sekcji „Dane” wybierz „Kopia zapasowa” lub podłącz Dysk Google. Na nowym telefonie wybierz „Przywróć z kopii”. Przywrócenie zastąpi dane aplikacji na tym telefonie.</p></div></details>
+    <p style="margin-top:20px"><a href="../privacy/?l=pl">Prywatność</a></p>
   </section>
-
-  <section class="lang" data-l="en" lang="en">
-    <h2>Support</h2>
-    <div class="item">
-      <p class="intro">Need help with TachoX or want to report a problem? Email us.</p>
-      <a class="email" href="mailto:tachox.app@gmail.com?subject=TachoX">tachox.app@gmail.com</a>
-      <p class="tip">Tell us what you were doing, what happened, and which iPhone and app version you use. In TachoX, go to Settings and look for Version under About. If you attach a screenshot, cover any personal details.</p></div>
-    <h2 class="faq">Quick help</h2>
-    <details class="item"><summary>Driving isn’t detected when my phone is locked</summary>
-      <p>In TachoX, open Settings and check that automatic driving detection is on. Under Location, check that the app is allowed to use your location Always. If you prefer, you can record driving and rest manually.</p></details>
-    <details class="item"><summary>My tachograph won’t connect</summary>
-      <p>On your iPhone, check that Bluetooth is on and that TachoX can use it. In the app, go to Settings, open Tachograph and tap Search. If the devices ask for a pairing code, check that both show the same number. If the problem persists, send us the tachograph model and the status shown in the app.</p></details>
-    <details class="item"><summary>How do I back up my log?</summary>
-      <p>In TachoX, go to Settings, find the Data section and tap Back up. Save the file somewhere you can access later, such as iCloud Drive. Use Restore from backup on your new iPhone and select that file. Restoring replaces the app data on that iPhone.</p></details>
-    <p class="more"><a href="../privacy/?l=en">Privacy policy</a></p>
+<section class="lang" data-l="en" lang="en">
+    <span class="kicker">TachoX</span>
+    <h2 data-title="TachoX — Support">Support</h2>
+    <div class="contact" style="margin-top:20px">
+      <div class="card"><h3 style="margin-top:0">Email us</h3><p>Need help with TachoX or found a bug? Email us.</p>
+        <a class="mail" href="mailto:tachox.app@gmail.com?subject=TachoX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>tachox.app@gmail.com</a>
+        <p style="margin-top:14px;font-size:15px">Tell us what you were doing and what happened, and include your phone model, tachograph model and TachoX version (Settings → About). If you attach a screenshot, cover any personal details.</p></div>
+      <div class="card"><h3 style="margin-top:0">Find the answer yourself</h3><p>The step-by-step guide and answers to common questions.</p>
+        <p style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-line" href="../en/guide/">How to use</a><a class="btn btn-line" href="../en/faq/">FAQ</a></p></div>
+    </div>
+    <h2 style="font-size:24px;margin:40px 0 14px">Quick help</h2>
+    <details class="qa"><summary>Driving isn&#x27;t detected when my phone is locked</summary><div class="a"><p>In TachoX Settings, check that Auto driving detection is on. Under Location, make sure the app is allowed to use your location Always. You can also record driving and rest by hand.</p></div></details><details class="qa"><summary>My tachograph won&#x27;t connect</summary><div class="a"><p>Check that Bluetooth is on and that TachoX may use it. The driver card must be in the tachograph and data sharing (ITS) allowed. In the app, open Tachograph and tap Search. If a code appears, check that both show the same number. Step by step: see the <a href="../en/guide/#tacho">guide</a>. Still stuck? Send us the tachograph model and the status shown in the app.</p></div></details><details class="qa"><summary>How do I back up my log?</summary><div class="a"><p>In TachoX Settings, under Data, tap Back up, or connect Google Drive. On a new phone, choose Restore from backup. Restoring replaces the app data on that phone.</p></div></details>
+    <p style="margin-top:20px"><a href="../privacy/?l=en">Privacy</a></p>
   </section>
-
-  <footer>© 2026 Kostiantyn Holovko · TachoX</footer>
-</main>
-<script>
-  (function () {
-    var langs = ["ru", "uk", "pl", "en"];
-    function pick() {
-      var q = new URLSearchParams(location.search).get("l");
-      if (langs.indexOf(q) >= 0) return q;
-      var n = (navigator.language || "en").slice(0, 2).toLowerCase();
-      return langs.indexOf(n) >= 0 ? n : "en";
-    }
-    function show(l) {
-      document.querySelectorAll("section.lang").forEach(function (s) {
-        var on = s.dataset.l === l;
-        s.classList.toggle("on", on);
-        if (on) document.title = "TachoX — " + s.querySelector("h2").textContent;
-      });
-      document.querySelectorAll(".langs a").forEach(function (a) { a.classList.toggle("on", a.dataset.l === l); });
-      document.documentElement.lang = l;
-    }
-    document.documentElement.classList.add("js");
-    show(pick());
-  })();
-</script>
+</div></main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <div><a class="brand" href="../ru/"><img src="../img/icon-192.png" width="36" height="36" alt=""><span>Tacho<span class="x">X</span></span></a>
+        <p class="disclaimer" data-i18n data-ru="TachoX — помощник водителя и не заменяет тахограф. Юридическую силу имеют записи тахографа и карты водителя." data-uk="TachoX — помічник водія і не замінює тахограф. Юридичну силу мають записи тахографа і картки водія." data-pl="TachoX jest pomocnikiem kierowcy i nie zastępuje tachografu. Moc prawną mają zapisy tachografu i karty kierowcy." data-en="TachoX is a driver&#x27;s assistant and does not replace the tachograph. The tachograph and driver card records are the legal record.">TachoX — помощник водителя и не заменяет тахограф. Юридическую силу имеют записи тахографа и карты водителя.</p></div>
+      <div><h4 data-i18n data-ru="Приложение" data-uk="Застосунок" data-pl="Aplikacja" data-en="App">Приложение</h4><ul class="foot-links"><li><a href="../ru/" data-i18n-href="../{l}/" data-i18n data-ru="Главная" data-uk="Головна" data-pl="Strona główna" data-en="Home">Главная</a></li><li><a href="../ru/features/" data-i18n-href="../{l}/features/" data-i18n data-ru="Возможности" data-uk="Можливості" data-pl="Funkcje" data-en="Features">Возможности</a></li><li><a href="../ru/pricing/" data-i18n-href="../{l}/pricing/" data-i18n data-ru="Цены" data-uk="Ціни" data-pl="Ceny" data-en="Pricing">Цены</a></li></ul></div>
+      <div><h4 data-i18n data-ru="Помощь" data-uk="Допомога" data-pl="Pomoc" data-en="Help">Помощь</h4><ul class="foot-links"><li><a href="../ru/guide/" data-i18n-href="../{l}/guide/" data-i18n data-ru="Как пользоваться" data-uk="Як користуватися" data-pl="Jak używać" data-en="How to use">Как пользоваться</a></li><li><a href="../ru/faq/" data-i18n-href="../{l}/faq/" data-i18n data-ru="Вопросы" data-uk="Питання" data-pl="Pytania" data-en="FAQ">Вопросы</a></li><li><a href="../support/?l=ru" data-i18n-href="../support/?l={l}" data-i18n data-ru="Поддержка" data-uk="Підтримка" data-pl="Pomoc" data-en="Support">Поддержка</a></li><li><a href="../privacy/?l=ru" data-i18n-href="../privacy/?l={l}" data-i18n data-ru="Конфиденциальность" data-uk="Конфіденційність" data-pl="Prywatność" data-en="Privacy">Конфиденциальность</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Константин Головко</span><a href="mailto:tachox.app@gmail.com" style="color:inherit">tachox.app@gmail.com</a></div>
+  </div>
+</footer>
 </body>
 </html>

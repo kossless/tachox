@@ -3,77 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+<title>TachoX — Политика конфиденциальности</title>
+<meta name="description" content="Как TachoX обращается с вашими данными.">
+<meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b111b" media="(prefers-color-scheme: dark)">
 <meta name="format-detection" content="telephone=no">
-<meta name="apple-mobile-web-app-title" content="TachoX">
-<title>TachoX — Privacy Policy</title>
+<link rel="canonical" href="https://tachox.eu/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TachoX">
+<meta property="og:title" content="TachoX — Политика конфиденциальности">
+<meta property="og:description" content="Как TachoX обращается с вашими данными.">
+<meta property="og:url" content="https://tachox.eu/privacy/">
+<meta property="og:image" content="https://tachox.eu/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../img/favicon-64.png">
 <link rel="apple-touch-icon" href="../img/icon-192.png">
-<meta name="description" content="TachoX privacy policy: your data stays on your phone.">
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #f5f6f8; --card: #ffffff; --text: #15171c; --muted: #5b6270;
-    --accent: #2f6fe4; --line: #e3e6eb;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0b0d12; --card: #161a22; --text: #eef0f4; --muted: #9aa3b2; --accent: #6b9bff; --line: #262c38; }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
-  @supports (font: -apple-system-body) { html { font: -apple-system-body; } }
-  body {
-    margin: 0; background: var(--bg); color: var(--text);
-    font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  }
-  main {
-    max-width: 720px; margin: 0 auto;
-    padding: max(32px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
-             calc(64px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
-  }
-  p { overflow-wrap: break-word; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-  header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
-  .logo { width: 44px; height: 44px; border-radius: 11px; display: block; }
-  h1 { font-size: 1.625rem; margin: 0; }
-  .langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 24px; }
-  .langs a {
-    display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
-    padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--card);
-    color: var(--text); text-decoration: none; font-size: .875rem;
-  }
-  .langs a:active { opacity: .7; }
-  @media (max-width: 600px) { .langs { gap: 6px; } .langs a { flex: 1 1 auto; padding: 0 10px; } }
-  @media (max-width: 360px) { .langs { display: grid; grid-template-columns: 1fr 1fr; } }
-  .langs a.on { background: var(--accent); border-color: var(--accent); color: #fff; }
-  section.lang + section.lang { margin-top: 48px; }
-  .js section.lang { display: none; }
-  .js section.lang.on { display: block; }
-  h2 { font-size: 1.25rem; margin: 0 0 4px; }
-  .date { color: var(--muted); font-size: .875rem; margin: 0 0 20px; }
-  .item { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 12px 0; }
-  .item h3 { font-size: 1rem; margin: 0 0 6px; }
-  .item p { margin: 0; color: var(--muted); }
-  footer { margin-top: 40px; color: var(--muted); font-size: .875rem; }
-</style>
+<link rel="preload" href="../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=5">
+<script src="../assets/site.js?v=5" defer></script>
 </head>
 <body>
-<main>
-  <header>
-    <img class="logo" src="../img/icon-192.png" alt="TachoX" width="44" height="44">
-    <h1>TachoX</h1>
-  </header>
-
-  <nav class="langs">
-    <a href="?l=ru" data-l="ru">Русский</a>
-    <a href="?l=uk" data-l="uk">Українська</a>
-    <a href="?l=pl" data-l="pl">Polski</a>
-    <a href="?l=en" data-l="en">English</a>
-  </nav>
-
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-header">
+  <div class="shell header-row">
+    <a class="brand" href="../ru/" data-i18n-href="../{l}/" aria-label="TachoX"><img src="../img/icon-192.png" width="36" height="36" alt=""><span>Tacho<span class="x">X</span></span></a>
+    <nav class="nav" aria-label="Разделы сайта"><a href="../ru/features/" data-i18n-href="../{l}/features/" data-i18n data-ru="Возможности" data-uk="Можливості" data-pl="Funkcje" data-en="Features">Возможности</a><a href="../ru/guide/" data-i18n-href="../{l}/guide/" data-i18n data-ru="Как пользоваться" data-uk="Як користуватися" data-pl="Jak używać" data-en="How to use">Как пользоваться</a><a href="../ru/pricing/" data-i18n-href="../{l}/pricing/" data-i18n data-ru="Цены" data-uk="Ціни" data-pl="Ceny" data-en="Pricing">Цены</a><a href="../ru/faq/" data-i18n-href="../{l}/faq/" data-i18n data-ru="Вопросы" data-uk="Питання" data-pl="Pytania" data-en="FAQ">Вопросы</a><a href="../support/?l=ru" data-i18n-href="../support/?l={l}" data-i18n data-ru="Поддержка" data-uk="Підтримка" data-pl="Pomoc" data-en="Support">Поддержка</a></nav>
+    <div class="header-tools">
+      <details class="drop"><summary aria-label="Язык"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span data-current-lang>RU</span></summary>
+        <div class="drop-panel"><a href="?l=ru" lang="ru" hreflang="ru" data-lang="ru" aria-current="true">Русский</a><a href="?l=uk" lang="uk" hreflang="uk" data-lang="uk" aria-current="false">Українська</a><a href="?l=pl" lang="pl" hreflang="pl" data-lang="pl" aria-current="false">Polski</a><a href="?l=en" lang="en" hreflang="en" data-lang="en" aria-current="false">English</a></div></details>
+      <details class="drop menu"><summary aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Меню</span></summary>
+        <div class="drop-panel menu-panel"><a href="../ru/features/" data-i18n-href="../{l}/features/" data-i18n data-ru="Возможности" data-uk="Можливості" data-pl="Funkcje" data-en="Features">Возможности</a><a href="../ru/guide/" data-i18n-href="../{l}/guide/" data-i18n data-ru="Как пользоваться" data-uk="Як користуватися" data-pl="Jak używać" data-en="How to use">Как пользоваться</a><a href="../ru/pricing/" data-i18n-href="../{l}/pricing/" data-i18n data-ru="Цены" data-uk="Ціни" data-pl="Ceny" data-en="Pricing">Цены</a><a href="../ru/faq/" data-i18n-href="../{l}/faq/" data-i18n data-ru="Вопросы" data-uk="Питання" data-pl="Pytania" data-en="FAQ">Вопросы</a><a href="../support/?l=ru" data-i18n-href="../support/?l={l}" data-i18n data-ru="Поддержка" data-uk="Підтримка" data-pl="Pomoc" data-en="Support">Поддержка</a></div></details>
+    </div>
+  </div>
+</header>
+<main id="main"><div class="shell doc" style="padding-top:40px">
   <section class="lang" data-l="ru" lang="ru">
-    <h2>Политика конфиденциальности</h2>
+    <h2 data-title="TachoX — Политика конфиденциальности">Политика конфиденциальности</h2>
     <p class="date">Действует с 24 ноября 2026 г.</p>
     <div class="item"><h3>Ваши данные остаются на телефоне</h3>
       <p>Журнал, поездки, маршруты, заметки, фото и голосовые заметки хранятся только на вашем телефоне. У TachoX нет сервера. Мы не собираем, не продаём и не передаём ваши данные, не показываем рекламу и не используем аналитику или отслеживание.</p></div>
@@ -98,7 +63,7 @@
   </section>
 
   <section class="lang" data-l="uk" lang="uk">
-    <h2>Політика конфіденційності</h2>
+    <h2 data-title="TachoX — Політика конфіденційності">Політика конфіденційності</h2>
     <p class="date">Діє з 24 листопада 2026 р.</p>
     <div class="item"><h3>Ваші дані залишаються на телефоні</h3>
       <p>Журнал, поїздки, маршрути, нотатки, фото й голосові нотатки зберігаються лише на вашому телефоні. У TachoX немає сервера. Ми не збираємо, не продаємо й не передаємо ваші дані, не показуємо рекламу й не використовуємо аналітику чи відстеження.</p></div>
@@ -123,7 +88,7 @@
   </section>
 
   <section class="lang" data-l="pl" lang="pl">
-    <h2>Polityka prywatności</h2>
+    <h2 data-title="TachoX — Polityka prywatności">Polityka prywatności</h2>
     <p class="date">Obowiązuje od 24 listopada 2026 r.</p>
     <div class="item"><h3>Twoje dane zostają w telefonie</h3>
       <p>Dziennik, trasy, notatki, zdjęcia i notatki głosowe są przechowywane tylko w Twoim telefonie. TachoX nie ma serwera. Nie zbieramy, nie sprzedajemy ani nie udostępniamy Twoich danych, nie wyświetlamy reklam i nie używamy analityki ani śledzenia.</p></div>
@@ -148,7 +113,7 @@
   </section>
 
   <section class="lang" data-l="en" lang="en">
-    <h2>Privacy Policy</h2>
+    <h2 data-title="TachoX — Privacy Policy">Privacy Policy</h2>
     <p class="date">Effective 24 November 2026</p>
     <div class="item"><h3>Your data stays on your phone</h3>
       <p>The log, trips, routes, notes, photos and voice notes are stored only on your phone. TachoX has no server. We do not collect, sell or share your data, show ads, or use analytics or tracking.</p></div>
@@ -172,25 +137,17 @@
       <p>Kostiantyn Holovko. If this policy changes, the new version will appear on this page.</p></div>
   </section>
 
-  <footer>© 2026 Kostiantyn Holovko · TachoX</footer>
-</main>
-<script>
-  (function () {
-    var langs = ["ru", "uk", "pl", "en"];
-    function pick() {
-      var q = new URLSearchParams(location.search).get("l");
-      if (langs.indexOf(q) >= 0) return q;
-      var n = (navigator.language || "en").slice(0, 2).toLowerCase();
-      return langs.indexOf(n) >= 0 ? n : "en";
-    }
-    function show(l) {
-      document.querySelectorAll("section.lang").forEach(function (s) { s.classList.toggle("on", s.dataset.l === l); });
-      document.querySelectorAll(".langs a").forEach(function (a) { a.classList.toggle("on", a.dataset.l === l); });
-      document.documentElement.lang = l;
-    }
-    document.documentElement.classList.add("js");
-    show(pick());
-  })();
-</script>
+</div></main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <div><a class="brand" href="../ru/"><img src="../img/icon-192.png" width="36" height="36" alt=""><span>Tacho<span class="x">X</span></span></a>
+        <p class="disclaimer" data-i18n data-ru="TachoX — помощник водителя и не заменяет тахограф. Юридическую силу имеют записи тахографа и карты водителя." data-uk="TachoX — помічник водія і не замінює тахограф. Юридичну силу мають записи тахографа і картки водія." data-pl="TachoX jest pomocnikiem kierowcy i nie zastępuje tachografu. Moc prawną mają zapisy tachografu i karty kierowcy." data-en="TachoX is a driver&#x27;s assistant and does not replace the tachograph. The tachograph and driver card records are the legal record.">TachoX — помощник водителя и не заменяет тахограф. Юридическую силу имеют записи тахографа и карты водителя.</p></div>
+      <div><h4 data-i18n data-ru="Приложение" data-uk="Застосунок" data-pl="Aplikacja" data-en="App">Приложение</h4><ul class="foot-links"><li><a href="../ru/" data-i18n-href="../{l}/" data-i18n data-ru="Главная" data-uk="Головна" data-pl="Strona główna" data-en="Home">Главная</a></li><li><a href="../ru/features/" data-i18n-href="../{l}/features/" data-i18n data-ru="Возможности" data-uk="Можливості" data-pl="Funkcje" data-en="Features">Возможности</a></li><li><a href="../ru/pricing/" data-i18n-href="../{l}/pricing/" data-i18n data-ru="Цены" data-uk="Ціни" data-pl="Ceny" data-en="Pricing">Цены</a></li></ul></div>
+      <div><h4 data-i18n data-ru="Помощь" data-uk="Допомога" data-pl="Pomoc" data-en="Help">Помощь</h4><ul class="foot-links"><li><a href="../ru/guide/" data-i18n-href="../{l}/guide/" data-i18n data-ru="Как пользоваться" data-uk="Як користуватися" data-pl="Jak używać" data-en="How to use">Как пользоваться</a></li><li><a href="../ru/faq/" data-i18n-href="../{l}/faq/" data-i18n data-ru="Вопросы" data-uk="Питання" data-pl="Pytania" data-en="FAQ">Вопросы</a></li><li><a href="../support/?l=ru" data-i18n-href="../support/?l={l}" data-i18n data-ru="Поддержка" data-uk="Підтримка" data-pl="Pomoc" data-en="Support">Поддержка</a></li><li><a href="../privacy/?l=ru" data-i18n-href="../privacy/?l={l}" data-i18n data-ru="Конфиденциальность" data-uk="Конфіденційність" data-pl="Prywatność" data-en="Privacy">Конфиденциальность</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Константин Головко</span><a href="mailto:tachox.app@gmail.com" style="color:inherit">tachox.app@gmail.com</a></div>
+  </div>
+</footer>
 </body>
 </html>

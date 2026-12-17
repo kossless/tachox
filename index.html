@@ -1,152 +1,46 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#090e17">
-  <meta name="description" content="TachoX помогает водителям грузовиков видеть остаток времени вождения, планировать отдых и вести журнал смены.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="TachoX — время вождения и отдыха">
-  <meta property="og:description" content="Таймеры смены, журнал активностей и подключение к совместимому тахографу.">
-  <meta property="og:image" content="https://kossless.github.io/tachox/img/tachox-road.webp">
-  <link rel="icon" type="image/png" href="img/favicon-64.png">
-  <link rel="apple-touch-icon" href="img/icon-192.png">
-  <link rel="preload" as="image" href="img/tachox-road.webp">
-  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site.css?v=4">
-  <script src="assets/site.js?v=3" defer></script>
-  <title>TachoX — время вождения и отдыха</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TachoX</title>
+<meta name="description" content="TachoX connects straight to your smart tachograph over Bluetooth, no dongle, and keeps your driving and rest times under Regulation 561/2006 and AETR.">
+<meta name="theme-color" content="#101a29">
+<link rel="canonical" href="https://tachox.eu/">
+<link rel="alternate" hreflang="ru" href="https://tachox.eu/ru/">
+<link rel="alternate" hreflang="uk" href="https://tachox.eu/uk/">
+<link rel="alternate" hreflang="pl" href="https://tachox.eu/pl/">
+<link rel="alternate" hreflang="en" href="https://tachox.eu/en/">
+<link rel="alternate" hreflang="x-default" href="https://tachox.eu/">
+<meta property="og:title" content="TachoX">
+<meta property="og:description" content="TachoX connects straight to your smart tachograph over Bluetooth, no dongle, and keeps your driving and rest times under Regulation 561/2006 and AETR.">
+<meta property="og:image" content="https://tachox.eu/img/og.jpg">
+<link rel="icon" type="image/png" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<script>
+(function () {
+  var langs = ["ru", "uk", "pl", "en"], l = null;
+  try { l = localStorage.getItem("tachox.lang"); } catch (e) {}
+  if (langs.indexOf(l) < 0) {
+    var list = navigator.languages || [navigator.language || "en"];
+    for (var i = 0; i < list.length && langs.indexOf(l) < 0; i++) {
+      var c = String(list[i]).slice(0, 2).toLowerCase();
+      if (c === "be") c = "ru";
+      if (langs.indexOf(c) >= 0) l = c;
+    }
+  }
+  location.replace((langs.indexOf(l) >= 0 ? l : "en") + "/" + location.hash);
+})();
+</script>
+<link rel="stylesheet" href="assets/site.css?v=5">
+<script src="assets/site.js?v=5" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main" data-text="skip">К содержанию</a>
-  <header class="site-header">
-    <div class="shell header-layout">
-      <a class="brand" href="./" aria-label="TachoX">
-        <img src="img/icon-192.png" width="38" height="38" alt="">
-        <span>Tacho<span class="brand-x">X</span></span>
-      </a>
-      <nav class="main-nav" aria-label="Навигация" data-label="navigation">
-        <a href="#demo" data-text="viewDemo">Смотреть демо</a>
-        <a href="#features" data-text="features">Возможности</a>
-        <a href="support/?l=ru" data-route="support" data-text="support">Поддержка</a>
-      </nav>
-      <div class="locale">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
-        <select id="language" aria-label="Язык" data-label="language">
-          <option value="ru" lang="ru">Русский</option>
-          <option value="uk" lang="uk">Українська</option>
-          <option value="pl" lang="pl">Polski</option>
-          <option value="en" lang="en">English</option>
-        </select>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="headline">
-      <div class="shell hero-layout">
-        <div class="hero-copy">
-          <p class="eyebrow"><span aria-hidden="true"></span><span data-text="audience">Для водителей грузовиков</span></p>
-          <h1 id="headline"><span data-text="headline">Сколько ещё</span><br><em data-text="headlineAccent">можно ехать?</em></h1>
-          <p class="lead" data-text="lead">Остаток времени за рулём, ближайшая пауза и журнал смены в одном приложении.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#demo"><span data-text="viewDemo">Смотреть демо</span><span aria-hidden="true">↘</span></a>
-            <a class="button button-text" href="#features" data-text="features">Возможности</a>
-          </div>
-          <p class="platforms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><rect x="7" y="2.75" width="10" height="18.5" rx="2.5"/><path d="M10 17.75h4"/></svg> iOS <span aria-hidden="true">·</span> Android</p>
-        </div>
-
-        <section class="demo" id="demo" data-mode="driving" tabindex="-1" aria-label="Демонстрация TachoX" data-label="demoRegion">
-          <div class="demo-heading">
-            <span class="demo-brand">Tacho<span class="brand-x">X</span></span>
-            <span class="demo-tag"><span aria-hidden="true"></span><span data-text="demo">Демо экрана</span></span>
-          </div>
-          <div class="instrument" id="instrument" aria-live="polite" aria-atomic="true">
-            <div class="mode-scenes" aria-hidden="true">
-              <img src="img/mode-driving.webp" data-scene="driving" alt="">
-              <img src="img/mode-work.webp" data-scene="work" alt="">
-              <img src="img/mode-availability.webp" data-scene="availability" alt="">
-              <img src="img/mode-rest.webp" data-scene="rest" alt="">
-            </div>
-            <div class="instrument-top">
-              <svg class="mode-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path id="mode-icon-path" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM3.4 9.5h17.2M12 13v8m-8-10 5 1m11-1-5 1m-3-3a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/>
-              </svg>
-              <span id="mode-title" data-text="driving">Вождение</span>
-            </div>
-            <div class="instrument-clock">
-              <p id="clock-label" data-text="drivingLabel">До перерыва</p>
-              <p id="clock-time">02:14</p>
-            </div>
-            <div class="gauge" aria-hidden="true"><span></span></div>
-          </div>
-          <div class="mode-switch" role="group" aria-label="Режимы в демо" data-label="modes">
-            <button type="button" class="mode-button" data-mode="driving" aria-pressed="true" aria-controls="instrument"><i aria-hidden="true"></i><span data-text="driving">Вождение</span></button>
-            <button type="button" class="mode-button" data-mode="work" aria-pressed="false" aria-controls="instrument"><i aria-hidden="true"></i><span data-text="work">Работа</span></button>
-            <button type="button" class="mode-button" data-mode="availability" aria-pressed="false" aria-controls="instrument"><i aria-hidden="true"></i><span data-text="availability">Ожидание</span></button>
-            <button type="button" class="mode-button" data-mode="rest" aria-pressed="false" aria-controls="instrument"><i aria-hidden="true"></i><span data-text="rest">Отдых</span></button>
-          </div>
-          <p class="demo-caption" id="demo-caption" data-text="drivingCaption">Таймер показывает, сколько осталось до ближайшего перерыва.</p>
-        </section>
-      </div>
-    </section>
-
-    <section class="shell features" id="features" aria-labelledby="features-title">
-      <div class="section-head" data-reveal>
-        <h2 id="features-title" data-text="featuresTitle">Вся смена под рукой.</h2>
-        <p data-text="featuresLead">Смотри время, подключай тахограф и возвращайся к истории смены, когда нужно.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature feature-clock" data-reveal>
-          <div class="feature-art" aria-hidden="true">
-            <div class="mini-clock"><span data-text="todayDriving">Сегодня за рулём</span><strong>05:26</strong><div class="gauge"><span></span></div></div>
-          </div>
-          <div class="feature-copy">
-            <h3 data-text="timerTitle">Вождение и отдых</h3>
-            <p data-text="timerCopy">Видно, сколько осталось ехать, когда нужна пауза и сколько ещё отдыхать.</p>
-          </div>
-        </article>
-        <article class="feature feature-link" data-reveal>
-          <div class="feature-art" aria-hidden="true">
-            <div class="link-art"><b>Tacho<span>X</span></b><small><i></i><span data-text="connected">Тахограф подключён</span></small></div>
-          </div>
-          <div class="feature-copy">
-            <h3 data-text="linkTitle">Связь с тахографом</h3>
-            <p data-text="linkCopy">Подключи совместимый тахограф по Bluetooth, чтобы получать режимы прямо в приложении.</p>
-          </div>
-        </article>
-        <article class="feature feature-log" data-reveal>
-          <div class="feature-art" aria-hidden="true">
-            <div class="timeline-art">
-              <div class="timeline-times"><span>06:00</span><span>09:00</span><span>12:00</span></div>
-              <div class="timeline"><i></i><i></i><i></i><i></i><i></i></div>
-            </div>
-          </div>
-          <div class="feature-copy">
-            <h3 data-text="logTitle">Журнал смен</h3>
-            <p data-text="logCopy">Отмечай активности вручную и просматривай в журнале, как прошла смена.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="shell launch" aria-labelledby="launch-title">
-      <div class="launch-panel" data-reveal>
-        <img src="img/icon-192.png" width="72" height="72" loading="lazy" alt="">
-        <div>
-          <h2 id="launch-title" data-text="launchTitle">Хочешь попробовать TachoX?</h2>
-          <p data-text="launchCopy">Напиши нам о раннем доступе и укажи, каким устройством пользуешься.</p>
-        </div>
-        <a class="button button-primary" id="early-access" href="mailto:tachox.app@gmail.com?subject=TachoX%20%E2%80%94%20%D1%80%D0%B0%D0%BD%D0%BD%D0%B8%D0%B9%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF">
-          <span data-text="launchAction">Написать о раннем доступе</span><span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="shell footer">
-    <a class="brand" href="./" aria-label="TachoX"><span>Tacho<span class="brand-x">X</span></span></a>
-    <div><a href="privacy/?l=ru" data-route="privacy" data-text="privacy">Конфиденциальность</a><a href="support/?l=ru" data-route="support" data-text="support">Поддержка</a></div>
-  </footer>
+<main class="chooser"><div class="chooser-box">
+  <img src="img/icon-192.png" width="88" height="88" alt="">
+  <h1>Tacho<span class="x">X</span></h1>
+  <p>Выберите язык · Оберіть мову · Wybierz język · Choose your language</p>
+  <nav aria-label="Language"><a href="ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a><a href="uk/" lang="uk" hreflang="uk" data-lang="uk">Українська</a><a href="pl/" lang="pl" hreflang="pl" data-lang="pl">Polski</a><a href="en/" lang="en" hreflang="en" data-lang="en">English</a></nav>
+</div></main>
 </body>
 </html>
