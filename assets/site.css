@@ -38,6 +38,8 @@ ul, ol { margin: 0; padding: 0; }
 .skip { position: absolute; left: -9999px; top: 8px; z-index: 50; background: var(--surface); color: var(--ink); padding: 10px 16px; border-radius: 10px; }
 .skip:focus { left: 12px; }
 .x { color: var(--bt); }
+.tx { color: var(--ink); font-weight: 800; letter-spacing: -.02em; text-transform: none; white-space: nowrap; }
+.kicker.kicker-name { text-transform: none; letter-spacing: 0; font-size: 16px; }
 .num { font-variant-numeric: tabular-nums; }
 
 /* Header */
