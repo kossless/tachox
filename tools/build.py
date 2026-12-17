@@ -12,9 +12,10 @@ from content import C, STORES  # noqa: E402
 
 SITE = "https://tachox.eu"
 LANGS = ["ru", "uk", "pl", "en"]
+SHORT = {"ru": "RU", "uk": "UA", "pl": "PL", "en": "EN"}
 LANG_NAMES = {"ru": "Русский", "uk": "Українська", "pl": "Polski", "en": "English"}
 PAGES = ["", "features", "guide", "pricing", "faq"]
-V = "5"  # bump to refresh cached css/js
+V = "8"  # bump to refresh cached css/js
 
 E = html.escape
 
@@ -74,7 +75,7 @@ def store_badges(c, pre):
 
 def device(pre, lang, n, alt, cls="", eager=False):
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
-    return (f'<div class="device {cls}"><img src="{pre}img/app/{lang}-{n}.webp" width="600" height="1252" {load} '
+    return (f'<div class="device {cls}"><img src="{pre}img/app/{lang}-{n}.webp?v={V}" width="600" height="1304" {load} '
             f'decoding="async" alt="{E(alt)}"></div>')
 
 
@@ -116,7 +117,7 @@ def header(c, lang, pre, current, lang_links, dyn=False):
     <a class="brand" href="{home}"{home_attr} aria-label="TachoX"><img src="{pre}img/icon-192.png" width="36" height="36" alt=""><span>Tacho<span class="x">X</span></span></a>
     <nav class="nav" aria-label="{E(cc["nav_label"])}">{nav}</nav>
     <div class="header-tools">
-      <details class="drop"><summary aria-label="{E(cc["lang_label"])}">{icon("globe")}<span data-current-lang>{lang.upper()}</span></summary>
+      <details class="drop"><summary aria-label="{E(cc["lang_label"])}">{icon("globe")}<span data-current-lang>{SHORT[lang]}</span></summary>
         <div class="drop-panel">{langs}</div></details>
       <details class="drop menu"><summary aria-label="{menu_label}">{icon("menu")}<span>{menu_label}</span></summary>
         <div class="drop-panel menu-panel">{nav}</div></details>
@@ -221,7 +222,7 @@ def home(c, lang, pre):
     shows = []
     for k, s in enumerate(h["show"]):
         if s["img"] == "08":
-            media = f'<img class="report-shot" src="{pre}img/app/{lang}-08.webp" width="1000" height="712" loading="lazy" decoding="async" alt="{E(s["alt"])}">'
+            media = f'<img class="report-shot" src="{pre}img/app/{lang}-08.webp?v={V}" width="1000" height="756" loading="lazy" decoding="async" alt="{E(s["alt"])}">'
         else:
             media = device(pre, lang, s["img"], s["alt"])
         ticks = "".join(f"<li>{fill(t, pre, lang)}</li>" for t in s["ticks"])
@@ -336,7 +337,7 @@ def guide(c, lang, pre):
             content = f'<div class="split wide" style="margin-top:20px">{media}<ol class="legend">{legend}</ol></div>{fill(ch.get("tail", ""), pre, lang)}'
         elif ch.get("shot"):
             if ch["shot"] == "08":
-                media = f'<img class="report-shot" src="{pre}img/app/{lang}-08.webp" width="1000" height="712" loading="lazy" decoding="async" alt="{E(ch["shot_alt"])}">'
+                media = f'<img class="report-shot" src="{pre}img/app/{lang}-08.webp?v={V}" width="1000" height="756" loading="lazy" decoding="async" alt="{E(ch["shot_alt"])}">'
                 content = f'<div class="prose">{body}</div><div style="margin-top:24px">{media}</div>'
             else:
                 content = f'<div class="split"><div class="prose">{body}</div>{device(pre, lang, ch["shot"], ch["shot_alt"], "sm")}</div>'

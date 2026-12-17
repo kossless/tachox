@@ -43,7 +43,7 @@
       a.setAttribute('aria-current', a.getAttribute('data-lang') === l ? 'true' : 'false');
     });
     var cur = document.querySelector('[data-current-lang]');
-    if (cur) cur.textContent = l.toUpperCase();
+    if (cur) cur.textContent = l === 'uk' ? 'UA' : l.toUpperCase();
   }
 
   // Tabs (guide: VDO / Stoneridge)
