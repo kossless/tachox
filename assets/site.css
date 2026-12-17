@@ -29,7 +29,8 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highl
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 var(--font); font-feature-settings: "tnum" 0; overflow-x: hidden; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--accent-ink); text-underline-offset: 3px; }
-h1, h2, h3, h4 { line-height: 1.15; letter-spacing: -.02em; margin: 0; font-weight: 800; text-wrap: balance; overflow-wrap: break-word; }
+h1, h2, h3, h4 { line-height: 1.15; letter-spacing: -.02em; margin: 0; font-weight: 700; text-wrap: balance; overflow-wrap: break-word; }
+h3, h4 { font-weight: 600; }
 p { margin: 0; overflow-wrap: break-word; }
 ul, ol { margin: 0; padding: 0; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
@@ -230,7 +231,7 @@ ul, ol { margin: 0; padding: 0; }
 .plan.best { border: 2px solid var(--accent); }
 .plan .badge { position: absolute; top: -13px; left: 24px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px; }
 .plan h3 { font-size: 18px; color: var(--muted); font-weight: 700; }
-.price { font-size: 44px; font-weight: 800; letter-spacing: -.03em; line-height: 1; }
+.price { font-size: 44px; font-weight: 700; letter-spacing: -.03em; line-height: 1; }
 .price small { font-size: 17px; font-weight: 700; color: var(--muted); letter-spacing: 0; }
 .plan p { color: var(--muted); font-size: 16px; }
 .compare { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; font-size: 16px; }
@@ -247,7 +248,7 @@ ul, ol { margin: 0; padding: 0; }
 .faq-group { margin-bottom: 36px; }
 .faq-group h2 { font-size: 22px; margin-bottom: 14px; }
 .qa { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); margin-bottom: 10px; }
-.qa summary { list-style: none; cursor: pointer; padding: 18px 54px 18px 20px; font-weight: 700; position: relative; min-height: 44px; }
+.qa summary { list-style: none; cursor: pointer; padding: 18px 54px 18px 20px; font-weight: 600; position: relative; min-height: 44px; }
 .qa summary::-webkit-details-marker { display: none; }
 .qa summary::after { content: ""; position: absolute; right: 20px; top: 50%; width: 10px; height: 10px; border-right: 2.5px solid var(--muted); border-bottom: 2.5px solid var(--muted); transform: translateY(-70%) rotate(45deg); transition: transform .2s; }
 .qa[open] summary::after { transform: translateY(-30%) rotate(-135deg); }
