@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Utiliser TachoX — guide pas à pas</title>
+<meta name="description" content="Pas à pas : installation, réglages du conducteur et des pays, connexion de VDO DTCO 4.1 et plus récents et de Stoneridge SE5000, téléchargement de la carte, ferry, équipage, rapport mensuel.">
+<meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b111b" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://tachox.eu/fr/guide/">
+<link rel="alternate" hreflang="ru" href="https://tachox.eu/ru/guide/">
+<link rel="alternate" hreflang="uk" href="https://tachox.eu/uk/guide/">
+<link rel="alternate" hreflang="pl" href="https://tachox.eu/pl/guide/">
+<link rel="alternate" hreflang="en" href="https://tachox.eu/en/guide/">
+<link rel="alternate" hreflang="de" href="https://tachox.eu/de/guide/">
+<link rel="alternate" hreflang="fr" href="https://tachox.eu/fr/guide/">
+<link rel="alternate" hreflang="es" href="https://tachox.eu/es/guide/">
+<link rel="alternate" hreflang="it" href="https://tachox.eu/it/guide/">
+<link rel="alternate" hreflang="x-default" href="https://tachox.eu/en/guide/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TachoX">
+<meta property="og:title" content="Utiliser TachoX — guide pas à pas">
+<meta property="og:description" content="Pas à pas : installation, réglages du conducteur et des pays, connexion de VDO DTCO 4.1 et plus récents et de Stoneridge SE5000, téléchargement de la carte, ferry, équipage, rapport mensuel.">
+<meta property="og:url" content="https://tachox.eu/fr/guide/">
+<meta property="og:image" content="https://tachox.eu/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../../img/favicon-64.png">
+<link rel="apple-touch-icon" href="../../img/icon-192.png">
+<link rel="preload" href="../../assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=21">
+<script src="../../assets/site.js?v=21" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+  <div class="shell header-row">
+    <a class="brand" href="../../fr/" aria-label="TachoX"><img src="../../img/icon-192.png" width="36" height="36" alt=""><span>Tacho<span class="x">X</span></span></a>
+    <nav class="nav" aria-label="Rubriques du site"><a href="../../fr/features/">Fonctions</a><a href="../../fr/guide/" aria-current="page">Mode d’emploi</a><a href="../../fr/pricing/">Tarifs</a><a href="../../fr/faq/">FAQ</a><a href="../../support/?l=fr">Assistance</a></nav>
+    <div class="header-tools">
+      <details class="drop"><summary aria-label="Langue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span data-current-lang>FR</span></summary>
+        <div class="drop-panel"><a href="../../ru/guide/" lang="ru" hreflang="ru" data-lang="ru" aria-current="false">Русский</a><a href="../../uk/guide/" lang="uk" hreflang="uk" data-lang="uk" aria-current="false">Українська</a><a href="../../pl/guide/" lang="pl" hreflang="pl" data-lang="pl" aria-current="false">Polski</a><a href="../../en/guide/" lang="en" hreflang="en" data-lang="en" aria-current="false">English</a><a href="../../de/guide/" lang="de" hreflang="de" data-lang="de" aria-current="false">Deutsch</a><a href="../../fr/guide/" lang="fr" hreflang="fr" data-lang="fr" aria-current="true">Français</a><a href="../../es/guide/" lang="es" hreflang="es" data-lang="es" aria-current="false">Español</a><a href="../../it/guide/" lang="it" hreflang="it" data-lang="it" aria-current="false">Italiano</a></div></details>
+      <details class="drop menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></summary>
+        <div class="drop-panel menu-panel"><a href="../../fr/features/">Fonctions</a><a href="../../fr/guide/" aria-current="page">Mode d’emploi</a><a href="../../fr/pricing/">Tarifs</a><a href="../../fr/faq/">FAQ</a><a href="../../support/?l=fr">Assistance</a></div></details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="shell"><span class="kicker">Guide</span><h1>Comment utiliser TachoX</h1><p>De l’installation au rapport mensuel, étape par étape. Les noms des menus sont ceux que vous verrez à l’écran.</p></div></section>
+<div class="shell" style="margin-top:28px">
+  <div class="guide">
+    <aside><details class="gtoc" open><summary>Sommaire</summary><ol><li><a href="#install">Installation et premier lancement</a></li><li><a href="#settings">Conducteur et pays</a></li><li><a href="#tacho">Connectez le tachygraphe</a></li><li><a href="#card">Télécharger la carte</a></li><li><a href="#screen">Écran principal</a></li><li><a href="#ferry">Ferry et train</a></li><li><a href="#crew">Équipage</a></li><li><a href="#violations">Infractions</a></li><li><a href="#report">Rapport mensuel</a></li><li><a href="#backup">Sauvegardes et nouveau téléphone</a></li></ol></details></aside>
+    <div><section class="chapter" id="install">
+  <span class="chapter-no">Étape 1</span>
+  <h2>Installation et premier lancement</h2>
+  <p>TachoX existe pour iPhone et Android. Aucune inscription nécessaire.</p>
+  <div class="prose"><ol class="olist">
+<li>Installez TachoX depuis l’App Store ou Google Play et ouvrez l’application.</li>
+<li>À <b>Qui conduit ?</b>, choisissez <b>Seul</b> ou un équipage de deux conducteurs et saisissez les noms. Vous pourrez passer à deux conducteurs plus tard dans les réglages.</li>
+<li>Autorisez la <b>position</b>, de préférence « Toujours » : c’est ainsi que TachoX détecte la conduite et le pays même téléphone verrouillé.</li>
+<li>Autorisez les <b>notifications</b> : sans elles, pas d’alertes de pause ni de compte à rebours sur l’écran verrouillé.</li>
+<li>L’application propose de connecter le tachygraphe et de télécharger votre carte. Vous pouvez le faire maintenant (étapes 3 et 4) ou toucher <b>Connecter plus tard</b>.</li>
+</ol>
+<p class="note">Le suivi par boutons, tous les calculs réglementaires, l’historique et les notes sont gratuits sans limite de durée. La liaison avec le tachygraphe, l’automatisation GPS et le téléchargement de la carte font partie de TachoX Pro ; les 14 premiers jours sont gratuits.</p></div>
+</section><section class="chapter" id="settings">
+  <span class="chapter-no">Étape 2</span>
+  <h2>Réglages du conducteur et des pays</h2>
+  <p>Ouvrez l’onglet <span class="path">Réglages</span> en bas de l’écran. Il suffit de parcourir les sections une fois.</p>
+  <div class="prose"><ol class="olist">
+<li><b>Équipage</b> : votre nom, le deuxième conducteur, l’immatriculation et l’entreprise. Ils figurent dans le rapport mensuel.</li>
+<li><b>Pays de résidence</b> et <b>Pays de l’entreprise</b>. Ils comptent pour la règle des deux repos hebdomadaires réduits de suite : ce n’est permis qu’en dehors de ces pays et uniquement en transport international.</li>
+<li><b>Transport</b> → activez <b>Transport international</b> si vous roulez à l’étranger.</li>
+<li><b>Pays</b> → <b>Détection du pays</b> et <b>Suivi des frontières</b> : le pays de début et de fin de service est enregistré automatiquement, et vous recevez une notification en entrant dans un nouveau pays.</li>
+<li><b>Ouverture du service</b> : <b>Automatique</b> ou <b>Manuel</b>. En mode manuel, rien n’est enregistré tant que vous ne maintenez pas « Début de service » ou un bouton d’activité.</li>
+<li><b>Alertes</b> : voix, écran verrouillé, nombre de minutes à l’avance, avertissement au-dessus de 90 km/h.</li>
+</ol></div>
+</section><section class="chapter" id="tacho">
+  <span class="chapter-no">Étape 3</span>
+  <h2>Connecter le tachygraphe par Bluetooth</h2>
+  <p>Il vous faut un tachygraphe intelligent de deuxième génération avec Bluetooth : VDO DTCO 4.1 et plus récents, ou Stoneridge SE5000. Mettez le contact, insérez votre carte conducteur et gardez le téléphone près du tachygraphe.</p>
+  <div class="prose"><div class="tabs"><div class="tabs-bar" role="tablist"><button type="button" role="tab" id="tacho-t0" aria-controls="tacho-p0" aria-selected="true">VDO DTCO 4.1+</button><button type="button" role="tab" id="tacho-t1" aria-controls="tacho-p1" aria-selected="false">Stoneridge SE5000</button></div><div class="tab-panel" role="tabpanel" id="tacho-p0" aria-labelledby="tacho-t0"><h3 class="tab-title">VDO DTCO 4.1+</h3><ol class="olist">
+<li>Insérez votre carte conducteur. Si le tachygraphe demande s’il faut partager les données <b>ITS</b>, répondez <b>Oui</b> : sinon, le Bluetooth reste désactivé.</li>
+<li>Sur le tachygraphe : <span class="path">menu → Entrée conducteur 1 → Bluetooth → Jumelage</span>.</li>
+<li>Dans TachoX : <span class="path">Réglages → Tachygraphe</span> → <b>Rechercher</b>, puis choisissez le tachygraphe.</li>
+<li>Un code à 6 chiffres apparaît sur le tachygraphe et sur le téléphone. Il doit être identique : confirmez sur les deux.</li>
+</ol>
+<p class="note">Quand la carte est retirée, le Bluetooth du tachygraphe se coupe ; quand elle est insérée, il se rallume. TachoX se reconnecte automatiquement.</p></div><div class="tab-panel" role="tabpanel" id="tacho-p1" aria-labelledby="tacho-t1"><h3 class="tab-title">Stoneridge SE5000</h3><ol class="olist">
+<li>Sur le tachygraphe : <span class="path">OK → SETTINGS → Bluetooth → Enable Bluetooth → YES</span>, confirmez avec OK.</li>
+<li>Carte insérée : <span class="path">SETTINGS → Bluetooth → Pair new device?</span> → OK.</li>
+<li>Dans TachoX : <span class="path">Réglages → Tachygraphe</span> → <b>Rechercher</b>, puis choisissez le SE5000. Quand le code apparaît sur le tachygraphe, choisissez <b>YES</b>.</li>
+<li>Autorisez le partage des données : <span class="path">SETTINGS → Drivers Consent → OK to exp pers. data?</span> → <b>YES</b>, confirmez avec OK.</li>
+</ol>
+<p class="note">Le SE5000 mémorise le téléphone séparément pour chaque carte. Une nouvelle carte ne demande pas de code : <span class="path">SETTINGS → Bluetooth → Paired devices</span> → votre téléphone → <b>Connect to</b>.</p></div></div><h3>Si le jumelage est perdu</h3>
+<p>Cela arrive quand la carte a été retirée ou changée. Supprimez le tachygraphe dans les réglages Bluetooth du téléphone, supprimez le jumelage sur le tachygraphe, puis touchez « Rechercher » dans TachoX et reconnectez. L’application vous dira quoi faire.</p>
+<p>Une fois connecté, l’activité change automatiquement avec le tachygraphe. Si les chiffres diffèrent, c’est le tachygraphe qui a raison.</p></div>
+</section><section class="chapter" id="card">
+  <span class="chapter-no">Étape 4</span>
+  <h2>Télécharger votre carte conducteur</h2>
+  <p>Téléchargez la carte une fois après la connexion : vos services et repos passés entrent dans le journal, les chiffres sont donc justes dès le premier jour.</p>
+  <div class="prose"><ol class="olist">
+<li>Ouvrez <span class="path">Réglages → Tachygraphe</span> pendant que le tachygraphe est connecté.</li>
+<li>Touchez <b>Télécharger la carte</b>, depuis le lecteur 1 ou le lecteur 2, et confirmez.</li>
+<li>Attendez <b>Carte téléchargée</b>. Le fichier .ddd est conservé dans <b>Fichiers de carte</b>, d’où vous pouvez l’envoyer à votre entreprise ou le supprimer.</li>
+</ol>
+<p class="note">La carte enregistre la date du téléchargement : c’est normal. Par Bluetooth, le Stoneridge SE5000 ne donne que la carte du lecteur 1. Pour télécharger celle du deuxième conducteur, échangez les cartes, téléchargez, puis remettez-les en place. Avec le VDO DTCO 4.1 (sans le « a »), la liaison et les calculs fonctionnent, mais pas le téléchargement de la carte : il faut la version 4.1a ou plus récente.</p>
+<p>Vous avez un fichier .ddd de votre entreprise, d’un e-mail ou d’une messagerie ? Ouvrez <span class="path">Tachygraphe → Charger le fichier de carte</span> : les entrées de ces jours sont remplacées par les données de la carte. Vous pouvez aussi lire la carte avec un lecteur USB, par exemple l’ACS ACR39U, sur iPhone et Android.</p></div>
+</section><section class="chapter" id="screen">
+  <span class="chapter-no">Étape 5</span>
+  <h2>Comment lire l’écran principal</h2>
+  <p>L’onglet <span class="path">Conducteur</span> : tout ce qu’il vous faut sur la route, sur un seul écran, sans défilement.</p>
+  <div class="split wide" style="margin-top:20px"><div class="anno"><div class="device sm"><img src="../../img/app/fr-01.webp?v=8" width="600" height="1304" loading="lazy" decoding="async" alt="Écran principal de TachoX avec zones numérotées"></div><span class="pin" style="top:24%">1</span><span class="pin" style="top:52%">2</span><span class="pin" style="top:74%">3</span><span class="pin" style="top:85.5%">4</span><span class="pin" style="top:92.5%">5</span></div><ol class="legend"><li><b>Début et fin de service</b><span>Pays et heure. Pour ouvrir ou fermer un service à la main, maintenez la carte appuyée.</span></li><li><b>Activité en cours</b><span>Depuis combien de temps elle dure, combien de conduite il reste avant la pause et jusqu’à quelle heure.</span></li><li><b>Compteurs</b><span>Aujourd’hui sur 9 ou 10 heures, la semaine sur 56, deux semaines sur 90. Les pastilles « 10 » sont les prolongations restantes, « 3/3 » les repos journaliers réduits restants.</span></li><li><b>Boutons d’activité</b><span>Conduite, Travail, Disponibilité, Repos. Maintenez pour changer. Avec un tachygraphe, l’activité change automatiquement.</span></li><li><b>Onglets</b><span>Conducteur, Trajets, Notes, Réglages.</span></li></ol></div><p class="note">L’icône de calendrier en haut à droite ouvre l’<b>Historique</b> : jour et mois, activités, pays et kilomètres. Les entrées peuvent être modifiées.</p>
+</section><section class="chapter" id="ferry">
+  <span class="chapter-no">Étape 6</span>
+  <h2>Mode ferry et train</h2>
+  <p>Sur un ferry ou un train, le repos journalier peut être interrompu, mais deux fois au plus et pas plus d’une heure au total (article 9).</p>
+  <div class="split"><div class="prose"><ol class="olist">
+<li>Avant l’embarquement, touchez <b>Ferry / Train</b> sur l’écran principal.</li>
+<li>L’embarquement et le débarquement sont des interruptions. TachoX indique combien il en reste et combien de minutes.</li>
+<li>Quand le camion démarre, l’application demande <b>Vous quittez le ferry ?</b></li>
+<li>Quand le repos est complet, vous voyez « Repos sur ferry terminé ».</li>
+</ol>
+<p class="note">Vous devez avoir accès à une couchette ou à une cabine. Un repos hebdomadaire sur un ferry ne compte que pour une traversée régulière de 8 heures ou plus, avec cabine.</p></div><div class="device sm"><img src="../../img/app/fr-04.webp?v=8" width="600" height="1304" loading="lazy" decoding="async" alt="Mode Ferry / Train sur l’écran principal"></div></div>
+</section><section class="chapter" id="crew">
+  <span class="chapter-no">Étape 7</span>
+  <h2>Équipage de deux conducteurs</h2>
+  <p>Activez <span class="path">Réglages → Équipage → Deux conducteurs</span> et saisissez les noms.</p>
+  <div class="split"><div class="prose"><ol class="olist">
+<li>Les deux noms apparaissent en haut de l’écran principal ; un appui change de conducteur.</li>
+<li>Avec un tachygraphe, TachoX voit à qui est la carte du lecteur 1 (conduit) et celle du lecteur 2.</li>
+<li>En équipage, la période pour le repos journalier est de 30 heures, et le temps du deuxième conducteur en cabine compte comme pause.</li>
+<li>Chaque conducteur a sa carte, son historique et son rapport mensuel.</li>
+</ol></div><div class="device sm"><img src="../../img/app/fr-02.webp?v=8" width="600" height="1304" loading="lazy" decoding="async" alt="Équipage : passage d’un conducteur à l’autre"></div></div>
+</section><section class="chapter" id="violations">
+  <span class="chapter-no">Étape 8</span>
+  <h2>Infractions et avertissements</h2>
+  <p>TachoX vous prévient d’abord. Si une infraction a lieu malgré tout, il indique exactement laquelle et selon quel article.</p>
+  <div class="prose"><ol class="olist">
+<li>Les avertissements arrivent tôt : pause dans 60, 30, 20 et 10 minutes, fin de conduite, fin de service, moment de chercher un parking.</li>
+<li>En cas d’infraction, un bouton <b>Infractions</b> apparaît sur l’écran principal, avec ce qui a été enfreint, quand, et le numéro de l’article.</li>
+<li>Ce qui est vérifié : conduite continue, journalière, hebdomadaire et sur deux semaines, repos journalier ou hebdomadaire tardif, repos hebdomadaire trop court, quatrième repos journalier réduit et compensation non effectuée.</li>
+<li>Impossible d’atteindre un parking sûr ? Utilisez l’<b>exception de l’article 12</b> : +1 heure jusqu’à un parking ou +2 heures pour rentrer chez vous. Notez la raison sur le ticket du tachygraphe.</li>
+</ol></div>
+</section><section class="chapter" id="report">
+  <span class="chapter-no">Étape 9</span>
+  <h2>Rapport mensuel en PDF</h2>
+  <p>Pour votre employeur, la comptabilité ou un contrôle.</p>
+  <div class="prose"><ol class="olist">
+<li>Ouvrez <span class="path">Réglages → Rapport mensuel</span>.</li>
+<li>Choisissez le mois et le format : <b>Tableau PDF</b> ou <b>CSV</b> pour Excel.</li>
+<li>Envoyez le fichier par e-mail ou messagerie, ou enregistrez-le. En équipage, il y a un rapport par conducteur.</li>
+</ol></div><div style="margin-top:24px"><img class="report-shot" src="../../img/app/fr-08.webp?v=8" width="1000" height="756" loading="lazy" decoding="async" alt="Rapport mensuel : activités jour par jour et totaux"></div>
+</section><section class="chapter" id="backup">
+  <span class="chapter-no">Étape 10</span>
+  <h2>Sauvegarde et nouveau téléphone</h2>
+  <p>Vos données sont sur l’appareil. Activez les sauvegardes pour ne jamais les perdre.</p>
+  <div class="prose"><ol class="olist">
+<li>Connectez votre <b>Google Drive</b> dans les réglages : une sauvegarde est faite chaque jour et les 14 dernières sont conservées.</li>
+<li>Ou utilisez <span class="path">Réglages → Données → Sauvegarder</span> et enregistrez le fichier où vous voulez.</li>
+<li>Sur le nouveau téléphone : <span class="path">Restaurer une sauvegarde</span>. Cela remplace les données de ce téléphone, et l’application vous demande d’abord de confirmer.</li>
+</ol></div>
+</section>
+      <div class="band"><div><h2>Encore une question ?</h2><p style="margin-top:12px">Écrivez-nous. Nous vous aiderons à connecter le tachygraphe et à comprendre les chiffres.</p></div>
+      <div class="row"><a class="btn btn-primary" href="../../support/?l=fr">Assistance<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="../../fr/faq/">FAQ</a></div></div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <div><a class="brand" href="../../fr/"><img src="../../img/icon-192.png" width="36" height="36" alt=""><span>Tacho<span class="x">X</span></span></a>
+        <p class="disclaimer">TachoX est une aide pour le conducteur et ne remplace pas le tachygraphe. Seuls les enregistrements du tachygraphe et de la carte conducteur font foi.</p></div>
+      <div><h4>Application</h4><ul class="foot-links"><li><a href="../../fr/">Accueil</a></li><li><a href="../../fr/features/">Fonctions</a></li><li><a href="../../fr/pricing/">Tarifs</a></li></ul></div>
+      <div><h4>Aide</h4><ul class="foot-links"><li><a href="../../fr/guide/">Mode d’emploi</a></li><li><a href="../../fr/faq/">FAQ</a></li><li><a href="../../support/?l=fr">Assistance</a></li><li><a href="../../privacy/?l=fr">Confidentialité</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Kostiantyn Holovko</span><a href="mailto:tachox.app@gmail.com" style="color:inherit">tachox.app@gmail.com</a></div>
+  </div>
+</footer>
+</body>
+</html>

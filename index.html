@@ -11,6 +11,10 @@
 <link rel="alternate" hreflang="uk" href="https://tachox.eu/uk/">
 <link rel="alternate" hreflang="pl" href="https://tachox.eu/pl/">
 <link rel="alternate" hreflang="en" href="https://tachox.eu/en/">
+<link rel="alternate" hreflang="de" href="https://tachox.eu/de/">
+<link rel="alternate" hreflang="fr" href="https://tachox.eu/fr/">
+<link rel="alternate" hreflang="es" href="https://tachox.eu/es/">
+<link rel="alternate" hreflang="it" href="https://tachox.eu/it/">
 <link rel="alternate" hreflang="x-default" href="https://tachox.eu/">
 <meta property="og:title" content="TachoX">
 <meta property="og:description" content="TachoX connects straight to your smart tachograph over Bluetooth, with no extra hardware, and keeps your driving and rest times under Regulation 561/2006 and AETR.">
@@ -19,7 +23,7 @@
 <link rel="apple-touch-icon" href="img/icon-192.png">
 <script>
 (function () {
-  var langs = ["ru", "uk", "pl", "en"], l = null;
+  var langs = ["ru", "uk", "pl", "en", "de", "fr", "es", "it"], l = null;
   try { l = localStorage.getItem("tachox.lang"); } catch (e) {}
   if (langs.indexOf(l) < 0) {
     var list = navigator.languages || [navigator.language || "en"];
@@ -32,15 +36,15 @@
   location.replace((langs.indexOf(l) >= 0 ? l : "en") + "/" + location.hash);
 })();
 </script>
-<link rel="stylesheet" href="assets/site.css?v=20">
-<script src="assets/site.js?v=20" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=21">
+<script src="assets/site.js?v=21" defer></script>
 </head>
 <body>
 <main class="chooser"><div class="chooser-box">
   <img src="img/icon-192.png" width="88" height="88" alt="">
   <h1>Tacho<span class="x">X</span></h1>
-  <p>Выберите язык · Оберіть мову · Wybierz język · Choose your language</p>
-  <nav aria-label="Language"><a href="ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a><a href="uk/" lang="uk" hreflang="uk" data-lang="uk">Українська</a><a href="pl/" lang="pl" hreflang="pl" data-lang="pl">Polski</a><a href="en/" lang="en" hreflang="en" data-lang="en">English</a></nav>
+  <p>Выберите язык · Оберіть мову · Wybierz język · Choose your language · Sprache wählen · Choisissez la langue · Elige el idioma · Scegli la lingua</p>
+  <nav aria-label="Language"><a href="ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a><a href="uk/" lang="uk" hreflang="uk" data-lang="uk">Українська</a><a href="pl/" lang="pl" hreflang="pl" data-lang="pl">Polski</a><a href="en/" lang="en" hreflang="en" data-lang="en">English</a><a href="de/" lang="de" hreflang="de" data-lang="de">Deutsch</a><a href="fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a><a href="es/" lang="es" hreflang="es" data-lang="es">Español</a><a href="it/" lang="it" hreflang="it" data-lang="it">Italiano</a></nav>
 </div></main>
 </body>
 </html>

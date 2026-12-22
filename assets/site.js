@@ -1,7 +1,7 @@
 (function () {
   var root = document.documentElement;
   root.classList.add('js');
-  var LANGS = ['ru', 'uk', 'pl', 'en'];
+  var LANGS = ['ru', 'uk', 'pl', 'en', 'de', 'fr', 'es', 'it'];
 
   function save(l) { try { localStorage.setItem('tachox.lang', l); } catch (e) {} }
 
@@ -21,7 +21,7 @@
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDrops(null); });
 
-  // Privacy and support: one page, four languages, chosen by ?l=
+  // Privacy and support: one page, all languages, chosen by ?l=
   var sections = document.querySelectorAll('section.lang');
   if (sections.length) {
     var q = new URLSearchParams(location.search).get('l');

@@ -23,7 +23,14 @@ Check the result with `cd Packages/KabinaCore && swift test` and a decode of the
 
 # Website
 
-The site at https://tachox.eu is generated: edit the texts in `tools/content_<lang>.py` (privacy policy text in
-`tools/privacy-sections.html`), then run `python3 tools/build.py` from the repo root and commit the generated
-pages. `privacy/?l=xx` and `support/?l=xx` stay single pages for all four languages because the apps link them.
-Store links go into `STORES` in `tools/content.py`; while empty, the badges read "coming soon".
+The site is https://tachox.eu (GitHub Pages, branch `main`).
+
+- **Russian, Ukrainian, Polish, English**: edit the HTML pages in `ru/ uk/ pl/ en/` directly. `tools/build.py` and
+  `tools/content_*.py` are out of date since 17 December 2026: running them would bring back old texts and design.
+- **German, French, Spanish, Italian**: generated from the English pages. After changing an English page, put the new
+  sentence with its translations into `tools/west_texts.json` and run `python3 tools/add_languages.py` from the repo
+  root. It stops and lists every sentence that has no translation.
+- `privacy/?l=xx` and `support/?l=xx` stay single pages for all languages because the apps link them; the same script
+  writes their German, French, Spanish and Italian sections from the English one.
+- App pictures: `img/app/<lang>-01…05,08.webp`.
+- After changing `assets/`, raise `?v=` in every page so that browsers load the new files.
