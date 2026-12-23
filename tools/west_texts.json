@@ -827,11 +827,11 @@
    "es": "<b>Descarga por Bluetooth</b>",
    "it": "<b>Scarico via Bluetooth</b>"
   },
-  "From the tachograph, slot 1 or slot 2, to a standard .ddd file, for your employer or an inspection. Needs VDO DTCO 4.1a or newer, or Stoneridge SE5000.": {
-   "de": "Aus Schacht 1 oder Schacht 2 des Fahrtenschreibers in eine standardisierte .ddd-Datei, für den Arbeitgeber oder eine Kontrolle. Erfordert VDO DTCO 4.1a oder neuer oder Stoneridge SE5000.",
-   "fr": "Depuis le tachygraphe, lecteur 1 ou lecteur 2, dans un fichier .ddd standard, pour votre employeur ou un contrôle. Nécessite VDO DTCO 4.1a ou plus récent, ou Stoneridge SE5000.",
-   "es": "Desde el tacógrafo, ranura 1 o ranura 2, en un archivo .ddd estándar, para tu empresa o una inspección. Requiere VDO DTCO 4.1a o posterior, o Stoneridge SE5000.",
-   "it": "Dal tachigrafo, slot 1 o slot 2, in un file .ddd standard, per il datore di lavoro o un controllo. Richiede VDO DTCO 4.1a o successivo, oppure Stoneridge SE5000."
+  "From the tachograph, slot 1 or slot 2, to a standard .ddd file, for your employer or an inspection. Works with VDO DTCO 4.1 and newer and Stoneridge SE5000. Some firmware versions refuse the download.": {
+   "de": "Aus Schacht 1 oder Schacht 2 des Fahrtenschreibers in eine standardisierte .ddd-Datei, für den Arbeitgeber oder eine Kontrolle. Funktioniert mit VDO DTCO 4.1 und neuer und Stoneridge SE5000. Bei manchen Firmware-Versionen verweigert der Fahrtenschreiber den Download.",
+   "fr": "Depuis le tachygraphe, lecteur 1 ou lecteur 2, dans un fichier .ddd standard, pour votre employeur ou un contrôle. Fonctionne avec VDO DTCO 4.1 et plus récents et Stoneridge SE5000. Avec certaines versions du micrologiciel, le tachygraphe refuse.",
+   "es": "Desde el tacógrafo, ranura 1 o ranura 2, en un archivo .ddd estándar, para tu empresa o una inspección. Funciona con VDO DTCO 4.1 y posteriores y con Stoneridge SE5000. Con algunas versiones de firmware el tacógrafo rechaza la descarga.",
+   "it": "Dal tachigrafo, slot 1 o slot 2, in un file .ddd standard, per il datore di lavoro o un controllo. Funziona con VDO DTCO 4.1 e successivi e Stoneridge SE5000. Con alcune versioni del firmware il tachigrafo rifiuta."
   },
   "<b>.ddd card files</b>": {
    "de": "<b>.ddd-Kartendateien</b>",
@@ -1721,12 +1721,6 @@
    "es": "Permite las <b>notificaciones</b>: sin ellas no hay avisos de pausa ni cuenta atrás en la pantalla de bloqueo.",
    "it": "Consenti le <b>notifiche</b>: senza, non ci sono avvisi di pausa né conto alla rovescia sulla schermata di blocco."
   },
-  "The app offers to connect the tachograph and download your card. You can do it now (steps 3 and 4) or tap <b>Connect later</b>.": {
-   "de": "Die App bietet an, den Fahrtenschreiber zu verbinden und Ihre Karte herunterzuladen. Sie können es jetzt tun (Schritte 3 und 4) oder auf <b>Später verbinden</b> tippen.",
-   "fr": "L’application propose de connecter le tachygraphe et de télécharger votre carte. Vous pouvez le faire maintenant (étapes 3 et 4) ou toucher <b>Connecter plus tard</b>.",
-   "es": "La app ofrece conectar el tacógrafo y descargar tu tarjeta. Puedes hacerlo ahora (pasos 3 y 4) o tocar <b>Conectar más tarde</b>.",
-   "it": "L’app propone di collegare il tachigrafo e scaricare la carta. Puoi farlo subito (passi 3 e 4) o toccare <b>Connetti più tardi</b>."
-  },
   "Tracking with buttons, every legal calculation, history and notes are free with no time limit. The tachograph link, GPS automation and card download come with TachoX Pro; the first 14 days are free.": {
    "de": "Erfassung per Taste, alle Berechnungen nach dem Gesetz, Verlauf und Notizen sind zeitlich unbegrenzt kostenlos. Verbindung zum Fahrtenschreiber, GPS-Automatik und Kartendownload gehören zu TachoX Pro; die ersten 14 Tage sind kostenlos.",
    "fr": "Le suivi par boutons, tous les calculs réglementaires, l’historique et les notes sont gratuits sans limite de durée. La liaison avec le tachygraphe, l’automatisation GPS et le téléchargement de la carte font partie de TachoX Pro ; les 14 premiers jours sont gratuits.",
@@ -1901,11 +1895,11 @@
    "es": "Espera a <b>Tarjeta descargada</b>. El archivo .ddd se guarda en <b>Archivos de tarjeta</b>, desde donde puedes enviarlo a tu empresa o borrarlo.",
    "it": "Attendi <b>Carta scaricata</b>. Il file .ddd viene salvato in <b>File della carta</b>, da dove puoi inviarlo all’azienda o eliminarlo."
   },
-  "The card records the date of the download: that is expected. Over Bluetooth, the Stoneridge SE5000 only gives the card in slot 1. To download the second driver's card, swap the cards, download, then put them back. With VDO DTCO 4.1 (without the “a”) the link and calculations work, but card download does not: it needs 4.1a or newer.": {
-   "de": "Die Karte speichert das Datum des Downloads: Das ist normal. Per Bluetooth gibt der Stoneridge SE5000 nur die Karte in Schacht 1 aus. Für die Karte des zweiten Fahrers tauschen Sie die Karten, laden herunter und tauschen zurück. Beim VDO DTCO 4.1 (ohne „a“) funktionieren Verbindung und Berechnungen, der Kartendownload aber nicht: Dafür ist 4.1a oder neuer nötig.",
-   "fr": "La carte enregistre la date du téléchargement : c’est normal. Par Bluetooth, le Stoneridge SE5000 ne donne que la carte du lecteur 1. Pour télécharger celle du deuxième conducteur, échangez les cartes, téléchargez, puis remettez-les en place. Avec le VDO DTCO 4.1 (sans le « a »), la liaison et les calculs fonctionnent, mais pas le téléchargement de la carte : il faut la version 4.1a ou plus récente.",
-   "es": "La tarjeta guarda la fecha de la descarga: es normal. Por Bluetooth, el Stoneridge SE5000 solo entrega la tarjeta de la ranura 1. Para descargar la del segundo conductor, intercambia las tarjetas, descarga y vuelve a ponerlas en su sitio. Con el VDO DTCO 4.1 (sin la «a») funcionan la conexión y los cálculos, pero no la descarga de la tarjeta: hace falta la versión 4.1a o posterior.",
-   "it": "La carta registra la data dello scarico: è normale. Via Bluetooth lo Stoneridge SE5000 fornisce solo la carta nello slot 1. Per scaricare quella del secondo conducente, scambia le carte, scarica e rimettile a posto. Con il VDO DTCO 4.1 (senza la «a») il collegamento e i calcoli funzionano, ma lo scarico della carta no: serve la versione 4.1a o successiva."
+  "The card records the date of the download: that is expected. Over Bluetooth, the Stoneridge SE5000 only gives the card in slot 1. To download the second driver's card, swap the cards, download, then put them back. With VDO DTCO 4.1 card download depends on the tachograph's firmware: some units give the card, others refuse. The link and calculations work either way.": {
+   "de": "Die Karte speichert das Datum des Downloads: Das ist normal. Per Bluetooth gibt der Stoneridge SE5000 nur die Karte in Schacht 1 aus. Für die Karte des zweiten Fahrers tauschen Sie die Karten, laden herunter und tauschen zurück. Beim VDO DTCO 4.1 hängt der Kartendownload von der Firmware des Fahrtenschreibers ab: Manche Geräte geben die Karte heraus, andere verweigern es. Verbindung und Berechnungen funktionieren in jedem Fall.",
+   "fr": "La carte enregistre la date du téléchargement : c’est normal. Par Bluetooth, le Stoneridge SE5000 ne donne que la carte du lecteur 1. Pour télécharger celle du deuxième conducteur, échangez les cartes, téléchargez, puis remettez-les en place. Avec le VDO DTCO 4.1, le téléchargement de la carte dépend du micrologiciel du tachygraphe : certains appareils donnent la carte, d’autres refusent. La liaison et les calculs fonctionnent dans tous les cas.",
+   "es": "La tarjeta guarda la fecha de la descarga: es normal. Por Bluetooth, el Stoneridge SE5000 solo entrega la tarjeta de la ranura 1. Para descargar la del segundo conductor, intercambia las tarjetas, descarga y vuelve a ponerlas en su sitio. Con el VDO DTCO 4.1 la descarga de la tarjeta depende del firmware del tacógrafo: unos equipos entregan la tarjeta y otros la rechazan. La conexión y los cálculos funcionan en cualquier caso.",
+   "it": "La carta registra la data dello scarico: è normale. Via Bluetooth lo Stoneridge SE5000 fornisce solo la carta nello slot 1. Per scaricare quella del secondo conducente, scambia le carte, scarica e rimettile a posto. Con il VDO DTCO 4.1 lo scarico della carta dipende dal firmware del tachigrafo: alcuni apparecchi danno la carta, altri rifiutano. Il collegamento e i calcoli funzionano in ogni caso."
   },
   "Have a .ddd file from your company, email or a messenger? Open <span class=\"path\">Tachograph → Load the card file</span>: the records for those days are replaced with the data from the card. You can also read the card with a USB card reader, such as the ACS ACR39U, on iPhone and Android.": {
    "de": "Sie haben eine .ddd-Datei von der Firma, aus E-Mail oder Messenger? Öffnen Sie <span class=\"path\">Fahrtenschreiber → Kartendatei laden</span>: Die Einträge dieser Tage werden durch die Daten der Karte ersetzt. Auf iPhone und Android können Sie die Karte auch mit einem USB-Kartenleser lesen, zum Beispiel dem ACS ACR39U.",
@@ -2441,11 +2435,11 @@
    "es": "¿Qué tacógrafos funcionan?",
    "it": "Quali tachigrafi funzionano?"
   },
-  "Second-generation smart tachographs with Bluetooth. Tested on Stoneridge SE5000 and VDO DTCO 4.1 and newer. Bluetooth must be on and the driver must allow data sharing (ITS). On VDO DTCO 4.1 everything works except card download, which needs 4.1a or newer.": {
-   "de": "Intelligente Fahrtenschreiber der zweiten Generation mit Bluetooth. Getestet mit Stoneridge SE5000 und VDO DTCO 4.1 und neuer. Bluetooth muss eingeschaltet sein, und der Fahrer muss der Datenfreigabe (ITS) zustimmen. Mit VDO DTCO 4.1 funktioniert alles außer dem Kartendownload, dafür ist 4.1a oder neuer nötig.",
-   "fr": "Les tachygraphes intelligents de deuxième génération avec Bluetooth. Testé avec Stoneridge SE5000 et VDO DTCO 4.1 et plus récents. Le Bluetooth doit être activé et le conducteur doit autoriser le partage des données (ITS). Avec le VDO DTCO 4.1, tout fonctionne sauf le téléchargement de la carte, qui demande la version 4.1a ou plus récente.",
-   "es": "Los tacógrafos inteligentes de segunda generación con Bluetooth. Probado con Stoneridge SE5000 y VDO DTCO 4.1 y posteriores. El Bluetooth debe estar activado y el conductor debe permitir la cesión de datos (ITS). Con el VDO DTCO 4.1 funciona todo menos la descarga de la tarjeta, que necesita la versión 4.1a o posterior.",
-   "it": "I tachigrafi intelligenti di seconda generazione con Bluetooth. Provato con Stoneridge SE5000 e VDO DTCO 4.1 e successivi. Il Bluetooth deve essere attivo e il conducente deve consentire la condivisione dei dati (ITS). Con il VDO DTCO 4.1 funziona tutto tranne lo scarico della carta, che richiede la versione 4.1a o successiva."
+  "Second-generation smart tachographs with Bluetooth. Tested on Stoneridge SE5000 and VDO DTCO 4.1 and newer. Bluetooth must be on and the driver must allow data sharing (ITS). On VDO DTCO 4.1 card download depends on the tachograph's firmware: some units give the card, others refuse. Then use a USB card reader.": {
+   "de": "Intelligente Fahrtenschreiber der zweiten Generation mit Bluetooth. Getestet mit Stoneridge SE5000 und VDO DTCO 4.1 und neuer. Bluetooth muss eingeschaltet sein, und der Fahrer muss der Datenfreigabe (ITS) zustimmen. Beim VDO DTCO 4.1 hängt der Kartendownload von der Firmware des Fahrtenschreibers ab: Manche Geräte geben die Karte heraus, andere verweigern es. Dann hilft ein USB-Kartenleser.",
+   "fr": "Les tachygraphes intelligents de deuxième génération avec Bluetooth. Testé avec Stoneridge SE5000 et VDO DTCO 4.1 et plus récents. Le Bluetooth doit être activé et le conducteur doit autoriser le partage des données (ITS). Avec le VDO DTCO 4.1, le téléchargement de la carte dépend du micrologiciel du tachygraphe : certains appareils donnent la carte, d’autres refusent. Un lecteur de carte USB prend alors le relais.",
+   "es": "Los tacógrafos inteligentes de segunda generación con Bluetooth. Probado con Stoneridge SE5000 y VDO DTCO 4.1 y posteriores. El Bluetooth debe estar activado y el conductor debe permitir la cesión de datos (ITS). Con el VDO DTCO 4.1 la descarga de la tarjeta depende del firmware del tacógrafo: unos equipos entregan la tarjeta y otros la rechazan. En ese caso sirve un lector USB.",
+   "it": "I tachigrafi intelligenti di seconda generazione con Bluetooth. Provato con Stoneridge SE5000 e VDO DTCO 4.1 e successivi. Il Bluetooth deve essere attivo e il conducente deve consentire la condivisione dei dati (ITS). Con il VDO DTCO 4.1 lo scarico della carta dipende dal firmware del tachigrafo: alcuni apparecchi danno la carta, altri rifiutano. In quel caso basta un lettore USB."
   },
   "What if my tachograph has no Bluetooth?": {
    "de": "Und wenn mein Fahrtenschreiber kein Bluetooth hat?",
@@ -2747,11 +2741,11 @@
    "es": "Política de privacidad",
    "it": "Informativa sulla privacy"
   },
-  "For iPhone and Android. Updated 17 December 2026.": {
-   "de": "Für iPhone und Android. Stand: 17. Dezember 2026.",
-   "fr": "Pour iPhone et Android. Mise à jour le 17 décembre 2026.",
-   "es": "Para iPhone y Android. Actualizada el 17 de diciembre de 2026.",
-   "it": "Per iPhone e Android. Aggiornata il 17 dicembre 2026."
+  "For iPhone and Android. Updated 23 December 2026.": {
+   "de": "Für iPhone und Android. Stand: 23. Dezember 2026.",
+   "fr": "Pour iPhone et Android. Mise à jour le 23 décembre 2026.",
+   "es": "Para iPhone y Android. Actualizada el 23 de diciembre de 2026.",
+   "it": "Per iPhone e Android. Aggiornata il 23 dicembre 2026."
   },
   "Your data stays on your device": {
    "de": "Ihre Daten bleiben auf Ihrem Gerät",
@@ -2855,12 +2849,6 @@
    "es": "Registro técnico",
    "it": "Registro tecnico"
   },
-  "The app keeps a technical event log (movement, tachograph connection, notifications) to find bugs. It is kept on the device for 7 days and is not sent anywhere.": {
-   "de": "Die App führt ein technisches Ereignisprotokoll (Bewegung, Verbindung zum Fahrtenschreiber, Mitteilungen), um Fehler zu finden. Es bleibt 7 Tage auf dem Gerät und wird nirgendwohin gesendet.",
-   "fr": "L’application tient un journal technique des événements (mouvement, connexion au tachygraphe, notifications) pour trouver les erreurs. Il est conservé 7 jours sur l’appareil et n’est envoyé nulle part.",
-   "es": "La app guarda un registro técnico de eventos (movimiento, conexión con el tacógrafo, notificaciones) para encontrar errores. Se conserva 7 días en el dispositivo y no se envía a ningún sitio.",
-   "it": "L’app tiene un registro tecnico degli eventi (movimento, collegamento al tachigrafo, notifiche) per trovare gli errori. Resta sul dispositivo per 7 giorni e non viene inviato da nessuna parte."
-  },
   "The watch receives the timer and activities directly from your iPhone over Apple’s connection.": {
    "de": "Die Uhr erhält Timer und Aktivitäten direkt von Ihrem iPhone über die Verbindung von Apple.",
    "fr": "La montre reçoit le minuteur et les activités directement de votre iPhone par la connexion d’Apple.",
@@ -2914,6 +2902,24 @@
    "fr": "Kostiantyn Holovko. Si cette politique change, la nouvelle version paraîtra sur cette page.",
    "es": "Kostiantyn Holovko. Si esta política cambia, la nueva versión aparecerá en esta página.",
    "it": "Kostiantyn Holovko. Se questa informativa cambia, la nuova versione comparirà in questa pagina."
+  },
+  "The app offers to connect the tachograph and download your card. You can do it now (steps 3 and 4) or tap <b>Connect later</b>. If the tachograph does not give the card, read it right there with a USB card reader.": {
+   "de": "Die App bietet an, den Fahrtenschreiber zu verbinden und Ihre Karte herunterzuladen. Sie können es jetzt tun (Schritte 3 und 4) oder auf <b>Später verbinden</b> tippen. Gibt der Fahrtenschreiber die Karte nicht frei, lesen Sie sie gleich dort mit einem USB-Kartenleser aus.",
+   "fr": "L’application propose de connecter le tachygraphe et de télécharger votre carte. Vous pouvez le faire maintenant (étapes 3 et 4) ou toucher <b>Connecter plus tard</b>. Si le tachygraphe ne transmet pas la carte, lisez-la au même endroit avec un lecteur de carte USB.",
+   "es": "La app ofrece conectar el tacógrafo y descargar tu tarjeta. Puedes hacerlo ahora (pasos 3 y 4) o tocar <b>Conectar más tarde</b>. Si el tacógrafo no entrega la tarjeta, léela ahí mismo con un lector de tarjetas USB.",
+   "it": "L’app propone di collegare il tachigrafo e scaricare la carta. Puoi farlo subito (passi 3 e 4) o toccare <b>Connetti più tardi</b>. Se il tachigrafo non fornisce la carta, leggila lì stesso con un lettore di carte USB."
+  },
+  "You can also write from inside the app: <span class=\"path\">Settings → About → Contact the developer</span>. You can attach photos, files and, if needed, the app’s log.": {
+   "de": "Sie können auch direkt aus der App schreiben: <span class=\"path\">Einstellungen → Über die App → Entwickler kontaktieren</span>. Fotos, Dateien und bei Bedarf das Protokoll der App lassen sich anhängen.",
+   "fr": "Vous pouvez aussi écrire depuis l’application : <span class=\"path\">Réglages → À propos → Contacter le développeur</span>. Vous pouvez joindre des photos, des fichiers et, si besoin, le journal de l’application.",
+   "es": "También puedes escribir desde la app: <span class=\"path\">Ajustes → Acerca de → Contactar con el desarrollador</span>. Puedes adjuntar fotos, archivos y, si hace falta, el registro de la app.",
+   "it": "Puoi scrivere anche dall’app: <span class=\"path\">Impostazioni → Informazioni → Contatta lo sviluppatore</span>. Puoi allegare foto, file e, se serve, il registro dell’app."
+  },
+  "The app keeps a technical event log (movement, tachograph connection, notifications) to find bugs. It is kept on the device for 7 days and is never sent by itself. We receive it only if you attach it to an email yourself under Contact the developer. The email is sent by your own mail app; we use your address and attachments only to reply and to fix the problem.": {
+   "de": "Die App führt ein technisches Ereignisprotokoll (Bewegung, Verbindung zum Fahrtenschreiber, Mitteilungen), um Fehler zu finden. Es bleibt 7 Tage auf dem Gerät und wird nie von selbst gesendet. Wir erhalten es nur, wenn Sie es unter „Entwickler kontaktieren“ selbst an eine E-Mail anhängen. Die E-Mail sendet Ihre eigene Mail-App; Ihre Adresse und die Anhänge nutzen wir nur, um zu antworten und den Fehler zu beheben.",
+   "fr": "L’application tient un journal technique des événements (mouvement, connexion au tachygraphe, notifications) pour trouver les erreurs. Il est conservé 7 jours sur l’appareil et n’est jamais envoyé de lui-même. Nous ne le recevons que si vous le joignez vous-même à un e-mail dans « Contacter le développeur ». L’e-mail est envoyé par votre propre messagerie ; votre adresse et les pièces jointes servent uniquement à vous répondre et à corriger l’erreur.",
+   "es": "La app guarda un registro técnico de eventos (movimiento, conexión con el tacógrafo, notificaciones) para encontrar errores. Se conserva 7 días en el dispositivo y nunca se envía por sí solo. Solo lo recibimos si tú lo adjuntas a un correo en «Contactar con el desarrollador». El correo lo envía tu propia app de correo; usamos tu dirección y los adjuntos solo para responderte y corregir el error.",
+   "it": "L’app tiene un registro tecnico degli eventi (movimento, collegamento al tachigrafo, notifiche) per trovare gli errori. Resta sul dispositivo per 7 giorni e non viene mai inviato da solo. Lo riceviamo solo se lo alleghi tu a un’e-mail in «Contatta lo sviluppatore». L’e-mail viene inviata dalla tua app di posta; usiamo il tuo indirizzo e gli allegati solo per risponderti e correggere l’errore."
   }
  }
 }

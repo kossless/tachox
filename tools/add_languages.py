@@ -52,7 +52,7 @@ def to_lang(l, page):
     """Links, pictures and language codes of an English piece."""
     page = re.sub(r'((?:\.\./)+)en/', rf"\1{l}/", page)
     page = re.sub(r"€(\d+)\.(\d\d)", "\\1,\\2\u00a0€", page)
-    page = page.replace("?l=en", f"?l={l}").replace("img/app/en-", f"img/app/{l}-")
+    page = page.replace("?l=en", f"?l={l}").replace("img/app/en-", f"img/app/{l}-").replace("img/og-en.jpg", f"img/og-{l}.jpg")
     return page.replace("https://tachox.eu/en/", f"https://tachox.eu/{l}/")
 
 
