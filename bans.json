@@ -253,6 +253,14 @@
         {"from": "2028-12-26 06:00", "to": "2028-12-26 22:00", "partial": true},
         {"from": "2028-12-31 18:00", "to": "2028-12-31 22:00", "partial": true}
       ]
+    },
+    "BG": {
+      "windows": [
+        {"from": "2026-12-28 12:00", "to": "2026-12-28 20:00", "partial": true}
+      ],
+      "source": "АПИ: ограничение за камиони над 12 т около Коледа 2026, към София",
+      "url": "https://www.api.bg/bg/v-dnite-okolo-koleda-shche-se-ogranichava-dvizhenieto-na-kamionite-nad-12-t-po-am-trakiya-am-khemus-i-am-struma-i-uchastuk-ot-put-i-1-v-oblast-blagoevgrad.html",
+      "known": "2026-12-28"
     }
   }
 }
