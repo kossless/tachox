@@ -2813,11 +2813,11 @@
    "es": "Descargas",
    "it": "Download"
   },
-  "The app downloads public-holiday calendars (from date.nager.at) and truck-ban calendars (from GitHub). No personal data is sent. As with any internet request, these servers see the device’s IP address; we do not receive it.": {
-   "de": "Die App lädt Feiertagskalender (von date.nager.at) und Kalender der Lkw-Fahrverbote (von GitHub). Persönliche Daten werden nicht gesendet. Wie bei jeder Internetanfrage sehen diese Server die IP-Adresse des Geräts; wir erhalten sie nicht.",
-   "fr": "L’application télécharge des calendriers de jours fériés (depuis date.nager.at) et d’interdictions de circuler (depuis GitHub). Aucune donnée personnelle n’est envoyée. Comme pour toute requête internet, ces serveurs voient l’adresse IP de l’appareil ; nous ne la recevons pas.",
-   "es": "La app descarga calendarios de festivos (de date.nager.at) y de prohibiciones de circular (de GitHub). No se envían datos personales. Como en cualquier petición de internet, estos servidores ven la dirección IP del dispositivo; nosotros no la recibimos.",
-   "it": "L’app scarica i calendari delle festività (da date.nager.at) e dei divieti di circolazione (da GitHub). Non vengono inviati dati personali. Come per ogni richiesta internet, questi server vedono l’indirizzo IP del dispositivo; noi non lo riceviamo."
+  "The app downloads a calendar of public holidays and truck bans (from GitHub). No personal data is sent. As with any internet request, this server sees the device’s IP address; we do not receive it.": {
+   "de": "Die App lädt einen Kalender der Feiertage und Lkw-Fahrverbote (von GitHub). Persönliche Daten werden nicht gesendet. Wie bei jeder Internetanfrage sieht dieser Server die IP-Adresse des Geräts; wir erhalten sie nicht.",
+   "fr": "L’application télécharge un calendrier des jours fériés et des interdictions de circuler (depuis GitHub). Aucune donnée personnelle n’est envoyée. Comme pour toute requête internet, ce serveur voit l’adresse IP de l’appareil ; nous ne la recevons pas.",
+   "es": "La app descarga un calendario de festivos y prohibiciones de circular (de GitHub). No se envían datos personales. Como en cualquier petición de internet, este servidor ve la dirección IP del dispositivo; nosotros no la recibimos.",
+   "it": "L’app scarica un calendario delle festività e dei divieti di circolazione (da GitHub). Non vengono inviati dati personali. Come per ogni richiesta internet, questo server vede l’indirizzo IP del dispositivo; noi non lo riceviamo."
   },
   "Camera, microphone and document scanner": {
    "de": "Kamera, Mikrofon und Dokumentenscanner",
