@@ -1,0 +1,38 @@
+name: Truck bans
+# A new bans.json arrives on a claude/bans* branch from the weekly check of official sites. It reaches main, where
+# the app reads it, only if the checks pass. Only that one file is taken. On the 1st of each month the standing
+# law of Romania is worked out again and old dates are dropped, without any branch.
+on:
+  push:
+    branches: ["claude/bans*"]
+  schedule:
+    - cron: "20 4 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: bans
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Take, check and publish
+        env:
+          BRANCH: ${{ github.event_name == 'push' && github.ref || '' }}
+        run: |
+          set -euo pipefail
+          cp bans.json /tmp/old.json
+          if [ -n "$BRANCH" ]; then
+            git fetch --depth 1 origin "$BRANCH"
+            git show FETCH_HEAD:bans.json > bans.json
+          fi
+          python3 tools/bans.py fill bans.json
+          python3 tools/bans.py check bans.json /tmp/old.json
+          git diff --quiet -- bans.json && { echo "Nothing new"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bans.json
+          git commit -m "Truck bans: update from official sources"
+          git push origin HEAD:main
