@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TachoX — Тест TachoX для Android</title>
+<meta name="description" content="Как стать тестером TachoX на Android: три шага.">
+<meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b111b" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://tachox.eu/test/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TachoX">
+<meta property="og:title" content="TachoX — Тест TachoX для Android">
+<meta property="og:description" content="Как стать тестером TachoX на Android: три шага.">
+<meta property="og:url" content="https://tachox.eu/test/">
+<meta property="og:image" content="https://tachox.eu/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../img/favicon-64.png">
+<link rel="apple-touch-icon" href="../img/icon-192.png">
+<link rel="preload" href="../assets/fonts/montserrat-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=21">
+<script src="../assets/site.js?v=21" defer></script>
+<meta name="robots" content="noindex">
+<style>
+.t{max-width:600px}.t h1{font-size:clamp(28px,8vw,40px);margin:0 0 10px}.t .lead{color:var(--muted)}
+.t .tip{margin:18px 0;padding:14px 16px;border-radius:var(--radius-s);background:var(--accent-soft);font-size:16px;line-height:1.45}
+.t .s{padding:20px;margin-top:14px}.t .s-h{display:flex;gap:14px;align-items:center}
+.t .s-n{flex:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:18px}
+.t .s h2{font-size:20px;margin:0}.t .s p{color:var(--muted);font-size:16px;line-height:1.45;margin:10px 0 14px}
+.t .s .btn{width:100%;min-height:56px;font-size:17px;text-align:center}
+.t .more{margin-top:24px;border-top:1px solid var(--line);padding-top:18px;font-size:16px;line-height:1.5;color:var(--muted)}.t .more b{color:var(--ink)}.t .more p+p{margin-top:12px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n data-ru="К содержанию" data-uk="До вмісту" data-pl="Przejdź do treści" data-en="Skip to content" data-de="Zum Inhalt springen" data-fr="Aller au contenu" data-es="Ir al contenido" data-it="Vai al contenuto">К содержанию</a>
+<header class="site-header">
+  <div class="shell header-row">
+    <a class="brand" href="../ru/" data-i18n-href="../{l}/" aria-label="TachoX"><img src="../img/icon-192.png" width="36" height="36" alt=""><span>Tacho<span class="x">X</span></span></a>
+    <nav class="nav" aria-label="Разделы сайта"><a href="../ru/features/" data-i18n-href="../{l}/features/" data-i18n data-ru="Возможности" data-uk="Можливості" data-pl="Funkcje" data-en="Features" data-de="Funktionen" data-fr="Fonctions" data-es="Funciones" data-it="Funzioni">Возможности</a><a href="../ru/guide/" data-i18n-href="../{l}/guide/" data-i18n data-ru="Как пользоваться" data-uk="Як користуватися" data-pl="Jak używać" data-en="How to use" data-de="Anleitung" data-fr="Mode d’emploi" data-es="Cómo se usa" data-it="Come si usa">Как пользоваться</a><a href="../ru/pricing/" data-i18n-href="../{l}/pricing/" data-i18n data-ru="Цены" data-uk="Ціни" data-pl="Ceny" data-en="Pricing" data-de="Preise" data-fr="Tarifs" data-es="Precios" data-it="Prezzi">Цены</a><a href="../ru/faq/" data-i18n-href="../{l}/faq/" data-i18n data-ru="Вопросы" data-uk="Питання" data-pl="Pytania" data-en="FAQ" data-de="FAQ" data-fr="FAQ" data-es="Preguntas" data-it="Domande">Вопросы</a><a href="../support/?l=ru" aria-current="page" data-i18n-href="../support/?l={l}" data-i18n data-ru="Поддержка" data-uk="Підтримка" data-pl="Pomoc" data-en="Support" data-de="Support" data-fr="Assistance" data-es="Ayuda" data-it="Assistenza">Поддержка</a></nav>
+    <div class="header-tools">
+      <details class="drop"><summary aria-label="Язык"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span data-current-lang>RU</span></summary>
+        <div class="drop-panel"><a href="?l=ru" lang="ru" hreflang="ru" data-lang="ru" aria-current="true">Русский</a><a href="?l=uk" lang="uk" hreflang="uk" data-lang="uk" aria-current="false">Українська</a><a href="?l=pl" lang="pl" hreflang="pl" data-lang="pl" aria-current="false">Polski</a><a href="?l=en" lang="en" hreflang="en" data-lang="en" aria-current="false">English</a><a href="?l=de" lang="de" hreflang="de" data-lang="de" aria-current="false">Deutsch</a><a href="?l=fr" lang="fr" hreflang="fr" data-lang="fr" aria-current="false">Français</a><a href="?l=es" lang="es" hreflang="es" data-lang="es" aria-current="false">Español</a><a href="?l=it" lang="it" hreflang="it" data-lang="it" aria-current="false">Italiano</a></div></details>
+      <details class="drop menu"><summary aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span data-i18n data-ru="Меню" data-uk="Меню" data-pl="Menu" data-en="Menu" data-de="Menü" data-fr="Menu" data-es="Menú" data-it="Menu">Меню</span></summary>
+        <div class="drop-panel menu-panel"><a href="../ru/features/" data-i18n-href="../{l}/features/" data-i18n data-ru="Возможности" data-uk="Можливості" data-pl="Funkcje" data-en="Features" data-de="Funktionen" data-fr="Fonctions" data-es="Funciones" data-it="Funzioni">Возможности</a><a href="../ru/guide/" data-i18n-href="../{l}/guide/" data-i18n data-ru="Как пользоваться" data-uk="Як користуватися" data-pl="Jak używać" data-en="How to use" data-de="Anleitung" data-fr="Mode d’emploi" data-es="Cómo se usa" data-it="Come si usa">Как пользоваться</a><a href="../ru/pricing/" data-i18n-href="../{l}/pricing/" data-i18n data-ru="Цены" data-uk="Ціни" data-pl="Ceny" data-en="Pricing" data-de="Preise" data-fr="Tarifs" data-es="Precios" data-it="Prezzi">Цены</a><a href="../ru/faq/" data-i18n-href="../{l}/faq/" data-i18n data-ru="Вопросы" data-uk="Питання" data-pl="Pytania" data-en="FAQ" data-de="FAQ" data-fr="FAQ" data-es="Preguntas" data-it="Domande">Вопросы</a><a href="../support/?l=ru" aria-current="page" data-i18n-href="../support/?l={l}" data-i18n data-ru="Поддержка" data-uk="Підтримка" data-pl="Pomoc" data-en="Support" data-de="Support" data-fr="Assistance" data-es="Ayuda" data-it="Assistenza">Поддержка</a></div></details>
+    </div>
+  </div>
+</header>
+<main id="main"><div class="shell t" style="padding-top:32px;padding-bottom:48px">
+<section class="lang" data-l="ru" lang="ru">
+    <h1 data-title="TachoX — Тест TachoX для Android">Попробуй TachoX на Android</h1>
+    <p class="lead">Три кнопки по порядку. Это пара минут.</p>
+    <div class="tip"><b>Открой эту страницу на телефоне или планшете с Android.</b> Везде используй тот же аккаунт Google, что и в Google Play.</div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">1</span><h2>Вступи в группу</h2></div><p>Откроется страница Google. Нажми «Присоединиться», подтверди и вернись сюда.</p><a class="btn btn-primary" href="https://groups.google.com/g/tachox-testers/about" target="_blank" rel="noopener">Вступить в группу</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">2</span><h2>Стань тестером</h2></div><p>Откроется страница Google Play. Нажми синюю кнопку и вернись сюда.</p><a class="btn btn-primary" href="https://play.google.com/apps/testing/app.kabina.android" target="_blank" rel="noopener">Стать тестером</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">3</span><h2>Установи TachoX</h2></div><p>Приложение не нашлось? Подожди немного и нажми ещё раз: Google открывает доступ не сразу.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.kabina.android" target="_blank" rel="noopener">Открыть Google Play</a></div>
+    <div class="more"><p><b>Уже стоит TachoX, полученный файлом?</b> Сначала сохрани копию: Настройки → Данные → Резервная копия. Файл должен лежать вне приложения. Только потом удаляй старую версию, иначе записи пропадут.</p><p><b>Останься в тесте хотя бы 14 дней.</b> Не удаляй приложение и не выходи из группы. Это нужно, чтобы Google разрешил выпустить TachoX для всех.</p><p><b>Что-то не получилось?</b> Напиши нам: <a href="mailto:tachox.app@gmail.com?subject=TachoX%20test">tachox.app@gmail.com</a></p></div>
+</section>
+<section class="lang" data-l="uk" lang="uk">
+    <h1 data-title="TachoX — Тест TachoX для Android">Спробуй TachoX на Android</h1>
+    <p class="lead">Три кнопки по черзі. Це кілька хвилин.</p>
+    <div class="tip"><b>Відкрий цю сторінку на телефоні або планшеті з Android.</b> Скрізь використовуй той самий акаунт Google, що й у Google Play.</div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">1</span><h2>Приєднайся до групи</h2></div><p>Відкриється сторінка Google. Натисни «Приєднатися», підтвердь і повернися сюди.</p><a class="btn btn-primary" href="https://groups.google.com/g/tachox-testers/about" target="_blank" rel="noopener">Приєднатися до групи</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">2</span><h2>Стань тестувальником</h2></div><p>Відкриється сторінка Google Play. Натисни синю кнопку і повернися сюди.</p><a class="btn btn-primary" href="https://play.google.com/apps/testing/app.kabina.android" target="_blank" rel="noopener">Стати тестувальником</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">3</span><h2>Установи TachoX</h2></div><p>Застосунок не знайшовся? Зачекай трохи й натисни ще раз: Google відкриває доступ не одразу.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.kabina.android" target="_blank" rel="noopener">Відкрити Google Play</a></div>
+    <div class="more"><p><b>Уже стоїть TachoX, отриманий файлом?</b> Спочатку збережи копію: Налаштування → Дані → Резервна копія. Файл має лежати поза застосунком. Лише потім видаляй стару версію, інакше записи зникнуть.</p><p><b>Залишся в тесті щонайменше 14 днів.</b> Не видаляй застосунок і не виходь із групи. Це потрібно, щоб Google дозволив випустити TachoX для всіх.</p><p><b>Щось не вийшло?</b> Напиши нам: <a href="mailto:tachox.app@gmail.com?subject=TachoX%20test">tachox.app@gmail.com</a></p></div>
+</section>
+<section class="lang" data-l="pl" lang="pl">
+    <h1 data-title="TachoX — Test TachoX na Androida">Wypróbuj TachoX na Androidzie</h1>
+    <p class="lead">Trzy przyciski po kolei. To kilka minut.</p>
+    <div class="tip"><b>Otwórz tę stronę na telefonie lub tablecie z Androidem.</b> Wszędzie używaj tego samego konta Google co w Google Play.</div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">1</span><h2>Dołącz do grupy</h2></div><p>Otworzy się strona Google. Naciśnij przycisk dołączania, potwierdź i wróć tutaj.</p><a class="btn btn-primary" href="https://groups.google.com/g/tachox-testers/about" target="_blank" rel="noopener">Dołącz do grupy</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">2</span><h2>Zostań testerem</h2></div><p>Otworzy się strona Google Play. Naciśnij niebieski przycisk i wróć tutaj.</p><a class="btn btn-primary" href="https://play.google.com/apps/testing/app.kabina.android" target="_blank" rel="noopener">Zostań testerem</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">3</span><h2>Zainstaluj TachoX</h2></div><p>Nie widać aplikacji? Poczekaj chwilę i spróbuj ponownie: Google nie otwiera dostępu od razu.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.kabina.android" target="_blank" rel="noopener">Otwórz Google Play</a></div>
+    <div class="more"><p><b>Masz już TachoX zainstalowany z pliku?</b> Najpierw zapisz kopię: Ustawienia → Dane → Kopia zapasowa. Plik musi być poza aplikacją. Dopiero potem usuń starą wersję, inaczej wpisy przepadną.</p><p><b>Zostań w teście co najmniej 14 dni.</b> Nie usuwaj aplikacji i nie wychodź z grupy. Dzięki temu Google pozwoli wydać TachoX dla wszystkich.</p><p><b>Coś nie działa?</b> Napisz do nas: <a href="mailto:tachox.app@gmail.com?subject=TachoX%20test">tachox.app@gmail.com</a></p></div>
+</section>
+<section class="lang" data-l="en" lang="en">
+    <h1 data-title="TachoX — TachoX test for Android">Try TachoX on Android</h1>
+    <p class="lead">Three buttons, in order. It takes a few minutes.</p>
+    <div class="tip"><b>Open this page on an Android phone or tablet.</b> Use the same Google account everywhere as in Google Play.</div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">1</span><h2>Join the group</h2></div><p>A Google page opens. Tap the join button, confirm and come back here.</p><a class="btn btn-primary" href="https://groups.google.com/g/tachox-testers/about" target="_blank" rel="noopener">Join the group</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">2</span><h2>Become a tester</h2></div><p>A Google Play page opens. Tap the blue button and come back here.</p><a class="btn btn-primary" href="https://play.google.com/apps/testing/app.kabina.android" target="_blank" rel="noopener">Become a tester</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">3</span><h2>Install TachoX</h2></div><p>App not found? Wait a little and tap again: Google does not open access right away.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.kabina.android" target="_blank" rel="noopener">Open Google Play</a></div>
+    <div class="more"><p><b>Already have TachoX installed from a file?</b> Save a copy first: Settings → Data → Back up. Keep the file outside the app. Only then remove the old version, or your records will be lost.</p><p><b>Stay in the test for at least 14 days.</b> Do not remove the app or leave the group. Google needs this before TachoX can be released to everyone.</p><p><b>Something not working?</b> Write to us: <a href="mailto:tachox.app@gmail.com?subject=TachoX%20test">tachox.app@gmail.com</a></p></div>
+</section>
+<section class="lang" data-l="de" lang="de">
+    <h1 data-title="TachoX — TachoX-Test für Android">TachoX auf Android testen</h1>
+    <p class="lead">Drei Schaltflächen der Reihe nach. Das dauert nur ein paar Minuten.</p>
+    <div class="tip"><b>Öffnen Sie diese Seite auf einem Android-Handy oder -Tablet.</b> Verwenden Sie überall dasselbe Google-Konto wie in Google Play.</div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">1</span><h2>Der Gruppe beitreten</h2></div><p>Es öffnet sich eine Google-Seite. Tippen Sie auf die Schaltfläche zum Beitreten, bestätigen Sie und kommen Sie hierher zurück.</p><a class="btn btn-primary" href="https://groups.google.com/g/tachox-testers/about" target="_blank" rel="noopener">Gruppe beitreten</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">2</span><h2>Tester werden</h2></div><p>Es öffnet sich eine Seite von Google Play. Tippen Sie auf die blaue Schaltfläche und kommen Sie hierher zurück.</p><a class="btn btn-primary" href="https://play.google.com/apps/testing/app.kabina.android" target="_blank" rel="noopener">Tester werden</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">3</span><h2>TachoX installieren</h2></div><p>App nicht gefunden? Warten Sie etwas und versuchen Sie es noch einmal: Google schaltet den Zugang nicht sofort frei.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.kabina.android" target="_blank" rel="noopener">Google Play öffnen</a></div>
+    <div class="more"><p><b>TachoX ist schon aus einer Datei installiert?</b> Sichern Sie zuerst Ihre Daten: Einstellungen → Daten → Sichern. Die Datei muss außerhalb der App liegen. Entfernen Sie erst dann die alte Version, sonst gehen die Einträge verloren.</p><p><b>Bleiben Sie mindestens 14 Tage im Test.</b> Löschen Sie die App nicht und verlassen Sie die Gruppe nicht. Erst dann erlaubt Google die Veröffentlichung für alle.</p><p><b>Etwas klappt nicht?</b> Schreiben Sie uns: <a href="mailto:tachox.app@gmail.com?subject=TachoX%20test">tachox.app@gmail.com</a></p></div>
+</section>
+<section class="lang" data-l="fr" lang="fr">
+    <h1 data-title="TachoX — Test de TachoX pour Android">Essayez TachoX sur Android</h1>
+    <p class="lead">Trois boutons, dans l’ordre. Cela prend quelques minutes.</p>
+    <div class="tip"><b>Ouvrez cette page sur un téléphone ou une tablette Android.</b> Utilisez partout le même compte Google que dans Google Play.</div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">1</span><h2>Rejoignez le groupe</h2></div><p>Une page Google s’ouvre. Touchez le bouton pour rejoindre le groupe, confirmez et revenez ici.</p><a class="btn btn-primary" href="https://groups.google.com/g/tachox-testers/about" target="_blank" rel="noopener">Rejoindre le groupe</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">2</span><h2>Devenez testeur</h2></div><p>Une page Google Play s’ouvre. Touchez le bouton bleu et revenez ici.</p><a class="btn btn-primary" href="https://play.google.com/apps/testing/app.kabina.android" target="_blank" rel="noopener">Devenir testeur</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">3</span><h2>Installez TachoX</h2></div><p>Application introuvable ? Attendez un peu et réessayez : Google n’ouvre pas l’accès tout de suite.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.kabina.android" target="_blank" rel="noopener">Ouvrir Google Play</a></div>
+    <div class="more"><p><b>TachoX est déjà installé à partir d’un fichier ?</b> Faites d’abord une sauvegarde : Réglages → Données → Sauvegarder. Gardez le fichier hors de l’application. Supprimez ensuite l’ancienne version, sinon vos données seront perdues.</p><p><b>Restez dans le test au moins 14 jours.</b> Ne supprimez pas l’application et ne quittez pas le groupe. Google l’exige avant de publier TachoX pour tous.</p><p><b>Un problème ?</b> Écrivez-nous : <a href="mailto:tachox.app@gmail.com?subject=TachoX%20test">tachox.app@gmail.com</a></p></div>
+</section>
+<section class="lang" data-l="es" lang="es">
+    <h1 data-title="TachoX — Prueba de TachoX para Android">Prueba TachoX en Android</h1>
+    <p class="lead">Tres botones, en orden. Son unos minutos.</p>
+    <div class="tip"><b>Abre esta página en un teléfono o una tableta Android.</b> Usa siempre la misma cuenta de Google que en Google Play.</div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">1</span><h2>Únete al grupo</h2></div><p>Se abrirá una página de Google. Pulsa el botón para unirte, confirma y vuelve aquí.</p><a class="btn btn-primary" href="https://groups.google.com/g/tachox-testers/about" target="_blank" rel="noopener">Unirme al grupo</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">2</span><h2>Hazte tester</h2></div><p>Se abrirá una página de Google Play. Pulsa el botón azul y vuelve aquí.</p><a class="btn btn-primary" href="https://play.google.com/apps/testing/app.kabina.android" target="_blank" rel="noopener">Ser tester</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">3</span><h2>Instala TachoX</h2></div><p>¿No aparece la app? Espera un poco y vuelve a pulsar: Google no abre el acceso de inmediato.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.kabina.android" target="_blank" rel="noopener">Abrir Google Play</a></div>
+    <div class="more"><p><b>¿Ya tienes TachoX instalado desde un archivo?</b> Primero guarda una copia: Ajustes → Datos → Hacer copia. El archivo debe quedar fuera de la app. Solo después borra la versión antigua; si no, perderás los registros.</p><p><b>Sigue en la prueba al menos 14 días.</b> No borres la app ni salgas del grupo. Google lo exige antes de publicar TachoX para todos.</p><p><b>¿Algo no funciona?</b> Escríbenos: <a href="mailto:tachox.app@gmail.com?subject=TachoX%20test">tachox.app@gmail.com</a></p></div>
+</section>
+<section class="lang" data-l="it" lang="it">
+    <h1 data-title="TachoX — Test di TachoX per Android">Prova TachoX su Android</h1>
+    <p class="lead">Tre pulsanti, in ordine. Bastano pochi minuti.</p>
+    <div class="tip"><b>Apri questa pagina su un telefono o tablet Android.</b> Usa sempre lo stesso account Google di Google Play.</div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">1</span><h2>Entra nel gruppo</h2></div><p>Si apre una pagina di Google. Tocca il pulsante per iscriverti, conferma e torna qui.</p><a class="btn btn-primary" href="https://groups.google.com/g/tachox-testers/about" target="_blank" rel="noopener">Entra nel gruppo</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">2</span><h2>Diventa tester</h2></div><p>Si apre una pagina di Google Play. Tocca il pulsante blu e torna qui.</p><a class="btn btn-primary" href="https://play.google.com/apps/testing/app.kabina.android" target="_blank" rel="noopener">Diventa tester</a></div>
+    <div class="card s"><div class="s-h"><span class="s-n" aria-hidden="true">3</span><h2>Installa TachoX</h2></div><p>L’app non si trova? Aspetta un po’ e riprova: Google non apre subito l’accesso.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.kabina.android" target="_blank" rel="noopener">Apri Google Play</a></div>
+    <div class="more"><p><b>Hai già TachoX installato da un file?</b> Prima salva una copia: Impostazioni → Dati → Esegui backup. Il file deve restare fuori dall’app. Solo dopo elimina la vecchia versione, altrimenti perdi le registrazioni.</p><p><b>Resta nel test almeno 14 giorni.</b> Non eliminare l’app e non uscire dal gruppo. Google lo richiede prima di pubblicare TachoX per tutti.</p><p><b>Qualcosa non funziona?</b> Scrivici: <a href="mailto:tachox.app@gmail.com?subject=TachoX%20test">tachox.app@gmail.com</a></p></div>
+</section>
+</div></main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <div><a class="brand" href="../ru/"><img src="../img/icon-192.png" width="36" height="36" alt=""><span>Tacho<span class="x">X</span></span></a>
+        <p class="disclaimer" data-i18n data-ru="TachoX — помощник водителя и не заменяет тахограф. Юридическую силу имеют записи тахографа и карты водителя." data-uk="TachoX — помічник водія і не замінює тахограф. Юридичну силу мають записи тахографа і картки водія." data-pl="TachoX jest pomocnikiem kierowcy i nie zastępuje tachografu. Moc prawną mają zapisy tachografu i karty kierowcy." data-en="TachoX is a driver&#x27;s assistant and does not replace the tachograph. The tachograph and driver card records are the legal record." data-de="TachoX ist eine Hilfe für den Fahrer und ersetzt den Fahrtenschreiber nicht. Rechtlich maßgeblich sind die Aufzeichnungen des Fahrtenschreibers und der Fahrerkarte." data-fr="TachoX est une aide pour le conducteur et ne remplace pas le tachygraphe. Seuls les enregistrements du tachygraphe et de la carte conducteur font foi." data-es="TachoX es una ayuda para el conductor y no sustituye al tacógrafo. Los registros con validez legal son los del tacógrafo y la tarjeta de conductor." data-it="TachoX è un aiuto per il conducente e non sostituisce il tachigrafo. Hanno valore legale le registrazioni del tachigrafo e della carta del conducente.">TachoX — помощник водителя и не заменяет тахограф. Юридическую силу имеют записи тахографа и карты водителя.</p></div>
+      <div><h4 data-i18n data-ru="Приложение" data-uk="Застосунок" data-pl="Aplikacja" data-en="App" data-de="App" data-fr="Application" data-es="App" data-it="App">Приложение</h4><ul class="foot-links"><li><a href="../ru/" data-i18n-href="../{l}/" data-i18n data-ru="Главная" data-uk="Головна" data-pl="Strona główna" data-en="Home" data-de="Startseite" data-fr="Accueil" data-es="Inicio" data-it="Home">Главная</a></li><li><a href="../ru/features/" data-i18n-href="../{l}/features/" data-i18n data-ru="Возможности" data-uk="Можливості" data-pl="Funkcje" data-en="Features" data-de="Funktionen" data-fr="Fonctions" data-es="Funciones" data-it="Funzioni">Возможности</a></li><li><a href="../ru/pricing/" data-i18n-href="../{l}/pricing/" data-i18n data-ru="Цены" data-uk="Ціни" data-pl="Ceny" data-en="Pricing" data-de="Preise" data-fr="Tarifs" data-es="Precios" data-it="Prezzi">Цены</a></li></ul></div>
+      <div><h4 data-i18n data-ru="Помощь" data-uk="Допомога" data-pl="Pomoc" data-en="Help" data-de="Hilfe" data-fr="Aide" data-es="Ayuda" data-it="Aiuto">Помощь</h4><ul class="foot-links"><li><a href="../ru/guide/" data-i18n-href="../{l}/guide/" data-i18n data-ru="Как пользоваться" data-uk="Як користуватися" data-pl="Jak używać" data-en="How to use" data-de="Anleitung" data-fr="Mode d’emploi" data-es="Cómo se usa" data-it="Come si usa">Как пользоваться</a></li><li><a href="../ru/faq/" data-i18n-href="../{l}/faq/" data-i18n data-ru="Вопросы" data-uk="Питання" data-pl="Pytania" data-en="FAQ" data-de="FAQ" data-fr="FAQ" data-es="Preguntas" data-it="Domande">Вопросы</a></li><li><a href="../support/?l=ru" data-i18n-href="../support/?l={l}" data-i18n data-ru="Поддержка" data-uk="Підтримка" data-pl="Pomoc" data-en="Support" data-de="Support" data-fr="Assistance" data-es="Ayuda" data-it="Assistenza">Поддержка</a></li><li><a href="../privacy/?l=ru" data-i18n-href="../privacy/?l={l}" data-i18n data-ru="Конфиденциальность" data-uk="Конфіденційність" data-pl="Prywatność" data-en="Privacy" data-de="Datenschutz" data-fr="Confidentialité" data-es="Privacidad" data-it="Privacy">Конфиденциальность</a></li></ul></div>
+    </div>
+    <div class="copy"><span data-i18n data-ru="© 2026 Константин Головко" data-uk="© 2026 Костянтин Головко" data-pl="© 2026 Kostiantyn Holovko" data-en="© 2026 Kostiantyn Holovko" data-de="© 2026 Kostiantyn Holovko" data-fr="© 2026 Kostiantyn Holovko" data-es="© 2026 Kostiantyn Holovko" data-it="© 2026 Kostiantyn Holovko">© 2026 Константин Головко</span><a href="mailto:tachox.app@gmail.com" style="color:inherit">tachox.app@gmail.com</a></div>
+  </div>
+</footer>
+</body>
+</html>
