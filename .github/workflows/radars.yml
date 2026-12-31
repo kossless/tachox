@@ -1,0 +1,31 @@
+name: Speed cameras
+# Every night: fixed speed cameras from OpenStreetMap into radars/, where the apps read them. A country that could not
+# be fetched, or lost too many cameras at once, keeps its old file (tools/radars.py).
+on:
+  schedule:
+    - cron: "40 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: radars
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build, check and publish
+        run: |
+          set -euo pipefail
+          mkdir -p radars && cp -R radars /tmp/old
+          python3 tools/radars.py build radars
+          python3 tools/radars.py check radars /tmp/old
+          git add radars
+          git diff --cached --quiet && { echo "Nothing new"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Speed cameras: update from OpenStreetMap"
+          git pull --rebase origin main
+          git push origin HEAD:main
