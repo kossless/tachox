@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Fixed speed cameras for the TachoX apps, from OpenStreetMap (ODbL, © OpenStreetMap contributors).
+"""Fixed speed cameras for the TachoX apps, from OpenStreetMap (ODbL, © OpenStreetMap contributors)
+and, where a state publishes its own list for free, from that list too (OFFICIAL below).
 
     python3 tools/radars.py build radars [PL DE ...]   fetch and write radars/<CC>.json and radars/index.json
     python3 tools/radars.py check radars /tmp/old      refuse a build that lost too much against the old one
@@ -9,9 +10,13 @@ A country file is {"v":1,"cc":"PL","cams":[[lat*1e5, lon*1e5, limit, course, kin
   course  direction of travel that is checked, degrees 0-359, -1 when unknown (then both ways).
   kind    0 one point, 1 average speed section.
 Cameras under a limit above 90 km/h (55 mph) are left out: a truck does not go that fast.
-A country that cannot be fetched keeps its old file. No limit is guessed: only what the map says.
+A country that cannot be fetched keeps its old file. No limit is guessed: only what the map or the state says.
+A camera of a state list is added only where the map has none within 300 m; nothing of the map is taken away. The last
+good state list is kept in radars/official/ and used while the state's server does not answer.
 """
+import csv
 import hashlib
+import io
 import json
 import math
 import os
@@ -22,7 +27,7 @@ import urllib.parse
 import urllib.request
 
 COUNTRIES = ("PL DE FR ES PT IT NL BE LU AT CH LI CZ SK HU RO BG GR SI HR SE DK FI NO LT LV EE IE GB UA RS BA ME MK AL MD "
-             "TR CY").split()
+             "TR CY BY MT").split()
 SERVERS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
 ROADS = "^(motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$"
 QUERY = """[out:json][timeout:280][maxsize:1000000000];
@@ -39,6 +44,9 @@ out tags geom;
 """
 WAY_NEAR = 25.0
 SAME_SPOT = 40.0
+# State lists are placed less exactly: some French points are rounded to 100 m.
+OFFICIAL_NEAR = 60.0
+OFFICIAL_SAME = 300.0
 # A truck does not go above 90 km/h: a camera under a higher limit is left out (31 Dec, the user). GB signs are in mph.
 TOP = {"GB": 55}
 
@@ -52,7 +60,11 @@ def log(*a):
 
 
 def fetch(cc):
-    body = urllib.parse.urlencode({"data": QUERY.format(cc=cc, roads=ROADS)}).encode()
+    return ask(QUERY.format(cc=cc, roads=ROADS), cc)
+
+
+def ask(query, cc):
+    body = urllib.parse.urlencode({"data": query}).encode()
     for attempt in range(6):
         server = SERVERS[attempt % len(SERVERS)]
         try:
@@ -112,8 +124,8 @@ def segments(way):
     return zip(g, g[1:])
 
 
-def near_ways(p, grid, ways):
-    """(distance, course of the way there, way) of every way within WAY_NEAR, nearest first."""
+def near_ways(p, grid, ways, reach=WAY_NEAR):
+    """(distance, course of the way there, way) of every way within reach, nearest first."""
     found = {}
     cy, cx = int(p[0] * 200), int(p[1] * 200)
     for key in ((cy + i, cx + j) for i in (-1, 0, 1) for j in (-1, 0, 1)):
@@ -124,7 +136,7 @@ def near_ways(p, grid, ways):
             n = dx * dx + dy * dy
             t = 0 if n == 0 else max(0, min(1, -(ax * dx + ay * dy) / n))
             d = math.hypot(ax + t * dx, ay + t * dy)
-            if d <= WAY_NEAR and (wid not in found or d < found[wid][0]):
+            if d <= reach and (wid not in found or d < found[wid][0]):
                 found[wid] = (d, course(a, b), ways[wid])
     return sorted(found.values(), key=lambda x: x[0])
 
@@ -245,7 +257,7 @@ def cameras(elements, cc):
     for i, tags in tagged.items():
         if i not in in_relation and not tags.get("disused:highway"):
             add(nodes[i], limit_of(tags, cc), None, 0)
-    return merged(out)
+    return out
 
 
 def merged(cams):
@@ -268,6 +280,125 @@ def merged(cams):
                   for p, n, c, k in done)
 
 
+def get(url, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": "tachox-radars/1.0", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+
+def newest_csv(resources):
+    """The latest CSV among the files of a dataset (both portals run the same kind of list)."""
+    files = [r for r in resources if r["url"].lower().endswith(".csv")]
+    return max(files, key=lambda r: r.get("last_modified") or "")["url"]
+
+
+def official_no():
+    """Norwegian Public Roads Administration, NVDB, object 162 "ATK-punkt" (licence NLOD). It has no limits."""
+    url = ("https://nvdbapiles.atlas.vegvesen.no/vegobjekter/api/v4/vegobjekter/162"
+           "?inkluder=geometri&srid=4326&antall=1000")
+    out, seen = [], set()
+    while url and url not in seen:
+        seen.add(url)
+        page = json.loads(get(url, {"X-Client": "tachox-radars", "Accept": "application/json"}))
+        for o in page["objekter"]:
+            m = re.match(r"POINT(?: Z)? ?\((-?[\d.]+) (-?[\d.]+)", o.get("geometri", {}).get("wkt", ""))
+            if m:
+                out.append([float(m.group(1)), float(m.group(2)), 0, 0])
+        url = (page.get("metadata", {}).get("neste") or {}).get("href") if page["objekter"] else None
+    return out
+
+
+def official_fr():
+    """Ministry of the Interior, "Liste des radars fixes en France" (Licence Ouverte 2.0), once a year."""
+    meta = json.loads(get("https://www.data.gouv.fr/api/1/datasets/liste-des-radars-fixes-en-france/"))
+    rows = csv.reader(io.StringIO(get(newest_csv(meta["resources"])).decode("latin-1")), delimiter=";")
+    head = [h.strip() for h in next(rows)]
+    kind, limit, lat, lon = (head.index(h) for h in ("Type de radar", "VMA", "Latitude", "Longitude"))
+    out = []
+    for r in rows:
+        # ETFR red lights and ETPN level crossings do not measure the speed.
+        if len(r) != len(head) or r[kind] in ("ETFR", "ETPN"):
+            continue
+        out.append([float(r[lat].replace(",", ".")), float(r[lon].replace(",", ".")), number(r[limit], "FR"),
+                    1 if r[kind] == "ETVM" else 0])
+    return out
+
+
+def official_ua():
+    """National Police of Ukraine, "Location of cameras of automatic fixation of speed" (CC BY). It has no limits."""
+    meta = json.loads(get("https://data.gov.ua/api/3/action/package_show?id=b7b6349c-d109-45e7-af37-b73310f73cf5"))
+    out = []
+    for r in csv.DictReader(io.StringIO(get(newest_csv(meta["result"]["resources"])).decode("utf-8-sig"))):
+        try:
+            if r["isSpeedRecognition"].strip().upper() == "TRUE":
+                out.append([float(r["lat"].replace(",", ".")), float(r["lon"].replace(",", ".")), 0, 0])
+        except ValueError:
+            continue
+    return out
+
+
+OFFICIAL = {"NO": official_no, "FR": official_fr, "UA": official_ua}
+
+
+def official(folder, cc):
+    """[[lat, lon, limit, kind], ...] of the state, or the last good list."""
+    path = os.path.join(folder, "official", f"{cc}.json")
+    try:
+        old = json.load(open(path))["cams"]
+    except (OSError, ValueError, KeyError):
+        old = None
+    try:
+        # Overseas France and slips of the pen (0, 0) fall out here.
+        new = sorted([round(p[0], 5), round(p[1], 5), p[2], p[3]] for p in OFFICIAL[cc]() if in_europe(p[0], p[1]))
+        if len(new) < 100 or (old and len(new) < 0.85 * len(old)):
+            raise ValueError(f"{len(new)} cameras against {len(old or [])}")
+    except Exception as e:  # noqa: BLE001 - whatever broke, the last good list stays
+        log(f"  {cc}: state list: {type(e).__name__}: {e}")
+        return old
+    if new != old:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w") as f:
+            f.write('{"cams":[\n' + ",\n".join(json.dumps(c, separators=(",", ":")) for c in new) + "\n]}\n")
+    return new
+
+
+def roads_at(points, cc):
+    """The roads around these points; None when the map did not answer."""
+    ways = {}
+    for i in range(0, len(points), 150):
+        around = "".join(f"way(around:{OFFICIAL_NEAR:.0f},{p[0]},{p[1]})[highway~\"{ROADS}\"];" for p in points[i:i + 150])
+        elements = ask(f"[out:json][timeout:280];({around});out tags geom;", cc)
+        if elements is None:
+            return None
+        ways.update({e["id"]: e for e in elements if e["type"] == "way" and len(e.get("geometry", [])) > 1})
+        time.sleep(5)
+    return ways
+
+
+def with_official(cams, points, cc):
+    """The cameras of the map and those of the state that it does not have; None when the roads could not be fetched."""
+    grid = {}
+    for c in cams:
+        grid.setdefault((int(c[0][0] * 100), int(c[0][1] * 100)), []).append(c)
+    # The French ETD tells trucks from cars and is listed under the truck's limit, 90 on a motorway where the map says 130:
+    # a camera of the map that is left out for its high limit must not hide it.
+    missing = [p for p in points if (not p[2] or for_truck(p[2], cc)) and not any(
+        metres(p, q[0]) <= OFFICIAL_SAME and (not p[2] or for_truck(q[1], cc)) for i in (-1, 0, 1) for j in (-1, 0, 1)
+        for q in grid.get((int(p[0] * 100) + i, int(p[1] * 100) + j), ()))]
+    if not missing:
+        return cams
+    ways = roads_at(missing, cc)
+    if ways is None:
+        return None
+    roads, out = way_grid(ways), list(cams)
+    for p in missing:
+        near = near_ways(p, roads, ways, OFFICIAL_NEAR)
+        c = road_course(near)
+        out.append([(p[0], p[1]), p[2] or road_limit(near, cc, c), c, p[3]])
+    log(f"  {cc}: {len(missing)} of {len(points)} cameras of the state are not on the map: added")
+    return out
+
+
 def write(folder, cc, cams):
     os.makedirs(folder, exist_ok=True)
     with open(os.path.join(folder, f"{cc}.json"), "w") as f:
@@ -284,6 +415,10 @@ def load(folder, cc):
         return None
 
 
+SOURCE = ("© OpenStreetMap contributors, ODbL 1.0. NO also: Statens vegvesen, NVDB, NLOD. FR also: Ministère de l'Intérieur, "
+          "data.gouv.fr, Licence Ouverte 2.0. UA also: National Police of Ukraine, data.gov.ua, CC BY.")
+
+
 def write_index(folder):
     """What the app reads first: which file changed (hash) and which are near (box)."""
     files = {}
@@ -296,7 +431,7 @@ def write_index(folder):
         lats, lons = [c[0] for c in cams], [c[1] for c in cams]
         files[cc] = {"hash": digest, "count": len(cams), "box": [min(lats), min(lons), max(lats), max(lons)]}
     with open(os.path.join(folder, "index.json"), "w") as f:
-        json.dump({"v": 1, "source": "© OpenStreetMap contributors, ODbL 1.0", "files": files}, f, indent=1, ensure_ascii=False)
+        json.dump({"v": 1, "source": SOURCE, "files": files}, f, indent=1, ensure_ascii=False)
         f.write("\n")
 
 
@@ -325,7 +460,14 @@ def build(folder, only):
         if elements is None:
             failed.append(cc)
             continue
-        cams, old = [c for c in cameras(elements, cc) if for_truck(c[2], cc)], load(folder, cc)
+        found = cameras(elements, cc)
+        if cc in OFFICIAL:
+            points = official(folder, cc)
+            found = with_official(found, points, cc) if points else found
+            if found is None:
+                failed.append(cc)
+                continue
+        cams, old = [c for c in merged(found) if for_truck(c[2], cc)], load(folder, cc)
         # A bad day on the map or a cut answer must not take a country's cameras away.
         if not valid(cams) or (old and len(old) >= 20 and len(cams) < 0.85 * len(old)):
             log(f"{cc}: {len(cams)} cameras against {len(old or [])}: old file kept")

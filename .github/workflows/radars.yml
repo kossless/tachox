@@ -1,5 +1,5 @@
 name: Speed cameras
-# Every night: fixed speed cameras from OpenStreetMap into radars/, where the apps read them. A country that could not
+# Every night: fixed speed cameras from OpenStreetMap and state lists into radars/, where the apps read them. A country that could not
 # be fetched, or lost too many cameras at once, keeps its old file (tools/radars.py).
 on:
   schedule:
@@ -26,6 +26,6 @@ jobs:
           git diff --cached --quiet && { echo "Nothing new"; exit 0; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Speed cameras: update from OpenStreetMap"
+          git commit -m "Speed cameras: nightly update"
           git pull --rebase origin main
           git push origin HEAD:main
