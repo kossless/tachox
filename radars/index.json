@@ -3,7 +3,7 @@
  "source": "© OpenStreetMap contributors, ODbL 1.0. NO also: Statens vegvesen, NVDB, NLOD. FR also: Ministère de l'Intérieur, data.gouv.fr, Licence Ouverte 2.0. UA also: National Police of Ukraine, data.gov.ua, CC BY.",
  "files": {
   "PL": {
-   "hash": "3c773a37497dbee9",
+   "hash": "35b15e6ee5da5e47",
    "count": 1151,
    "box": [
     4943687,
@@ -23,8 +23,8 @@
    ]
   },
   "FR": {
-   "hash": "56a4aac45de55179",
-   "count": 4904,
+   "hash": "c82a0cb48110208f",
+   "count": 4903,
    "box": [
     4141070,
     -440612,
@@ -33,7 +33,7 @@
    ]
   },
   "ES": {
-   "hash": "c5a945c6ad89ad78",
+   "hash": "19a4fa920b0acde9",
    "count": 2225,
    "box": [
     2802319,
@@ -143,7 +143,7 @@
    ]
   },
   "HU": {
-   "hash": "231930e43299f5ed",
+   "hash": "bd0c09f251b6d60d",
    "count": 518,
    "box": [
     4593522,
@@ -293,7 +293,7 @@
    ]
   },
   "UA": {
-   "hash": "26b71a9a4cc672f4",
+   "hash": "7182fee79ff1f384",
    "count": 700,
    "box": [
     4442652,
