@@ -1,0 +1,624 @@
+{
+ "version": 1,
+ "updated": "2027-01-02",
+ "countries": {
+  "AT": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"KFG 1967 § 134 (1b)","url":"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=134"},{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "driver": {
+    "day9": [{"under":60,"min":0,"max":10000},{"under":120,"min":200,"max":10000},{"under":270,"min":300,"max":10000},{"min":400,"max":10000,"noRest":true}],
+    "day10": [{"under":60,"min":0,"max":10000},{"under":120,"min":200,"max":10000},{"under":300,"min":300,"max":10000},{"min":400,"max":10000,"noRest":true}],
+    "week": [{"under":240,"min":0,"max":10000},{"under":540,"min":200,"max":10000},{"under":840,"min":300,"max":10000},{"min":400,"max":10000}],
+    "two": [{"under":600,"min":0,"max":10000},{"under":900,"min":200,"max":10000},{"under":1350,"min":300,"max":10000},{"min":400,"max":10000}],
+    "brk": [{"under":30,"min":0,"max":10000},{"under":90,"min":200,"max":10000},{"min":300,"max":10000}],
+    "rest11": [{"under":61,"min":0,"max":10000},{"under":151,"min":200,"max":10000},{"min":300,"max":10000}],
+    "rest9": [{"under":61,"min":0,"max":10000},{"under":121,"min":200,"max":10000},{"min":300,"max":10000}],
+    "wrest45": [{"under":181,"min":0,"max":10000},{"under":541,"min":200,"max":10000},{"min":300,"max":10000}],
+    "six": [{"under":180,"min":0,"max":10000},{"under":720,"min":200,"max":10000},{"min":300,"max":10000}]
+   },
+   "firm": {
+    "day9": [{"under":60,"min":72,"max":1815},{"under":120,"min":200,"max":2180},{"under":270,"min":300,"max":2180},{"min":400,"max":2180,"noRest":true}],
+    "day10": [{"under":60,"min":72,"max":1815},{"under":120,"min":200,"max":2180},{"under":300,"min":300,"max":2180},{"min":400,"max":2180,"noRest":true}],
+    "week": [{"under":240,"min":72,"max":1815},{"under":540,"min":200,"max":2180},{"under":840,"min":300,"max":2180},{"min":400,"max":2180}],
+    "two": [{"under":600,"min":72,"max":1815},{"under":900,"min":200,"max":2180},{"under":1350,"min":300,"max":2180},{"min":400,"max":2180}],
+    "brk": [{"under":30,"min":72,"max":1815},{"under":90,"min":200,"max":2180},{"min":300,"max":2180}],
+    "rest11": [{"under":61,"min":72,"max":1815},{"under":151,"min":200,"max":2180},{"min":300,"max":2180}],
+    "rest9": [{"under":61,"min":72,"max":1815},{"under":121,"min":200,"max":2180},{"min":300,"max":2180}],
+    "wrest45": [{"under":181,"min":72,"max":1815},{"under":541,"min":200,"max":2180},{"min":300,"max":2180}],
+    "six": [{"under":180,"min":72,"max":1815},{"under":720,"min":200,"max":2180},{"min":300,"max":2180}]
+   }
+  },
+  "BE": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Arrêté royal du 8 décembre 2024, annexe b, Moniteur belge 22.01.2025 p. 5016","url":"https://www.ejustice.just.fgov.be/eli/arrete/2024/12/08/2024011280/justel"}],
+   "either": true,
+   "approx": true,
+   "driver": {
+    "day9": [{"under":61,"min":88,"max":132},{"under":121,"min":143,"max":198},{"under":181,"min":242,"max":330},{"under":301,"min":341,"max":495},{"under":481,"min":682,"max":968},{"under":721,"min":1034,"max":1452},{"min":1232,"max":1760}],
+    "day10": [{"under":61,"min":88,"max":132},{"under":121,"min":143,"max":198},{"under":181,"min":242,"max":330},{"under":301,"min":341,"max":495},{"under":481,"min":682,"max":968},{"under":721,"min":1034,"max":1452},{"min":1232,"max":1760}],
+    "week": [{"min":0,"per":{"every":60,"from":0,"min":110}}],
+    "two": [{"min":0,"per":{"every":60,"from":0,"min":110}}],
+    "brk": [{"under":16,"min":22,"max":44},{"under":31,"min":44,"max":88},{"under":61,"min":66,"max":132},{"under":121,"min":132,"max":264},{"under":181,"min":220,"max":440},{"under":301,"min":330,"max":660},{"under":481,"min":660,"max":1452},{"min":1100,"max":2200}],
+    "rest11": [{"min":0,"per":{"every":30,"from":0,"min":55}}],
+    "rest9": [{"min":0,"per":{"every":30,"from":0,"min":55}}],
+    "wrest45": [{"min":0,"per":{"every":60,"from":0,"min":110}}]
+   }
+  },
+  "BG": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Закон за автомобилните превози, чл. 93б","url":"https://www.sars.gov.bg/wp-content/uploads/2025/10/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD-%D0%B7%D0%B0-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%BD%D0%B8%D1%82%D0%B5-%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%B8.pdf"}],
+   "approx": true,
+   "driver": {
+    "day9": [{"under":61,"min":51.13},{"under":121,"min":153.39},{"min":255.65}],
+    "day10": [{"under":61,"min":51.13},{"under":121,"min":153.39},{"min":255.65}],
+    "week": [{"under":241,"min":51.13},{"under":841,"min":153.39},{"min":255.65}],
+    "two": [{"under":601,"min":51.13},{"under":1351,"min":153.39},{"min":255.65}],
+    "brk": [{"under":31,"min":51.13},{"under":91,"min":153.39},{"min":255.65}],
+    "rest11": [{"under":61,"min":51.13},{"under":151,"min":153.39},{"min":255.65}],
+    "rest9": [{"under":61,"min":102.26},{"under":121,"min":153.39},{"min":255.65}],
+    "restCrew": [{"under":61,"min":51.13},{"under":121,"min":153.39},{"min":255.65}],
+    "wrest45": [{"under":181,"min":51.13},{"under":571,"min":102.26},{"min":255.65}]
+   }
+  },
+  "CH": {
+   "cur": "CHF",
+   "checked": "2027-01-02",
+   "src": [{"title":"Kanton Aargau, Strafbefehlsempfehlungen 2025, Ziff. 19","url":"https://ag.ch/media/kanton-aargau/dvi/dokumente/sta/erlasse/20250115-strafbefehlsempfehlungen-stand-20250201.pdf"}],
+   "approx": true,
+   "driver": {
+    "day9": [{"under":61,"min":200,"atLeast":true},{"under":121,"min":300,"atLeast":true},{"under":181,"min":500,"atLeast":true},{"min":600,"atLeast":true}],
+    "day10": [{"under":61,"min":200,"atLeast":true},{"under":121,"min":300,"atLeast":true},{"under":181,"min":500,"atLeast":true},{"min":600,"atLeast":true}],
+    "brk": [{"under":61,"min":100,"atLeast":true},{"under":121,"min":150,"atLeast":true},{"min":200,"atLeast":true}],
+    "rest11": [{"under":61,"min":300,"atLeast":true},{"under":121,"min":500,"atLeast":true},{"under":241,"min":600,"atLeast":true},{"min":1000,"atLeast":true}],
+    "rest9": [{"under":61,"min":300,"atLeast":true},{"under":121,"min":500,"atLeast":true},{"min":1000,"atLeast":true}]
+   }
+  },
+  "CY": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "either": true,
+   "driver": {
+    "day9": [{"min":0,"max":3417}],
+    "day10": [{"min":0,"max":3417}],
+    "week": [{"min":0,"max":3417}],
+    "two": [{"min":0,"max":3417}],
+    "brk": [{"min":0,"max":3417}],
+    "rest11": [{"min":0,"max":3417}],
+    "rest9": [{"min":0,"max":3417}],
+    "wrest45": [{"min":0,"max":3417}],
+    "six": [{"min":0,"max":3417}]
+   }
+  },
+  "CZ": {
+   "cur": "CZK",
+   "checked": "2027-01-02",
+   "src": [{"title":"Zákon č. 111/1994 Sb., § 34e a § 35","url":"https://www.zakonyprolidi.cz/cs/1994-111"}],
+   "driver": {
+    "day9": [{"min":0,"max":15000}],
+    "day10": [{"min":0,"max":15000}],
+    "week": [{"min":0,"max":15000}],
+    "two": [{"min":0,"max":15000}],
+    "brk": [{"min":0,"max":15000}],
+    "rest11": [{"min":0,"max":15000}],
+    "rest9": [{"min":0,"max":15000}],
+    "wrest45": [{"min":0,"max":15000}],
+    "six": [{"min":0,"max":15000}]
+   },
+   "firm": {
+    "day9": [{"min":0,"max":350000}],
+    "day10": [{"min":0,"max":350000}],
+    "week": [{"min":0,"max":350000}],
+    "two": [{"min":0,"max":350000}],
+    "brk": [{"min":0,"max":350000}],
+    "rest11": [{"min":0,"max":350000}],
+    "rest9": [{"min":0,"max":350000}],
+    "wrest45": [{"min":0,"max":350000}],
+    "six": [{"min":0,"max":350000}]
+   }
+  },
+  "DE": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"LASI LV 48, Buß- und Verwarnungsgeldkataloge zum Fahrpersonalrecht, 4. Auflage 2018","url":"https://www.balm.bund.de/SharedDocs/Downloads/DE/Bussgeldkataloge/Bussgeld_Fahrpers.pdf?__blob=publicationFile"}],
+   "driver": {
+    "day9": [{"under":61,"min":30},{"under":121,"min":0,"per":{"every":30,"from":0,"min":15,"max":30}},{"min":60,"max":240,"per":{"every":30,"from":120,"min":30,"max":60}}],
+    "day10": [{"under":31,"min":30},{"under":121,"min":0,"per":{"every":30,"from":0,"min":15,"max":30}},{"min":60,"max":240,"per":{"every":30,"from":120,"min":30,"max":60}}],
+    "week": [{"under":121,"min":30},{"under":541,"min":0,"per":{"every":60,"from":0,"min":15,"max":30}},{"min":135,"max":540,"per":{"every":60,"from":540,"min":30,"max":60}}],
+    "two": [{"under":121,"min":30},{"under":901,"min":0,"per":{"every":60,"from":0,"min":15,"max":30}},{"min":225,"max":900,"per":{"every":60,"from":900,"min":30,"max":60}}],
+    "brk": [{"under":61,"min":30},{"min":15,"max":30,"per":{"every":30,"from":60,"min":15,"max":30}}],
+    "rest11": [{"under":61,"min":30},{"under":181,"min":0,"per":{"every":60,"from":0,"min":15,"max":30}},{"min":45,"max":180,"per":{"every":60,"from":180,"min":30,"max":60}}],
+    "rest9": [{"under":61,"min":30},{"under":181,"min":0,"per":{"every":60,"from":0,"min":15,"max":30}},{"min":45,"max":180,"per":{"every":60,"from":180,"min":30,"max":60}}],
+    "wrest45": [{"under":61,"min":30},{"under":541,"min":0,"per":{"every":60,"from":0,"min":15,"max":30}},{"min":135,"max":540,"per":{"every":60,"from":540,"min":30,"max":60}}],
+    "six": [{"under":181,"min":30},{"under":721,"min":30,"max":60},{"under":1441,"min":45,"max":90},{"min":45,"max":90,"per":{"every":1440,"from":1440,"min":45,"max":90}}],
+    "comp": [{"under":61,"min":30},{"min":0,"per":{"every":60,"from":0,"min":15,"max":30}}]
+   },
+   "firm": {
+    "day9": [{"under":121,"min":0,"per":{"every":30,"from":0,"min":45,"max":90}},{"min":180,"max":720,"per":{"every":30,"from":120,"min":90,"max":180}}],
+    "day10": [{"under":121,"min":0,"per":{"every":30,"from":0,"min":45,"max":90}},{"min":180,"max":720,"per":{"every":30,"from":120,"min":90,"max":180}}],
+    "week": [{"under":541,"min":0,"per":{"every":60,"from":0,"min":45,"max":90}},{"min":405,"max":1620,"per":{"every":60,"from":540,"min":90,"max":180}}],
+    "two": [{"under":901,"min":0,"per":{"every":60,"from":0,"min":45,"max":90}},{"min":675,"max":2700,"per":{"every":60,"from":900,"min":90,"max":180}}],
+    "brk": [{"min":45,"max":90,"per":{"every":30,"from":60,"min":45,"max":90}}],
+    "rest11": [{"under":181,"min":0,"per":{"every":60,"from":0,"min":45,"max":90}},{"min":135,"max":540,"per":{"every":60,"from":180,"min":90,"max":180}}],
+    "rest9": [{"under":181,"min":0,"per":{"every":60,"from":0,"min":45,"max":90}},{"min":135,"max":540,"per":{"every":60,"from":180,"min":90,"max":180}}],
+    "wrest45": [{"under":541,"min":0,"per":{"every":60,"from":0,"min":45,"max":90}},{"min":405,"max":1620,"per":{"every":60,"from":540,"min":90,"max":180}}],
+    "six": [{"under":181,"none":true},{"under":721,"min":90,"max":180},{"under":1441,"min":135,"max":270},{"min":135,"max":270,"per":{"every":1440,"from":1440,"min":135,"max":270}}],
+    "comp": [{"min":0,"per":{"every":60,"from":0,"min":45,"max":90}}]
+   }
+  },
+  "DK": {
+   "cur": "DKK",
+   "checked": "2027-01-02",
+   "src": [{"title":"Rigsadvokatmeddelelsen, CIR1H nr. 9856 af 26/11/2020","url":"https://www.retsinformation.dk/eli/retsinfo/2020/9856"},{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "driver": {
+    "day9": [{"pct":100,"of":540,"free":5,"round":500,"cap":30000}],
+    "day10": [{"pct":100,"of":600,"free":5,"round":500,"cap":30000}],
+    "week": [{"pct":100,"of":3360,"free":5,"round":500,"cap":30000}],
+    "two": [{"pct":100,"of":5400,"free":5,"round":500,"cap":30000}],
+    "brk": [{"pct":12.5,"pctMax":50.0,"of":270,"free":5,"round":500,"cap":30000}],
+    "rest11": [{"pct":100,"of":660,"free":5,"round":500,"cap":30000}],
+    "rest9": [{"pct":100,"of":540,"free":5,"round":500,"cap":30000}],
+    "wrest45": [{"pct":100,"of":2700,"free":5,"round":500,"cap":30000}]
+   },
+   "firm": {
+    "day9": [{"pct":200,"of":540,"free":5,"round":500,"cap":60000}],
+    "day10": [{"pct":200,"of":600,"free":5,"round":500,"cap":60000}],
+    "week": [{"pct":200,"of":3360,"free":5,"round":500,"cap":60000}],
+    "two": [{"pct":200,"of":5400,"free":5,"round":500,"cap":60000}],
+    "brk": [{"pct":25.0,"pctMax":100.0,"of":270,"free":5,"round":500,"cap":60000}],
+    "rest11": [{"pct":200,"of":660,"free":5,"round":500,"cap":60000}],
+    "rest9": [{"pct":200,"of":540,"free":5,"round":500,"cap":60000}],
+    "wrest45": [{"pct":200,"of":2700,"free":5,"round":500,"cap":60000}]
+   }
+  },
+  "EE": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Liiklusseadus §§ 244–250","url":"https://www.riigiteataja.ee/akt/111072026045"},{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "approx": true,
+   "driver": {
+    "week": [{"min":0,"max":800}],
+    "two": [{"min":0,"max":800}],
+    "brk": [{"min":0,"max":800}],
+    "wrest45": [{"min":0,"max":800}],
+    "six": [{"min":0,"max":800}],
+    "day9": [{"under":121,"min":0,"max":800},{"min":0,"max":1600}],
+    "day10": [{"under":121,"min":0,"max":800},{"min":0,"max":1600}],
+    "rest11": [{"under":121,"min":0,"max":800},{"min":0,"max":1600}],
+    "rest9": [{"under":121,"min":0,"max":800},{"min":0,"max":1600}]
+   },
+   "firm": {
+    "day9": [{"min":0,"max":3200}],
+    "day10": [{"min":0,"max":3200}],
+    "week": [{"min":0,"max":3200}],
+    "two": [{"min":0,"max":3200}],
+    "brk": [{"min":0,"max":3200}],
+    "rest11": [{"min":0,"max":3200}],
+    "rest9": [{"min":0,"max":3200}],
+    "wrest45": [{"min":0,"max":3200}],
+    "six": [{"min":0,"max":3200}]
+   }
+  },
+  "ES": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Real Decreto 70/2019 (ROTT), arts. 197–201","url":"https://www.boe.es/eli/es/rd/2019/02/15/70/dof/spa/pdf"},{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "driverFree": true,
+   "firm": {
+    "day9": [{"under":60,"min":100,"max":200},{"under":120,"min":401,"max":600},{"under":270,"min":1001,"max":2000},{"min":4001,"max":6000,"noRest":true}],
+    "day10": [{"under":60,"min":100,"max":200},{"under":120,"min":401,"max":600},{"under":300,"min":1001,"max":2000},{"min":4001,"max":6000,"noRest":true}],
+    "week": [{"under":240,"min":100,"max":200},{"under":540,"min":401,"max":600},{"under":840,"min":1001,"max":2000},{"min":4001,"max":6000}],
+    "two": [{"under":600,"min":100,"max":200},{"under":900,"min":401,"max":600},{"under":1350,"min":1001,"max":2000},{"min":4001,"max":6000}],
+    "brk": [{"under":30,"min":100,"max":200},{"under":90,"min":401,"max":600},{"min":1001,"max":2000}],
+    "rest11": [{"under":61,"min":100,"max":200},{"under":151,"min":401,"max":600},{"min":1001,"max":2000}],
+    "rest9": [{"under":61,"min":100,"max":200},{"under":121,"min":401,"max":600},{"min":1001,"max":2000}],
+    "wrest45": [{"under":181,"min":100,"max":200},{"under":541,"min":401,"max":600},{"min":1001,"max":2000}],
+    "six": [{"under":180,"min":100,"max":200},{"under":720,"min":801,"max":1000},{"min":2001,"max":4000}]
+   }
+  },
+  "FI": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "approx": true,
+   "income": true,
+   "driver": {
+    "day9": [{"min":200,"max":450}],
+    "day10": [{"min":200,"max":450}],
+    "week": [{"min":200,"max":450}],
+    "two": [{"min":200,"max":450}],
+    "brk": [{"min":200,"max":450}],
+    "rest11": [{"min":200,"max":450}],
+    "rest9": [{"min":200,"max":450}],
+    "wrest45": [{"min":200,"max":450}],
+    "six": [{"min":200,"max":450}]
+   }
+  },
+  "FR": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Code des transports, art. R3315-10 et R3315-11","url":"https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000023086525/LEGISCTA000033450335/"},{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "either": true,
+   "driver": {
+    "day9": [{"under":120,"min":135,"max":750},{"min":0,"max":1500}],
+    "day10": [{"under":120,"min":135,"max":750},{"min":0,"max":1500}],
+    "week": [{"under":840,"min":135,"max":750},{"min":0,"max":1500}],
+    "two": [{"under":1350,"min":135,"max":750},{"min":0,"max":1500}],
+    "brk": [{"under":90,"min":135,"max":750},{"min":0,"max":1500}],
+    "rest11": [{"under":151,"min":135,"max":750},{"min":0,"max":1500}],
+    "rest9": [{"under":121,"min":135,"max":750},{"min":0,"max":1500}],
+    "wrest45": [{"under":541,"min":135,"max":750},{"min":0,"max":1500}],
+    "six": [{"under":720,"min":135,"max":750},{"min":0,"max":1500}]
+   }
+  },
+  "GR": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"ΚΥΑ Φ450/89969/2023, ΦΕΚ Β 1858/2023","url":"https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20230201858"},{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "driver": {
+    "day9": [{"under":60,"min":20},{"under":120,"min":100},{"under":270,"min":260},{"min":500,"noRest":true}],
+    "day10": [{"under":60,"min":20},{"under":120,"min":100},{"under":300,"min":260},{"min":500,"noRest":true}],
+    "week": [{"under":240,"min":20},{"under":540,"min":100},{"under":840,"min":260},{"min":500}],
+    "two": [{"under":600,"min":20},{"under":900,"min":100},{"under":1350,"min":260},{"min":500}],
+    "brk": [{"under":30,"min":20},{"under":90,"min":100},{"min":260}],
+    "rest11": [{"under":61,"min":20},{"under":151,"min":100},{"min":260}],
+    "rest9": [{"under":61,"min":20},{"under":121,"min":100},{"min":260}],
+    "wrest45": [{"under":181,"min":20},{"under":541,"min":100},{"min":260}],
+    "six": [{"under":180,"min":20},{"under":720,"min":100},{"min":260}]
+   },
+   "firm": {
+    "day9": [{"under":60,"min":50},{"under":120,"min":300},{"under":270,"min":550},{"min":1000,"noRest":true}],
+    "day10": [{"under":60,"min":50},{"under":120,"min":300},{"under":300,"min":550},{"min":1000,"noRest":true}],
+    "week": [{"under":240,"min":50},{"under":540,"min":300},{"under":840,"min":550},{"min":1000}],
+    "two": [{"under":600,"min":50},{"under":900,"min":300},{"under":1350,"min":550},{"min":1000}],
+    "brk": [{"under":30,"min":50},{"under":90,"min":300},{"min":550}],
+    "rest11": [{"under":61,"min":50},{"under":151,"min":300},{"min":550}],
+    "rest9": [{"under":61,"min":50},{"under":121,"min":300},{"min":550}],
+    "wrest45": [{"under":181,"min":50},{"under":541,"min":300},{"min":550}],
+    "six": [{"under":180,"min":50},{"under":720,"min":300},{"min":550}]
+   }
+  },
+  "HR": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Zakon o radnom vremenu, NN 75/2013","url":"https://narodne-novine.nn.hr/clanci/sluzbeni/2013_06_75_1505.html"},{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "approx": true,
+   "driver": {
+    "day9": [{"under":60,"min":40,"max":93},{"under":120,"min":66,"max":199},{"under":270,"min":133,"max":265},{"min":199,"max":398,"noRest":true}],
+    "day10": [{"under":60,"min":40,"max":93},{"under":120,"min":133,"max":265},{"under":300,"min":133,"max":265},{"min":199,"max":398,"noRest":true}],
+    "week": [{"under":240,"min":40,"max":93},{"under":540,"min":40,"max":93},{"under":840,"min":133,"max":265},{"min":199,"max":398}],
+    "two": [{"under":600,"min":40,"max":93},{"under":900,"unknown":true},{"under":1350,"min":199,"max":398},{"min":199,"max":398}],
+    "brk": [{"under":30,"min":40,"max":93},{"under":90,"min":40,"max":93},{"unknown":true}],
+    "rest11": [{"under":61,"min":40,"max":93},{"under":151,"min":40,"max":93},{"min":133,"max":265}],
+    "rest9": [{"under":61,"min":40,"max":93},{"under":121,"min":40,"max":93},{"min":133,"max":265}],
+    "wrest45": [{"under":181,"min":40,"max":93},{"under":541,"unknown":true},{"unknown":true}],
+    "six": [{"under":180,"min":40,"max":93},{"under":720,"min":66,"max":199},{"min":133,"max":265}]
+   },
+   "firm": {
+    "day9": [{"under":60,"min":265,"max":531},{"under":120,"min":265,"max":664},{"under":270,"min":531,"max":1062},{"min":664,"max":1327,"noRest":true}],
+    "day10": [{"under":60,"min":265,"max":531},{"under":120,"min":531,"max":1062},{"under":300,"min":531,"max":1062},{"min":664,"max":1327,"noRest":true}],
+    "week": [{"under":240,"min":265,"max":531},{"under":540,"min":265,"max":531},{"under":840,"min":531,"max":1062},{"min":664,"max":1327}],
+    "two": [{"under":600,"min":265,"max":531},{"under":900,"unknown":true},{"under":1350,"min":664,"max":1327},{"min":664,"max":1327}],
+    "brk": [{"under":30,"min":265,"max":531},{"under":90,"min":265,"max":531},{"unknown":true}],
+    "rest11": [{"under":61,"min":265,"max":531},{"under":151,"min":265,"max":531},{"min":531,"max":1062}],
+    "rest9": [{"under":61,"min":265,"max":531},{"under":121,"min":265,"max":531},{"min":531,"max":1062}],
+    "wrest45": [{"under":181,"min":265,"max":531},{"under":541,"unknown":true},{"unknown":true}],
+    "six": [{"under":180,"min":265,"max":531},{"under":720,"min":265,"max":664},{"min":531,"max":1062}]
+   }
+  },
+  "HU": {
+   "cur": "HUF",
+   "checked": "2027-01-02",
+   "src": [{"title":"156/2009. (VII. 29.) Korm. rendelet, 3. melléklet","url":"https://njt.jog.gov.hu/eli/R/2009/Korm/156"}],
+   "either": true,
+   "driver": {
+    "day9": [{"under":60,"min":20000},{"under":120,"min":90000},{"under":270,"min":230000},{"min":470000,"noRest":true}],
+    "day10": [{"under":60,"min":20000},{"under":120,"min":90000},{"under":300,"min":230000},{"min":470000,"noRest":true}],
+    "week": [{"under":240,"min":20000},{"under":540,"min":90000},{"under":840,"min":230000},{"min":470000}],
+    "two": [{"under":600,"min":20000},{"under":900,"min":90000},{"under":1350,"min":230000},{"min":470000}],
+    "brk": [{"under":30,"min":20000},{"under":60,"min":50000},{"under":90,"min":90000},{"under":120,"min":160000},{"min":390000}],
+    "rest11": [{"under":61,"min":20000},{"under":106,"min":50000},{"under":151,"min":90000},{"under":196,"min":160000},{"min":390000}],
+    "rest9": [{"under":61,"min":20000},{"under":91,"min":50000},{"under":121,"min":90000},{"under":151,"min":160000},{"min":390000}],
+    "wrest45": [{"under":181,"min":20000},{"under":361,"min":50000},{"under":541,"min":90000},{"under":721,"min":160000},{"min":390000}],
+    "six": [{"under":180,"min":20000},{"under":360,"min":50000},{"under":720,"min":90000},{"under":1080,"min":160000},{"min":390000}]
+   }
+  },
+  "IE": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"S.I. No. 62/2008, reg. 52","url":"https://www.irishstatutebook.ie/eli/2008/si/62/made/en/print"}],
+   "either": true,
+   "driver": {
+    "day9": [{"min":0,"max":5000}],
+    "day10": [{"min":0,"max":5000}],
+    "week": [{"min":0,"max":5000}],
+    "two": [{"min":0,"max":5000}],
+    "brk": [{"min":0,"max":5000}],
+    "rest11": [{"min":0,"max":5000}],
+    "rest9": [{"min":0,"max":5000}],
+    "wrest45": [{"min":0,"max":5000}],
+    "six": [{"min":0,"max":5000}]
+   }
+  },
+  "IT": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Codice della strada, art. 174","url":"https://www.brocardi.it/codice-della-strada/titolo-v/art174.html"}],
+   "approx": true,
+   "driver": {
+    "day9": [{"under":55,"min":41,"max":165},{"under":109,"min":325,"max":1301},{"min":433,"max":1735}],
+    "day10": [{"under":61,"min":41,"max":165},{"under":121,"min":325,"max":1301},{"min":433,"max":1735}],
+    "week": [{"under":337,"min":41,"max":165},{"under":673,"min":271,"max":1084},{"min":408,"max":1634}],
+    "two": [{"min":41,"max":165}],
+    "brk": [{"min":168,"max":672}],
+    "rest11": [{"under":67,"min":218,"max":868},{"under":133,"min":379,"max":1519},{"min":433,"max":1735}],
+    "rest9": [{"under":55,"min":218,"max":868},{"under":109,"min":379,"max":1519},{"min":433,"max":1735}],
+    "wrest45": [{"under":271,"unknown":true},{"under":541,"min":379,"max":1519},{"min":408,"max":1634}]
+   },
+   "firm": {
+    "day9": [{"min":333,"max":1331}],
+    "day10": [{"min":333,"max":1331}],
+    "week": [{"min":333,"max":1331}],
+    "two": [{"min":333,"max":1331}],
+    "brk": [{"min":333,"max":1331}],
+    "rest11": [{"min":333,"max":1331}],
+    "rest9": [{"min":333,"max":1331}],
+    "wrest45": [{"min":333,"max":1331}],
+    "six": [{"min":333,"max":1331}]
+   }
+  },
+  "LT": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Administracinių nusižengimų kodeksas, 451 ir 452 str.","url":"https://www.kodeksai.lt/administraciniu-nusizengimu-kodeksas/ii-dalis/"}],
+   "driver": {
+    "day9": [{"under":60,"min":50,"max":70,"warn":true},{"under":120,"min":70,"max":100},{"under":271,"min":100,"max":200},{"min":200,"max":350,"noRest":true}],
+    "day10": [{"under":60,"min":50,"max":70,"warn":true},{"under":120,"min":70,"max":100},{"under":300,"min":100,"max":200},{"min":200,"max":350,"noRest":true}],
+    "week": [{"under":240,"min":50,"max":70,"warn":true},{"under":541,"min":70,"max":150},{"under":840,"min":150,"max":250},{"min":250,"max":350}],
+    "two": [{"under":600,"min":50,"max":70,"warn":true},{"under":900,"min":70,"max":150},{"under":1350,"min":150,"max":250},{"min":250,"max":350}],
+    "brk": [{"under":30,"min":50,"max":70,"warn":true},{"under":90,"min":70,"max":120},{"min":150,"max":300}],
+    "rest11": [{"under":61,"min":50,"max":70,"warn":true},{"under":151,"min":70,"max":120},{"min":150,"max":300}],
+    "rest9": [{"under":61,"min":50,"max":70,"warn":true},{"under":121,"min":70,"max":120},{"min":150,"max":300}],
+    "restCrew": [{"under":61,"min":70,"max":90,"warn":true},{"under":121,"min":90,"max":120},{"min":120,"max":200}],
+    "wrest45": [{"under":181,"min":70,"max":90,"warn":true},{"under":541,"min":90,"max":120},{"min":120,"max":200}],
+    "six": [{"under":180,"min":70,"max":90,"warn":true},{"under":720,"min":90,"max":120},{"min":120,"max":200}]
+   }
+  },
+  "LU": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "either": true,
+   "driver": {
+    "day9": [{"under":60,"min":145},{"under":120,"min":250},{"under":270,"min":251,"max":25000,"court":true},{"min":251,"max":25000,"court":true,"noRest":true}],
+    "day10": [{"under":60,"min":145},{"under":120,"min":250},{"under":300,"min":251,"max":25000,"court":true},{"min":251,"max":25000,"court":true,"noRest":true}],
+    "week": [{"under":240,"min":145},{"under":540,"min":250},{"under":840,"min":251,"max":25000,"court":true},{"min":251,"max":25000,"court":true}],
+    "two": [{"under":600,"min":145},{"under":900,"min":250},{"under":1350,"min":251,"max":25000,"court":true},{"min":251,"max":25000,"court":true}],
+    "brk": [{"under":30,"min":145},{"under":90,"min":250},{"min":251,"max":25000,"court":true}],
+    "rest11": [{"under":61,"min":145},{"under":151,"min":250},{"min":251,"max":25000,"court":true}],
+    "rest9": [{"under":61,"min":145},{"under":121,"min":250},{"min":251,"max":25000,"court":true}],
+    "wrest45": [{"under":181,"min":145},{"under":541,"min":250},{"min":251,"max":25000,"court":true}],
+    "six": [{"under":180,"min":145},{"under":720,"min":250},{"min":251,"max":25000,"court":true}]
+   }
+  },
+  "LV": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "approx": true,
+   "driver": {
+    "day9": [{"under":60,"min":15},{"under":120,"min":40,"max":70},{"under":270,"min":70,"max":140},{"min":140,"max":280,"noRest":true}],
+    "day10": [{"under":60,"min":15},{"under":120,"min":40,"max":70},{"under":300,"min":70,"max":140},{"min":140,"max":280,"noRest":true}],
+    "week": [{"under":240,"min":15},{"under":540,"min":40,"max":70},{"under":840,"min":70,"max":140},{"min":140,"max":280}],
+    "two": [{"under":600,"min":15},{"under":900,"min":40,"max":70},{"under":1350,"min":70,"max":140},{"min":140,"max":280}],
+    "brk": [{"under":30,"min":15},{"under":90,"min":40,"max":70},{"min":70,"max":140}],
+    "rest11": [{"under":61,"min":15},{"under":151,"min":40,"max":70},{"min":70,"max":140}],
+    "rest9": [{"under":61,"min":15},{"under":121,"min":40,"max":70},{"min":70,"max":140}],
+    "wrest45": [{"under":181,"min":15},{"under":541,"min":40,"max":70},{"min":70,"max":140}],
+    "six": [{"under":180,"min":15},{"under":720,"min":40,"max":70},{"min":70,"max":140}]
+   },
+   "firm": {
+    "day9": [{"under":60,"none":true},{"under":120,"min":70,"max":210},{"under":270,"min":210,"max":430},{"min":430,"max":700,"noRest":true}],
+    "day10": [{"under":60,"none":true},{"under":120,"min":70,"max":210},{"under":300,"min":210,"max":430},{"min":430,"max":700,"noRest":true}],
+    "week": [{"under":240,"none":true},{"under":540,"min":70,"max":210},{"under":840,"min":210,"max":430},{"min":430,"max":700}],
+    "two": [{"under":600,"none":true},{"under":900,"min":70,"max":210},{"under":1350,"min":210,"max":430},{"min":430,"max":700}],
+    "brk": [{"under":30,"none":true},{"under":90,"min":70,"max":210},{"min":210,"max":430}],
+    "rest11": [{"under":61,"none":true},{"under":151,"min":70,"max":210},{"min":210,"max":430}],
+    "rest9": [{"under":61,"none":true},{"under":121,"min":70,"max":210},{"min":210,"max":430}],
+    "wrest45": [{"under":181,"none":true},{"under":541,"min":70,"max":210},{"min":210,"max":430}],
+    "six": [{"under":180,"none":true},{"under":720,"min":70,"max":210},{"min":210,"max":430}]
+   }
+  },
+  "NL": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Beleidsregel boeteoplegging, Staatscourant 2026, 10218","url":"https://zoek.officielebekendmakingen.nl/stcrt-2026-10218.html"}],
+   "driverFree": true,
+   "firm": {
+    "day9": [{"under":60,"min":100},{"under":120,"min":200},{"under":270,"min":550,"per":{"every":60,"from":0,"min":100}},{"min":1350,"per":{"every":60,"from":0,"min":100},"cap":2000,"noRest":true}],
+    "day10": [{"under":60,"min":100},{"under":120,"min":200},{"under":300,"min":550,"per":{"every":60,"from":0,"min":100}},{"min":1350,"per":{"every":60,"from":0,"min":100},"cap":2000,"noRest":true}],
+    "week": [{"under":240,"min":100},{"under":540,"min":200},{"under":840,"min":550,"per":{"every":60,"from":0,"min":100}},{"min":1350,"per":{"every":60,"from":0,"min":100},"cap":2000}],
+    "two": [{"under":600,"min":100},{"under":900,"min":200},{"under":1350,"min":550,"per":{"every":60,"from":0,"min":100}},{"min":1350,"per":{"every":60,"from":0,"min":100},"cap":2000}],
+    "brk": [{"under":30,"min":100},{"under":90,"min":200},{"min":550,"per":{"every":60,"from":0,"min":100},"cap":1300}],
+    "rest11": [{"under":61,"min":100},{"under":151,"min":200},{"min":550,"per":{"every":60,"from":0,"min":100}}],
+    "rest9": [{"under":61,"min":100},{"under":121,"min":200},{"min":550,"per":{"every":60,"from":0,"min":100}}],
+    "wrest45": [{"under":181,"min":100},{"under":541,"min":200},{"min":550,"per":{"every":60,"from":0,"min":100},"cap":1300}],
+    "six": [{"under":180,"min":100},{"under":720,"min":200},{"min":550,"per":{"every":60,"from":0,"min":100},"cap":1300}],
+    "comp": [{"under":181,"min":100},{"under":541,"min":200},{"min":550,"per":{"every":60,"from":0,"min":100},"cap":1300}]
+   }
+  },
+  "NO": {
+   "cur": "NOK",
+   "checked": "2027-01-02",
+   "src": [{"title":"Forskrift om gebyr for visse overtredelser av vegtrafikklovgivningen, §§ 11–13","url":"https://lovdata.no/dokument/SF/forskrift/2021-03-26-963"}],
+   "driver": {
+    "day9": [{"under":60,"none":true},{"under":120,"min":1000},{"under":270,"court":true},{"court":true,"noRest":true}],
+    "day10": [{"under":60,"none":true},{"under":120,"min":1000},{"under":300,"court":true},{"court":true,"noRest":true}],
+    "brk": [{"under":30,"none":true},{"under":90,"min":1000},{"court":true}],
+    "rest11": [{"under":61,"none":true},{"under":151,"min":1000},{"court":true}],
+    "rest9": [{"under":61,"none":true},{"under":121,"min":1000},{"court":true}],
+    "week": [{"under":240,"none":true},{"under":540,"min":2000},{"under":840,"court":true},{"court":true}],
+    "two": [{"under":600,"none":true},{"under":900,"min":2000},{"under":1350,"court":true},{"court":true}],
+    "wrest45": [{"under":181,"none":true},{"under":541,"min":2000},{"court":true}],
+    "six": [{"under":180,"none":true},{"under":720,"min":2000},{"court":true}]
+   },
+   "firm": {
+    "day9": [{"under":60,"none":true},{"under":120,"min":2000},{"under":270,"court":true},{"court":true,"noRest":true}],
+    "day10": [{"under":60,"none":true},{"under":120,"min":2000},{"under":300,"court":true},{"court":true,"noRest":true}],
+    "brk": [{"under":30,"none":true},{"under":90,"min":2000},{"court":true}],
+    "rest11": [{"under":61,"none":true},{"under":151,"min":2000},{"court":true}],
+    "rest9": [{"under":61,"none":true},{"under":121,"min":2000},{"court":true}],
+    "week": [{"under":240,"none":true},{"under":540,"min":4000},{"under":840,"court":true},{"court":true}],
+    "two": [{"under":600,"none":true},{"under":900,"min":4000},{"under":1350,"court":true},{"court":true}],
+    "wrest45": [{"under":181,"none":true},{"under":541,"min":4000},{"court":true}],
+    "six": [{"under":180,"none":true},{"under":720,"min":4000},{"court":true}]
+   }
+  },
+  "PL": {
+   "cur": "PLN",
+   "checked": "2027-01-02",
+   "src": [{"title":"Ustawa o transporcie drogowym, zał. 1 i 3, Dz.U. 2025 poz. 1490","url":"https://api.sejm.gov.pl/eli/acts/DU/2025/1490/text/U/D20251490Lj.pdf"}],
+   "driver": {
+    "day9": [{"under":61,"min":50},{"min":50,"per":{"every":60,"from":60,"min":100}}],
+    "day10": [{"under":61,"min":50},{"min":50,"per":{"every":60,"from":60,"min":100}}],
+    "rest11": [{"under":61,"min":50},{"min":50,"per":{"every":60,"from":60,"min":100}}],
+    "rest9": [{"under":61,"min":50},{"min":50,"per":{"every":60,"from":60,"min":100}}],
+    "wrest45": [{"under":61,"min":50},{"min":50,"per":{"every":60,"from":60,"min":100}}],
+    "brk": [{"under":15,"none":true},{"under":31,"min":50},{"min":50,"per":{"every":30,"from":30,"min":100}}],
+    "week": [{"under":31,"none":true},{"under":121,"min":50},{"min":50,"per":{"every":60,"from":120,"min":50}}]
+   },
+   "firm": {
+    "day9": [{"under":16,"none":true},{"under":60,"min":50},{"under":120,"min":150},{"min":0,"max":150,"per":{"every":60,"from":119,"min":200}}],
+    "day10": [{"under":60,"min":100},{"under":120,"min":200},{"min":0,"max":200,"per":{"every":60,"from":119,"min":250}}],
+    "week": [{"under":31,"none":true},{"under":240,"min":150},{"under":540,"min":250},{"under":840,"min":350},{"min":0,"max":350,"per":{"every":60,"from":839,"min":550}}],
+    "two": [{"under":600,"min":250},{"under":900,"min":350},{"under":1350,"min":550},{"min":0,"max":550,"per":{"every":60,"from":1349,"min":700}}],
+    "rest11": [{"under":61,"min":100},{"under":151,"min":200},{"min":0,"max":200,"per":{"every":60,"from":150,"min":350}}],
+    "rest9": [{"under":61,"min":150},{"under":121,"min":350},{"min":0,"max":350,"per":{"every":60,"from":120,"min":550}}],
+    "wrest45": [{"under":181,"min":150},{"under":541,"min":300},{"min":0,"max":300,"per":{"every":60,"from":540,"min":400}}],
+    "six": [{"under":180,"min":350},{"under":720,"min":450},{"min":550}],
+    "brk": [{"under":30,"min":100},{"under":90,"min":250},{"min":0,"max":250,"per":{"every":30,"from":89,"min":350}}]
+   }
+  },
+  "PT": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Lei n.º 27/2010","url":"https://diariodarepublica.pt/dr/detalhe/lei/27-2010-344341"},{"title":"European Commission, national rules on penalties","url":"https://transport.ec.europa.eu/transport-modes/road/social-provisions/enforcement_en"}],
+   "driverFree": true,
+   "firm": {
+    "day9": [{"under":60,"min":204,"max":1989},{"under":120,"min":612,"max":12597},{"under":270,"min":2040,"max":79560},{"min":2040,"max":79560,"noRest":true}],
+    "day10": [{"under":60,"min":204,"max":1989},{"under":120,"min":612,"max":12597},{"under":300,"min":2040,"max":79560},{"min":2040,"max":79560,"noRest":true}],
+    "week": [{"under":240,"min":204,"max":1989},{"under":540,"min":612,"max":12597},{"under":840,"min":612,"max":12597},{"min":2040,"max":79560}],
+    "two": [{"under":600,"min":204,"max":1989},{"under":900,"min":612,"max":12597},{"under":1350,"min":612,"max":12597},{"min":2040,"max":79560}],
+    "brk": [{"under":30,"min":204,"max":1989},{"under":90,"min":612,"max":12597},{"min":2040,"max":79560}],
+    "rest11": [{"under":61,"min":204,"max":1989},{"under":151,"min":612,"max":12597},{"min":2040,"max":79560}],
+    "rest9": [{"under":61,"min":204,"max":1989},{"under":121,"min":612,"max":12597},{"min":2040,"max":79560}],
+    "wrest45": [{"under":181,"min":204,"max":1989},{"under":541,"min":612,"max":12597},{"min":2040,"max":79560}]
+   }
+  },
+  "RO": {
+   "cur": "RON",
+   "checked": "2027-01-02",
+   "src": [{"title":"Ordonanța Guvernului nr. 37/2007, art. 8 și 9","url":"https://old.untrr.ro/proiect-ue/trans-form/og-37-actualizata.pdf"}],
+   "approx": true,
+   "either": true,
+   "driver": {
+    "day9": [{"under":60,"min":250,"max":500,"warn":true},{"under":120,"min":600,"max":1000,"warn":true},{"under":270,"min":4000,"max":6000},{"min":9000,"max":12000,"noRest":true}],
+    "day10": [{"under":60,"min":250,"max":500,"warn":true},{"under":120,"min":600,"max":1000,"warn":true},{"under":300,"min":4000,"max":6000},{"min":9000,"max":12000,"noRest":true}],
+    "week": [{"under":240,"min":250,"max":500,"warn":true},{"under":540,"min":600,"max":1000,"warn":true},{"under":840,"min":4000,"max":6000},{"min":9000,"max":12000}],
+    "two": [{"under":600,"min":250,"max":500,"warn":true},{"under":900,"min":600,"max":1000,"warn":true},{"under":1350,"min":4000,"max":6000},{"min":9000,"max":12000}],
+    "brk": [{"under":30,"min":250,"max":500,"warn":true},{"under":90,"min":600,"max":1000,"warn":true},{"min":4000,"max":6000}],
+    "rest11": [{"under":61,"min":250,"max":500,"warn":true},{"under":151,"min":600,"max":1000,"warn":true},{"min":4000,"max":6000}],
+    "rest9": [{"under":61,"min":250,"max":500,"warn":true},{"under":121,"min":600,"max":1000,"warn":true},{"min":4000,"max":6000}],
+    "wrest45": [{"under":181,"min":250,"max":500,"warn":true},{"under":541,"min":600,"max":1000,"warn":true},{"min":4000,"max":6000}],
+    "six": [{"under":180,"min":250,"max":500,"warn":true},{"under":720,"min":600,"max":1000,"warn":true},{"min":4000,"max":6000}]
+   }
+  },
+  "SE": {
+   "cur": "SEK",
+   "checked": "2027-01-02",
+   "src": [{"title":"Förordning (2004:865), bilagan","url":"https://data.riksdagen.se/dokument/sfs-2004-865.text"}],
+   "abroad": true,
+   "driver": {
+    "day9": [{"under":60,"min":500},{"under":120,"min":1000},{"under":270,"min":4000,"per":{"every":60,"from":179,"min":500},"cap":4000},{"min":8000,"per":{"every":60,"from":330,"min":1000},"cap":4000,"noRest":true}],
+    "day10": [{"under":60,"min":500},{"under":120,"min":1000},{"under":300,"min":4000,"per":{"every":60,"from":179,"min":500},"cap":4000},{"min":8000,"per":{"every":60,"from":359,"min":1000},"cap":4000,"noRest":true}],
+    "week": [{"under":240,"min":500},{"under":540,"min":1000},{"under":840,"min":4000},{"min":8000,"per":{"every":240,"from":1079,"min":1000},"cap":4000}],
+    "two": [{"under":600,"min":500},{"under":900,"min":1000},{"under":1350,"min":4000},{"min":8000,"per":{"every":600,"from":1950,"min":1000},"cap":4000}],
+    "brk": [{"under":30,"min":500},{"under":90,"min":1000},{"min":4000,"per":{"every":30,"from":120,"min":500},"cap":4000}],
+    "rest11": [{"under":61,"min":500},{"under":151,"min":1000},{"min":4000,"per":{"every":60,"from":180,"min":500},"cap":4000}],
+    "rest9": [{"under":61,"min":500},{"under":121,"min":1000},{"min":4000,"per":{"every":60,"from":180,"min":500},"cap":4000}],
+    "wrest45": [{"under":181,"min":500},{"under":541,"min":1000},{"min":4000,"per":{"every":180,"from":720,"min":500},"cap":4000}],
+    "six": [{"under":180,"min":500},{"under":720,"min":1000},{"min":4000,"per":{"every":180,"from":900,"min":500},"cap":4000}]
+   },
+   "firm": {
+    "day9": [{"under":60,"min":500},{"under":120,"min":1000},{"under":270,"min":4000,"per":{"every":60,"from":179,"min":500}},{"min":8000,"per":{"every":60,"from":330,"min":1000},"noRest":true}],
+    "day10": [{"under":60,"min":500},{"under":120,"min":1000},{"under":300,"min":4000,"per":{"every":60,"from":179,"min":500}},{"min":8000,"per":{"every":60,"from":359,"min":1000},"noRest":true}],
+    "week": [{"under":240,"min":500},{"under":540,"min":1000},{"under":840,"min":4000},{"min":8000,"per":{"every":240,"from":1079,"min":1000}}],
+    "two": [{"under":600,"min":500},{"under":900,"min":1000},{"under":1350,"min":4000},{"min":8000,"per":{"every":600,"from":1950,"min":1000}}],
+    "brk": [{"under":30,"min":500},{"under":90,"min":1000},{"min":4000,"per":{"every":30,"from":120,"min":500}}],
+    "rest11": [{"under":61,"min":500},{"under":151,"min":1000},{"min":4000,"per":{"every":60,"from":180,"min":500}}],
+    "rest9": [{"under":61,"min":500},{"under":121,"min":1000},{"min":4000,"per":{"every":60,"from":180,"min":500}}],
+    "wrest45": [{"under":181,"min":500},{"under":541,"min":1000},{"min":4000,"per":{"every":180,"from":720,"min":500}}],
+    "six": [{"under":180,"min":500},{"under":720,"min":1000},{"min":4000,"per":{"every":180,"from":900,"min":500}}]
+   }
+  },
+  "SI": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"ZDCOPMD, 37. do 37.b člen","url":"https://pisrs.si/pregledPredpisa?id=ZAKO4112"}],
+   "driver": {
+    "day9": [{"under":61,"min":40},{"under":121,"min":100},{"min":0,"per":{"every":60,"from":0,"min":60},"cap":2000}],
+    "day10": [{"under":61,"min":40},{"under":121,"min":100},{"min":0,"per":{"every":60,"from":0,"min":60},"cap":2000}],
+    "week": [{"under":241,"min":40},{"under":541,"min":200},{"under":841,"min":0,"per":{"every":60,"from":0,"min":50},"cap":2000},{"min":0,"per":{"every":60,"from":0,"min":60},"cap":2000}],
+    "two": [{"under":601,"min":40},{"under":901,"min":200},{"under":1351,"min":0,"per":{"every":60,"from":0,"min":50},"cap":2000},{"min":0,"per":{"every":60,"from":0,"min":60},"cap":2000}],
+    "brk": [{"under":31,"min":40},{"under":91,"min":100},{"min":0,"per":{"every":60,"from":0,"min":60},"cap":2000}],
+    "rest11": [{"under":61,"min":40},{"under":151,"min":100},{"min":0,"per":{"every":60,"from":0,"min":60},"cap":2000}],
+    "rest9": [{"under":61,"min":40},{"under":121,"min":100},{"under":271,"min":0,"per":{"every":60,"from":0,"min":60},"cap":2000},{"min":0,"per":{"every":60,"from":0,"min":70},"cap":2000}],
+    "restCrew": [{"under":61,"min":40},{"under":121,"min":100},{"min":0,"per":{"every":60,"from":0,"min":60},"cap":2000}],
+    "wrest45": [{"under":181,"min":40},{"under":541,"min":0,"per":{"every":60,"from":0,"min":50},"cap":2000},{"min":0,"per":{"every":60,"from":0,"min":60},"cap":2000}],
+    "comp": [{"min":0,"per":{"every":60,"from":0,"min":40},"cap":2000}]
+   },
+   "firm": {
+    "day9": [{"under":61,"min":200},{"under":121,"min":300},{"min":0,"per":{"every":60,"from":0,"min":180},"cap":7500}],
+    "day10": [{"under":61,"min":200},{"under":121,"min":300},{"min":0,"per":{"every":60,"from":0,"min":180},"cap":7500}],
+    "week": [{"under":241,"min":200},{"under":541,"min":600},{"under":841,"min":0,"per":{"every":60,"from":0,"min":150},"cap":7500},{"min":0,"per":{"every":60,"from":0,"min":180},"cap":7500}],
+    "two": [{"under":601,"min":200},{"under":901,"min":600},{"under":1351,"min":0,"per":{"every":60,"from":0,"min":150},"cap":7500},{"min":0,"per":{"every":60,"from":0,"min":180},"cap":7500}],
+    "brk": [{"under":31,"min":200},{"under":91,"min":300},{"min":0,"per":{"every":60,"from":0,"min":200},"cap":7500}],
+    "rest11": [{"under":61,"min":200},{"under":151,"min":300},{"min":0,"per":{"every":60,"from":0,"min":200},"cap":7500}],
+    "rest9": [{"under":61,"min":200},{"under":121,"min":300},{"min":0,"per":{"every":60,"from":0,"min":200},"cap":7500}],
+    "restCrew": [{"under":61,"min":200},{"under":121,"min":300},{"min":0,"per":{"every":60,"from":0,"min":200},"cap":7500}],
+    "wrest45": [{"under":181,"min":200},{"min":0,"per":{"every":60,"from":0,"min":200},"cap":7500}],
+    "comp": [{"min":0,"per":{"every":60,"from":0,"min":200},"cap":2000}]
+   }
+  },
+  "SK": {
+   "cur": "EUR",
+   "checked": "2027-01-02",
+   "src": [{"title":"Zákon č. 462/2007 Z. z., § 37 a § 38","url":"https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/462/"}],
+   "driver": {
+    "day9": [{"under":109,"min":0,"max":1400},{"min":0,"max":1700}],
+    "day10": [{"under":121,"min":0,"max":1400},{"min":0,"max":1700}],
+    "week": [{"under":673,"min":0,"max":1400},{"min":0,"max":1700}],
+    "two": [{"under":1081,"min":0,"max":1400},{"min":0,"max":1700}],
+    "brk": [{"under":90,"min":0,"max":1400},{"min":0,"max":1700}],
+    "rest11": [{"under":133,"min":0,"max":1400},{"min":0,"max":1700}],
+    "rest9": [{"under":109,"min":0,"max":1400},{"min":0,"max":1700}],
+    "wrest45": [{"under":541,"min":0,"max":1400},{"min":0,"max":1700}],
+    "six": [{"min":0,"max":1400}]
+   },
+   "firm": {
+    "day9": [{"min":663,"max":3319}],
+    "day10": [{"min":663,"max":3319}],
+    "week": [{"min":663,"max":3319}],
+    "two": [{"min":663,"max":3319}],
+    "brk": [{"min":663,"max":3319}],
+    "rest11": [{"min":663,"max":3319}],
+    "rest9": [{"min":663,"max":3319}],
+    "wrest45": [{"min":663,"max":3319}],
+    "six": [{"min":663,"max":3319}]
+   }
+  }
+ }
+}

@@ -1,0 +1,31 @@
+name: Fines
+# A new fines.json arrives on a claude/fines* branch from the weekly check of the laws. It reaches main, where the
+# app reads it, only if the checks pass. Only that one file is taken.
+on:
+  push:
+    branches: ["claude/fines*"]
+permissions:
+  contents: write
+concurrency: fines
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Take, check and publish
+        env:
+          BRANCH: ${{ github.ref }}
+        run: |
+          set -euo pipefail
+          cp fines.json /tmp/old.json
+          git fetch --depth 1 origin "$BRANCH"
+          git show FETCH_HEAD:fines.json > fines.json
+          python3 tools/fines.py check fines.json /tmp/old.json
+          git diff --quiet -- fines.json && { echo "Nothing new"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fines.json
+          git commit -m "Fines: update from the laws"
+          git push origin HEAD:main
